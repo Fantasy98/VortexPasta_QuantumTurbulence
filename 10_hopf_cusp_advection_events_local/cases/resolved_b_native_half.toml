@@ -1,0 +1,5 @@
+name = "resolved_b_native_half"
+representation = "resolved_b"
+policy = "native"
+duration = 0.00001
+step_cap = 5e-06

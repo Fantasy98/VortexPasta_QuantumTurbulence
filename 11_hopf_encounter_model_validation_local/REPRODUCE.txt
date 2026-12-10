@@ -1,0 +1,91 @@
+STAGE 11: FROZEN HOPF ENCOUNTER MODEL VALIDATION
+
+The saved campaign is complete when campaign.json says complete. Do not reset its
+clock or rerun into its outputs. For a separately assigned reproduction only:
+
+  python3 prepare_reproduction.py UNUSED_NUMBERED_SIBLING --start-utc ACTUAL_READING_SETUP_UTC
+  cd ../UNUSED_NUMBERED_SIBLING
+  bash run_comparison.sh all
+
+Use, for example, an ISO UTC timestamp ending in Z. The start must be the actual
+beginning of assigned reading/setup. Preparation does not launch computation and
+never extends the 60-minute total / 50-minute compute deadline. No follow-up is
+allocated by these instructions. The original Stage10 all launcher is not used.
+
+The launcher performs only this study: frozen direct-field/physical-neighborhood
+matrix, supplementary h quadrature and native diagnostics, independent continuous
+geometry/helicity checks, decision tables/plots, then report and preservation.
+Individual modes: frozen, supplement, geometry, analyze. All numerical invocations
+are sequential, monitored, <=1200 seconds; campaign flock prevents overlap.
+Four Julia/FFTW threads, BLAS/OpenMP/MKL one. Julia1.13.1/VortexPasta0.34.19 and the
+../04_helicity_64_three_cases Manifest hash are asserted. No installation, package
+update, GPU, remote compute or subagent is used. Frozen states including inserted
+targets stay below1024 nodes. Monitor enforces RSS7.7GiB guard, host available8GiB,
+free disk10GiB and output1.9GiB; these sampled/cooperative limits are not kernel
+memory guarantees. Minute50 is an absolute deadline, including setup time.
+
+Inputs are exact serialized Stage10 resolved A/B and selected checkpoint objects.
+states.json records source paths, hashes, expected times and saved encounter seeds.
+The code verifies checkpoint time/step/configuration and exact coefficients/knots;
+config.toml copies are compared against checkpoint configuration. A0/B0 reproduce
+the resolved input geometry. Source launch hashes are checked against retained
+Stage10 loaded-code archives in analysis/source_lineage.json. Parent project,
+installed VortexPasta source and geometry helper are archived under provenance.
+
+predeclared.json defines h=.004,.005,.006, affected-region q10/panels4 and
+q20/panels8, D target2.6e-5, geometry tolerances and physical neighborhoods±.004,
+±.020. The supplemental declaration completes q10/q20 checks at alternative h,
+without changing scales, geometry or tolerances. Source/near/diagnostic q10,
+KaiserBessel32^3/rtol1e-8, NUFFT sigma1.5/support6, a=.001, Delta=.615 and Gamma
+2.0826013772617338 remain fixed. Both velocity and streamfunction are corrected.
+physical_local.jl remains byte-identical to Stage09/10. No integration_cutoff.
+
+frozen.jl preserves exact saved curves with local midpoint knot insertion in
+±.06 arclength of the encounter branches, and exact target insertion at the two
+continuous minimizing points. Initialization is measured, exact knots/coefficients
+restored and corrected fields/restrictions recomputed. These grids are never
+stepped. Some inserted-grid Kelvin bounds are negative, including actual-chord
+bounds; signed values are retained and no evolution is allowed on these grids.
+
+The continuous minimum helper is inherited. A tiny Newton gradient polishing
+step prevents near-stationary squared-distance line-search stagnation. All minima
+retain positive Hessians and cross-boundary stationary checks. The independent
+Python check reconstructs quintic polynomial intervals, bounds them with padded
+Bernstein boxes at4/8 subdivisions, applies periodic distance/arc exclusion0.2,
+optimizes and deduplicates candidates. It does not certify all minima/collisions.
+
+The numerical uncertainty is the sum of observed affected-quadrature and
+same-curve insertion changes, plus the maximum inherited-to-polished baseline
+D change as a localization envelope. These controls are separated in the CSV;
+this is empirical uncertainty, not a rigorous total numerical/physical bound.
+A/B evolved differences and timestep differences are trajectory sensitivity,
+not same-curve operator errors. No relative-error test against zero is used.
+
+Gate instrumentation compares every scanned fast pair to installed should_reconnect,
+records actual cell candidates separately, and uses the actual distance finder.
+All accept counts are zero; no candidate mutations, reconnection callbacks or
+bridge surgery are invoked. Proposed physical neighborhoods are measurements,
+not a new eligibility prescription. Endpoint-exchange chords in the plot are
+length diagnostics, not constructed/evolved patches. No optional trajectory.
+
+analysis/fields.csv: all primary direct D, D/d, r, velocity difference, geometric
+checks and diagnostics on exact target-inserted grids. variant_quadrature.csv:
+alternative-h q10/q20. native_diagnostics.csv: H/energy/length on saved and locally
+inserted meshes without the two additional targets. field_sensitivity.csv:
+compact signed values and empirical numerical uncertainty. independent_geometry.json:
+2048/4096/8192 sample sum(Wr)+2sum(Lk), compact lift/winding/26-image checks,
+continuous curvature and exact-insertion shape checks. All signed diagnostics
+are retained, with no operation-change subtraction.
+
+The assigned execution retained two failed diagnostic invocations and their
+loaded sources: an inappropriate positive-Kelvin assertion on frozen inserted
+grids; then inherited stationary line-search stagnation on the half-step endpoint.
+Completed states were preserved and the matrix resumed after polishing; source
+archives distinguish the first five states from the last three. Frozen matrices
+were not interpreted as failed or successful trajectories. The final launcher
+reproduces the corrected study from empty outputs; completed stages are protected
+by monitor logs/status, and failures remain explicit.
+
+finalize.py verifies all preserved prior hashes, writes resource summary and
+REPORT.txt, and closes only this campaign. A successful exit records completion
+of the frozen audit, not physical validation, a bridge, or a trajectory campaign.

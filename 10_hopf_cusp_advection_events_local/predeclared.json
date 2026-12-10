@@ -1,0 +1,31 @@
+{
+  "half_length": 0.004,
+  "core": 0.001,
+  "spacing_floors": [
+    0.008,
+    0.004
+  ],
+  "physical_ceiling": 0.0687154398641544,
+  "curvature_spacing_target": 0.5,
+  "normal_interpolation_relative_L2": 0.01,
+  "normal_interpolation_max_over_peak": 0.03,
+  "target_sample_counts": [
+    128,
+    256
+  ],
+  "normal_operator_consistency": 1e-05,
+  "geometry_shape_tolerance": 1e-05,
+  "geometry_sampling_tolerance": 1e-06,
+  "geometric_H_sampling_tolerance": 0.0002,
+  "native_H_history_sensitivity": 0.02,
+  "initial_time": 0.6219648108727406,
+  "one_step_dt_cap": 1e-05,
+  "short_interval": 0.0001,
+  "requested_interval": 0.02,
+  "interval_policy": "One step and two half steps only after interpolation/geometry screen; short interval 0.0001 then 0.02 only if event, error, and forecast allow. No shortening to claim a trajectory pass.",
+  "reconstruction_policy": "Audit native accepted update vs original knots; fixed-knot diagnostic conditional on measured zero-displacement shape change.",
+  "topology_policy": "No mutations of evolving states; classify initial and endpoint minima and installed rules on copies; stop at approaching threshold minimum.",
+  "shape_metrics": "Nested physical arclength point-to-segment distances plus independent closest continuous spline comparisons; common-parameter differences explicitly not geometric distances when knots differ.",
+  "node_cap": 1024,
+  "threads": 4
+}

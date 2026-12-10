@@ -1,0 +1,57 @@
+{
+  "baseline_inserted_common": {
+    "insertion": 0.005745775473214199,
+    "total": 0.006340931375554026,
+    "remainder": 0.0005951559023398278
+  },
+  "baseline_inserted_safe": {
+    "insertion": 0.005745775473214421,
+    "total": 0.009897767868538798,
+    "remainder": 0.004151992395324378
+  },
+  "baseline_original_common": {
+    "insertion": 0.01109790379778608,
+    "total": 0.010778871644329557,
+    "remainder": -0.00031903215345652214
+  },
+  "baseline_original_safe": {
+    "insertion": 0.01120147154484763,
+    "total": 0.01364478402927305,
+    "remainder": 0.0024433124844254195
+  },
+  "physical_inserted_common": {
+    "insertion": 0.005717489265824716,
+    "total": 0.006285566112424812,
+    "remainder": 0.0005680768466000963
+  },
+  "physical_inserted_safe": {
+    "insertion": 0.005717489265824716,
+    "total": 0.009764671100650268,
+    "remainder": 0.004047181834825553
+  },
+  "physical_original": {
+    "insertion": 0.010294346137937449,
+    "total": 0.02549191162373532,
+    "remainder": 0.01519756548579787
+  },
+  "physical_original_common": {
+    "insertion": 0.01124445917543393,
+    "total": 0.010837605739363543,
+    "remainder": -0.0004068534360703868
+  },
+  "physical_original_halfdt_common": {
+    "insertion": 0.011140215670426112,
+    "total": 0.011978696888125917,
+    "remainder": 0.0008384812176998047
+  },
+  "physical_original_halfdt_safe": {
+    "insertion": 0.011140215670426556,
+    "total": 0.01673301504194913,
+    "remainder": 0.005592799371522572
+  },
+  "physical_original_safe": {
+    "insertion": 0.01133810366469068,
+    "total": 0.013460518880381578,
+    "remainder": 0.002122415215690898
+  }
+}

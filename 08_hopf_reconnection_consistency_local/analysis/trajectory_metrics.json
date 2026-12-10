@@ -1,0 +1,137 @@
+{
+  "fast_shared": {
+    "status": "complete",
+    "initial_time": 0.600221180439728,
+    "end_time": 0.8,
+    "initial_H_signed": -1.9498292274688398,
+    "final_H_signed": -2.23589572818138,
+    "event_bracket": [
+      0.6223095722666945,
+      0.6224819693827645
+    ],
+    "chord_distance": 0.05888512763067516,
+    "curved_distance_installed_tight": 0.05808238518705105,
+    "chord_angle_or_distance_rule_tangent_angle": 172.42540672728893,
+    "curved_tangent_angle": 173.60967265801185,
+    "sign_aligned_trough": 1.8454830153457498,
+    "trough_tau": 1.0007358942605726,
+    "tau_support": [
+      0.9642386606553286,
+      1.2851777872269257
+    ],
+    "peak_nodes": 374,
+    "min_integrated_local_over_core": 3.055681499851847,
+    "max_sampled_kappa_ds": 1.4507817544806874,
+    "min_dt": 4.8522700254016726e-05,
+    "active_dt_counts_velocity_max_kelvin": {
+      "1": 1,
+      "2": 0,
+      "3": 2502
+    },
+    "native_tstar_factor": 2.0826013772617338,
+    "paper_transient_window_tau": [
+      0.8,
+      1.6
+    ],
+    "paper_nadir_covered": false,
+    "paper_transient_complete": false,
+    "paper_late_window_tau": [
+      3,
+      4
+    ],
+    "paper_late_complete": false,
+    "no_paper_ranking": "Short branches have incomplete transient/recovery coverage; endpoints are not paper-calibrated.",
+    "curved_distance_independent_confirmed": 0.05808238518705221,
+    "curved_angle_independent": 173.6096727867769
+  },
+  "distance_shared": {
+    "status": "complete",
+    "initial_time": 0.600221180439728,
+    "end_time": 0.8,
+    "initial_H_signed": -1.9498292274688402,
+    "final_H_signed": -2.2334321260969636,
+    "event_bracket": [
+      0.621792446607732,
+      0.6219648108727406
+    ],
+    "chord_distance": 0.06052994154286279,
+    "curved_distance_installed_tight": 0.05976239508936957,
+    "chord_angle_or_distance_rule_tangent_angle": 173.33710689061922,
+    "curved_tangent_angle": 173.3371068887036,
+    "sign_aligned_trough": 1.8425673142090229,
+    "trough_tau": 1.0007560327103049,
+    "tau_support": [
+      0.9650404169932028,
+      1.2862464017497077
+    ],
+    "peak_nodes": 368,
+    "min_integrated_local_over_core": 3.043669677139954,
+    "max_sampled_kappa_ds": 1.4784702265751564,
+    "min_dt": 6.284283420399996e-05,
+    "active_dt_counts_velocity_max_kelvin": {
+      "1": 0,
+      "2": 0,
+      "3": 2512
+    },
+    "native_tstar_factor": 2.0826013772617338,
+    "paper_transient_window_tau": [
+      0.8,
+      1.6
+    ],
+    "paper_nadir_covered": false,
+    "paper_transient_complete": false,
+    "paper_late_window_tau": [
+      3,
+      4
+    ],
+    "paper_late_complete": false,
+    "no_paper_ranking": "Short branches have incomplete transient/recovery coverage; endpoints are not paper-calibrated.",
+    "curved_distance_independent_confirmed": 0.059762395089370736,
+    "curved_angle_independent": 173.33710688917006
+  },
+  "distance_inserted": {
+    "status": "complete",
+    "initial_time": 0.600221180439728,
+    "end_time": 0.8,
+    "initial_H_signed": -1.949826376025811,
+    "final_H_signed": -2.375266876145676,
+    "event_bracket": [
+      0.6289951156294353,
+      0.6290673255559174
+    ],
+    "chord_distance": 0.03354637794725347,
+    "curved_distance_installed_tight": 0.033534392770536305,
+    "chord_angle_or_distance_rule_tangent_angle": 176.82078775928912,
+    "curved_tangent_angle": 176.82078865794594,
+    "sign_aligned_trough": 1.822942095261404,
+    "trough_tau": 1.0039928412764043,
+    "tau_support": [
+      0.9541445820752215,
+      1.271723975320172
+    ],
+    "peak_nodes": 569,
+    "min_integrated_local_over_core": 2.859110288653207,
+    "max_sampled_kappa_ds": 2.381483902715436,
+    "min_dt": 5.999053840314097e-05,
+    "active_dt_counts_velocity_max_kelvin": {
+      "1": 0,
+      "2": 0,
+      "3": 2969
+    },
+    "native_tstar_factor": 2.0826013772617338,
+    "paper_transient_window_tau": [
+      0.8,
+      1.6
+    ],
+    "paper_nadir_covered": false,
+    "paper_transient_complete": false,
+    "paper_late_window_tau": [
+      3,
+      4
+    ],
+    "paper_late_complete": false,
+    "no_paper_ranking": "Short branches have incomplete transient/recovery coverage; endpoints are not paper-calibrated.",
+    "curved_distance_independent_confirmed": 0.03342195023485584,
+    "curved_angle_independent": 177.32649414223965
+  }
+}

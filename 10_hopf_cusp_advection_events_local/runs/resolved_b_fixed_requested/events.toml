@@ -1,0 +1,511 @@
+[0]
+time = 0.6219648108727406
+
+    [[0.minima]]
+    distance_core_radii = 40.41433697062848
+    hessian_min_eigenvalue = 0.9463178391487046
+    stationarity_residual = 7.76223703369272e-15
+    parameter_b = 12.358783334483181
+    parameter_a = 5.687053977640266
+    direct_approach_dot = 0.11597476702128154
+    distance = 0.04041433697062848
+    target_insertion_shape_error = 2.737549743767154e-15
+    tangent_cosine = -0.9938659597723151
+    guard = false
+    interpolated_approach_dot = 0.11592590004084671
+    direct_distance_rate = 2.8696441835868134
+
+    [0.screen]
+    distance = 0.04041743427906504
+    approachmin = 0.03544408666755074
+    near = 2072
+    relevant = 0
+
+    [0.interpolation]
+    normal_max_over_peak = 0.0022542523052651894
+    tangent_relative_total = 4.861006056707297e-5
+    normal_relative_L2 = 0.0014244763889996544
+    normal_max_absolute = 0.06187095169900495
+    tangent_relative_L2 = 0.0007454201855182749
+    targets = 128
+    tangent_max_absolute = 0.0014295689144196862
+
+[11]
+time = 0.6220748108727401
+
+    [[11.minima]]
+    distance_core_radii = 40.614356165109605
+    hessian_min_eigenvalue = 0.9669562096737
+    stationarity_residual = 2.2714035513571318e-15
+    parameter_b = 12.358668723320172
+    parameter_a = 5.686939366477243
+    direct_approach_dot = 0.030715546643616243
+    distance = 0.040614356165109604
+    target_insertion_shape_error = 1.9860273225978185e-15
+    tangent_cosine = -0.9904586224543985
+    guard = false
+    interpolated_approach_dot = 0.02965900715807881
+    direct_distance_rate = 0.7562731394472507
+
+    [11.screen]
+    distance = 0.0406148023829967
+    approachmin = -0.09456330675166894
+    near = 2012
+    relevant = 0
+
+    [11.interpolation]
+    normal_max_over_peak = 0.003843226540020436
+    tangent_relative_total = 0.0002974973459343505
+    normal_relative_L2 = 0.0023480538872349367
+    normal_max_absolute = 0.10278215836926922
+    tangent_relative_L2 = 0.0045285739415813955
+    targets = 128
+    tangent_max_absolute = 0.011004003993074486
+
+[3]
+time = 0.6219948108727404
+
+    [[3.minima]]
+    distance_core_radii = 40.49193630582866
+    hessian_min_eigenvalue = 0.9522473368722074
+    stationarity_residual = 8.764690362372818e-16
+    parameter_b = 12.358758044127475
+    parameter_a = 5.687028687284565
+    direct_approach_dot = 0.09315793896493979
+    distance = 0.04049193630582866
+    target_insertion_shape_error = 2.6645352591003757e-15
+    tangent_cosine = -0.9929889318370044
+    guard = false
+    interpolated_approach_dot = 0.09330194700489133
+    direct_distance_rate = 2.3006540922452765
+
+    [3.screen]
+    distance = 0.040494240942915344
+    approachmin = -0.0027574590278966154
+    near = 2050
+    relevant = 0
+
+    [3.interpolation]
+    normal_max_over_peak = 0.0022533989243458397
+    tangent_relative_total = 0.0001732182926453879
+    normal_relative_L2 = 0.001442945961124055
+    normal_max_absolute = 0.06181215857413945
+    tangent_relative_L2 = 0.0026536812597692584
+    targets = 128
+    tangent_max_absolute = 0.0096837009247633
+
+[4]
+time = 0.6220048108727404
+
+    [[4.minima]]
+    distance_core_radii = 40.514031809373854
+    hessian_min_eigenvalue = 0.9542242198110394
+    stationarity_residual = 8.497976627941384e-16
+    parameter_b = 12.358748860768051
+    parameter_a = 5.6870195039251366
+    direct_approach_dot = 0.08551147403662353
+    distance = 0.04051403180937385
+    target_insertion_shape_error = 2.2644195468014703e-15
+    tangent_cosine = -0.9926873830391119
+    guard = false
+    interpolated_approach_dot = 0.08567510434950638
+    direct_distance_rate = 2.1106631509539984
+
+    [4.screen]
+    distance = 0.04051607800323097
+    approachmin = -0.015278198345675849
+    near = 2042
+    relevant = 0
+
+    [4.interpolation]
+    normal_max_over_peak = 0.0022536172026052215
+    tangent_relative_total = 0.0002100283085416665
+    normal_relative_L2 = 0.0014700344782267996
+    normal_max_absolute = 0.06172862253015595
+    tangent_relative_L2 = 0.003215983954445584
+    targets = 128
+    tangent_max_absolute = 0.01203183601610689
+
+[5]
+time = 0.6220148108727404
+
+    [[5.minima]]
+    distance_core_radii = 40.53422596818817
+    hessian_min_eigenvalue = 0.9561841666677298
+    stationarity_residual = 3.2591117304914263e-16
+    parameter_b = 12.358739233581515
+    parameter_a = 5.687009876738604
+    direct_approach_dot = 0.07783663803317468
+    distance = 0.04053422596818817
+    target_insertion_shape_error = 1.9860273225978185e-15
+    tangent_cosine = -0.9923821270309848
+    guard = false
+    interpolated_approach_dot = 0.07798297588791599
+    direct_distance_rate = 1.9202695049428593
+
+    [5.screen]
+    distance = 0.0405360179295855
+    approachmin = -0.027602688902867326
+    near = 2040
+    relevant = 0
+
+    [5.interpolation]
+    normal_max_over_peak = 0.002255840957223014
+    tangent_relative_total = 0.0002307781835160729
+    normal_relative_L2 = 0.0015175246448151266
+    normal_max_absolute = 0.06166402615140111
+    tangent_relative_L2 = 0.003531613545200694
+    targets = 128
+    tangent_max_absolute = 0.013492960003650868
+
+[6]
+time = 0.6220248108727403
+
+    [[6.minima]]
+    distance_core_radii = 40.55250376971342
+    hessian_min_eigenvalue = 0.9581145609701963
+    stationarity_residual = 3.69712940817557e-16
+    parameter_b = 12.358729107256616
+    parameter_a = 5.686999750413707
+    direct_approach_dot = 0.07012679888460888
+    distance = 0.04055250376971342
+    target_insertion_shape_error = 1.88411095042053e-15
+    tangent_cosine = -0.9920733994496296
+    guard = false
+    interpolated_approach_dot = 0.07021126961505428
+    direct_distance_rate = 1.7292840728858516
+
+    [6.screen]
+    distance = 0.04055404669927623
+    approachmin = -0.039677695044866144
+    near = 2032
+    relevant = 0
+
+    [6.interpolation]
+    normal_max_over_peak = 0.00226141129164067
+    tangent_relative_total = 0.00023293512509127407
+    normal_relative_L2 = 0.0015907315614205463
+    normal_max_absolute = 0.06165712946555132
+    tangent_relative_L2 = 0.0035621975707541484
+    targets = 128
+    tangent_max_absolute = 0.013841810033340719
+
+[10]
+time = 0.6220648108727401
+
+    [[10.minima]]
+    distance_core_radii = 40.606017808176915
+    hessian_min_eigenvalue = 0.9653151983724544
+    stationarity_residual = 1.6197980456933436e-15
+    parameter_b = 12.358682316775786
+    parameter_a = 5.6869529599328645
+    direct_approach_dot = 0.03875207979268418
+    distance = 0.040606017808176915
+    target_insertion_shape_error = 2.0350724194510405e-15
+    tangent_cosine = -0.9907953926959349
+    guard = false
+    interpolated_approach_dot = 0.03804000955294262
+    direct_distance_rate = 0.9543432694077327
+
+    [10.screen]
+    distance = 0.040606653166650415
+    approachmin = -0.08447121589391136
+    near = 2012
+    relevant = 0
+
+    [10.interpolation]
+    normal_max_over_peak = 0.0033512815266405604
+    tangent_relative_total = 0.0002020013260333597
+    normal_relative_L2 = 0.002155557326512049
+    normal_max_absolute = 0.09003251975774294
+    tangent_relative_L2 = 0.0030782211251724136
+    targets = 128
+    tangent_max_absolute = 0.007955174230502354
+
+[9]
+time = 0.6220548108727402
+
+    [[9.minima]]
+    distance_core_radii = 40.595631678541274
+    hessian_min_eigenvalue = 0.9636094715989317
+    stationarity_residual = 1.7147741560030738e-15
+    parameter_b = 12.358695090597088
+    parameter_a = 5.6869657337541675
+    direct_approach_dot = 0.046698370502303736
+    distance = 0.04059563167854127
+    target_insertion_shape_error = 1.538370149106851e-15
+    tangent_cosine = -0.991123383330185
+    guard = false
+    interpolated_approach_dot = 0.04627341243373274
+    direct_distance_rate = 1.1503299387502413
+
+    [9.screen]
+    distance = 0.04059647528282156
+    approachmin = -0.07389408104725195
+    near = 2016
+    relevant = 0
+
+    [9.interpolation]
+    normal_max_over_peak = 0.0028660977305225844
+    tangent_relative_total = 0.0001698126294895547
+    normal_relative_L2 = 0.001978705466484581
+    normal_max_absolute = 0.0773261221124679
+    tangent_relative_L2 = 0.002590305019595307
+    targets = 128
+    tangent_max_absolute = 0.006362911761641839
+
+[1]
+time = 0.6219748108727405
+
+    [[1.minima]]
+    distance_core_radii = 40.4420828884136
+    hessian_min_eigenvalue = 0.9482862759357402
+    stationarity_residual = 1.6664187391102203e-15
+    parameter_b = 12.358775252163834
+    parameter_a = 5.687045895320914
+    direct_approach_dot = 0.1083858389540803
+    distance = 0.040442082888413604
+    target_insertion_shape_error = 2.7012892057857038e-15
+    tangent_cosine = -0.993578876782593
+    guard = false
+    interpolated_approach_dot = 0.10841441329743827
+    direct_distance_rate = 2.6800261315208407
+
+    [1.screen]
+    distance = 0.04044491390491203
+    approachmin = 0.022657486922397684
+    near = 2058
+    relevant = 0
+
+    [1.interpolation]
+    normal_max_over_peak = 0.0022544966179519495
+    tangent_relative_total = 7.305374159061032e-5
+    normal_relative_L2 = 0.0014250855236297283
+    normal_max_absolute = 0.06190593126688343
+    tangent_relative_L2 = 0.0011199977733784975
+    targets = 128
+    tangent_max_absolute = 0.003267293793876011
+
+[2]
+time = 0.6219848108727405
+
+    [[2.minima]]
+    distance_core_radii = 40.467950758987
+    hessian_min_eigenvalue = 0.9502649279572286
+    stationarity_residual = 1.0627349694702914e-15
+    parameter_b = 12.358766829618352
+    parameter_a = 5.687037472775433
+    direct_approach_dot = 0.10078133379193838
+    distance = 0.040467950758987
+    target_insertion_shape_error = 2.0350724194510405e-15
+    tangent_cosine = -0.9932863032341807
+    guard = false
+    interpolated_approach_dot = 0.10087730869993762
+    direct_distance_rate = 2.490398745223272
+
+    [2.screen]
+    distance = 0.04047051725754219
+    approachmin = 0.009905738850893573
+    near = 2056
+    relevant = 0
+
+    [2.interpolation]
+    normal_max_over_peak = 0.002254003858035186
+    tangent_relative_total = 0.00012480355070502557
+    normal_relative_L2 = 0.0014299020514804332
+    normal_max_absolute = 0.061880318967477796
+    tangent_relative_L2 = 0.0019127650187069083
+    targets = 128
+    tangent_max_absolute = 0.006683352079568226
+
+[14]
+time = 0.6221048108727399
+
+    [[14.minima]]
+    distance_core_radii = 40.626711087990635
+    hessian_min_eigenvalue = 0.9716308924258777
+    stationarity_residual = 1.4836222528291643e-15
+    parameter_b = 12.358622634263064
+    parameter_a = 5.686893277420134
+    direct_approach_dot = 0.005921010047280629
+    distance = 0.04062671108799064
+    target_insertion_shape_error = 1.831026719408895e-15
+    tangent_cosine = -0.9893640304324502
+    guard = false
+    interpolated_approach_dot = 0.003550878524098742
+    direct_distance_rate = 0.14574180111347718
+
+    [14.screen]
+    distance = 0.040626764324139274
+    approachmin = -0.12180323107517387
+    near = 1986
+    relevant = 0
+
+    [14.interpolation]
+    normal_max_over_peak = 0.005250044482388305
+    tangent_relative_total = 0.0007827078674341893
+    normal_relative_L2 = 0.0029732235256581456
+    normal_max_absolute = 0.13835948106927914
+    tangent_relative_L2 = 0.011871280295528948
+    targets = 128
+    tangent_max_absolute = 0.03665017534070808
+
+[8]
+time = 0.6220448108727402
+
+    [[8.minima]]
+    distance_core_radii = 40.583231181500935
+    hessian_min_eigenvalue = 0.9618372329810813
+    stationarity_residual = 7.719519468096792e-16
+    parameter_b = 12.358707103081306
+    parameter_a = 5.68697774623839
+    direct_approach_dot = 0.05456809838758857
+    distance = 0.04058323118150094
+    target_insertion_shape_error = 1.831026719408895e-15
+    tangent_cosine = -0.9914447715447304
+    guard = false
+    interpolated_approach_dot = 0.05437082494095954
+    direct_distance_rate = 1.3445971845746565
+
+    [8.screen]
+    distance = 0.04058429765574012
+    approachmin = -0.06287250484245033
+    near = 2018
+    relevant = 0
+
+    [8.interpolation]
+    normal_max_over_peak = 0.002398892301913047
+    tangent_relative_total = 0.0001883178388937453
+    normal_relative_L2 = 0.0018228244898659846
+    normal_max_absolute = 0.06497515156476012
+    tangent_relative_L2 = 0.002875242986459229
+    targets = 128
+    tangent_max_absolute = 0.010420287613694568
+
+[12]
+time = 0.62208481087274
+
+    [[12.minima]]
+    distance_core_radii = 40.62061046286047
+    hessian_min_eigenvalue = 0.9685419026702389
+    stationarity_residual = 9.374011983309671e-16
+    parameter_b = 12.358654263053513
+    parameter_a = 5.686924906210586
+    direct_approach_dot = 0.02257441307721997
+    distance = 0.04062061046286047
+    target_insertion_shape_error = 2.6645352591003757e-15
+    tangent_cosine = -0.990110240711952
+    guard = false
+    interpolated_approach_dot = 0.02112098047876694
+    direct_distance_rate = 0.555737907923856
+
+    [12.screen]
+    distance = 0.04062089214666214
+    approachmin = -0.10413439080323733
+    near = 2006
+    relevant = 0
+
+    [12.interpolation]
+    normal_max_over_peak = 0.004330411939178545
+    tangent_relative_total = 0.00043601032942873214
+    normal_relative_L2 = 0.0025510901841359936
+    normal_max_absolute = 0.11526283100581355
+    tangent_relative_L2 = 0.006629446581107068
+    targets = 128
+    tangent_max_absolute = 0.01712149649458914
+
+[13]
+time = 0.62209481087274
+
+    [[13.minima]]
+    distance_core_radii = 40.62474213513172
+    hessian_min_eigenvalue = 0.9700906544460323
+    stationarity_residual = 3.2571601665809524e-15
+    parameter_b = 12.358638904179498
+    parameter_a = 5.686909547336567
+    direct_approach_dot = 0.014314203935701444
+    distance = 0.04062474213513172
+    target_insertion_shape_error = 1.88411095042053e-15
+    tangent_cosine = -0.9897467540140119
+    guard = false
+    interpolated_approach_dot = 0.012419329513050676
+    direct_distance_rate = 0.35235187187373473
+
+    [13.screen]
+    distance = 0.04062489037817933
+    approachmin = -0.1131536305571206
+    near = 1990
+    relevant = 0
+
+    [13.interpolation]
+    normal_max_over_peak = 0.004802187097352304
+    tangent_relative_total = 0.000601264997600281
+    normal_relative_L2 = 0.0027604471877486483
+    normal_max_absolute = 0.12719396310088116
+    tangent_relative_L2 = 0.009131017234555892
+    targets = 128
+    tangent_max_absolute = 0.0256043590434865
+
+[7]
+time = 0.6220348108727403
+
+    [[7.minima]]
+    distance_core_radii = 40.56884639464393
+    hessian_min_eigenvalue = 0.9600027195150505
+    stationarity_residual = 6.771926769344461e-16
+    parameter_b = 12.358718419353945
+    parameter_a = 5.686989062511031
+    direct_approach_dot = 0.06237384213266526
+    distance = 0.04056884639464393
+    target_insertion_shape_error = 2.5510982866352577e-15
+    tangent_cosine = -0.9917611133915841
+    guard = false
+    interpolated_approach_dot = 0.0623454052806874
+    direct_distance_rate = 1.5374812861550857
+
+    [7.screen]
+    distance = 0.04057014685656319
+    approachmin = -0.051451088155720706
+    near = 2024
+    relevant = 0
+
+    [7.interpolation]
+    normal_max_over_peak = 0.0022717178046647813
+    tangent_relative_total = 0.00021668611684095494
+    normal_relative_L2 = 0.0016925468009056498
+    normal_max_absolute = 0.06174783888354438
+    tangent_relative_L2 = 0.0033111735853106894
+    targets = 128
+    tangent_max_absolute = 0.01287398716783432
+
+[15]
+time = 0.6221148108727399
+
+    [[15.minima]]
+    distance_core_radii = 40.62647658726893
+    hessian_min_eigenvalue = 0.9732017424301453
+    stationarity_residual = 1.4992347641129555e-15
+    parameter_b = 12.358605463668606
+    parameter_a = 5.686876106825678
+    direct_approach_dot = -0.0026177379926422065
+    distance = 0.040626476587268937
+    target_insertion_shape_error = 2.0350724194510405e-15
+    tangent_cosine = -0.9889573541443993
+    guard = true
+    interpolated_approach_dot = -0.00548361592762089
+    direct_distance_rate = -0.06443428553345243
+
+    [15.screen]
+    distance = 0.04062648120461801
+    approachmin = -0.13028470801167102
+    near = 1978
+    relevant = 4
+
+    [15.interpolation]
+    normal_max_over_peak = 0.0056688372148906395
+    tangent_relative_total = 0.0009714411422756589
+    normal_relative_L2 = 0.003188055139443071
+    normal_max_absolute = 0.14863779302684496
+    tangent_relative_L2 = 0.014714046648969815
+    targets = 128
+    tangent_max_absolute = 0.04823588196080274

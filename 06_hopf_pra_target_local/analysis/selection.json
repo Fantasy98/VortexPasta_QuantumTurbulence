@@ -1,0 +1,83 @@
+{
+  "status": "provisional",
+  "selected_run": "curvature_floor128",
+  "case": "cases/hopf_pra_candidate.toml",
+  "frozen_epoch": 1793298818.0497892,
+  "case_sha256": "47a050247c02b709ad8b902122af1299d01ec5c137aff2cc7a68d41b0a4bd795",
+  "selected_checkpoint": "runs/curvature_floor128/final.jls",
+  "checkpoint_sha256": "1b1eb757943d7b87bf269bee2ca670691156cc7e1a01a62002ab2b4aca899d4c",
+  "selection_interval": [
+    0,
+    1.2
+  ],
+  "paper_informed_calibration": false,
+  "selection_basis": "Select corrected curvature control for lower sampled unresolved curvature, unchanged actual cut and avoidance of repeated low-curvature remove/reinsert cycles. Paper RMSE is reported but did not choose drec or policy; no new candidate demonstrates a robust paper match.",
+  "conclusion": "A runnable provisional curvature-controlled Hopf case is delivered. Geometry control improves and the coarsening churn is removed, but the tested trajectories do not reproduce the published helicity dip/recovery; spatial/model uncertainty remains.",
+  "frozen_parameters": {
+    "nodes_per_ring": 128,
+    "drec": 0.06,
+    "refinement_policy": "curvature_floor",
+    "target": 0.5,
+    "hysteresis": 0.2,
+    "spacing_floor": 0.016,
+    "hmax_ratio": 1.4,
+    "dtfactor": 1,
+    "mesh": 32
+  },
+  "validation": {
+    "case": "cases/curvature_validate.toml",
+    "change": "maximum segment ceiling1.4h0 ->1.2h0; same floor,target,timestep controls and physical inputs",
+    "requested_endpoint": 1.2,
+    "status": "incomplete: checkpointed by budget",
+    "post_event_forecast": {
+      "at_time": 0.773458,
+      "nodes": 573.0,
+      "recent_seconds_per_native_time": 835.9645166140452,
+      "recent_seconds_per_step": 0.055600000000000024,
+      "remaining_to_1p2_margin1p5": 534.8609652683821,
+      "continuation_1p2_to_3_margin1p5": 2257.1041948579223,
+      "heavy_seconds_remaining": 407.3941993713379,
+      "note": "Measured cycles include diagnostics/output/audits, using latest500-step log interval. Future stiffness is unknown."
+    },
+    "limitation": "Partial second-setting check; no full-window validation or paper ranking of this shorter run.",
+    "actual_endpoint": 0.8724132432438944,
+    "reason": "Post-cut cost forecast binds aggregate campaign reserve; full-window validation incomplete.",
+    "measured_uncertainty": {
+      "native_common_end": 0.8724132432438944,
+      "native_max_abs": 0.20920406478665843,
+      "native_endpoint_difference": -0.18543068507920912,
+      "native_rms": 0.08615410459876358,
+      "event_aligned_tau_end": 1.386777679699912,
+      "event_shift": 0.006611832756219127,
+      "event_aligned_max_abs": 0.2184549416679813,
+      "event_aligned_rms": 0.09063028419017208,
+      "before_event_aligned_max_abs": 0.004941041380656541,
+      "cut_event_aligned_max_abs": 0.09723937744888689,
+      "later_event_aligned_max_abs": 0.2184549416679813
+    },
+    "checkpoint": "runs/curvature_validate/final.jls"
+  },
+  "continuation": {
+    "original_budget_gated_target": 3.0,
+    "status": "complete at declared budget-gated endpoint",
+    "declared_endpoint": 1.4,
+    "start": 1.2,
+    "declared_epoch": 1793299271.8835719,
+    "reason": "Recent selected cost roughly500s/native-time unit plus startup/output; preserve field/geometric audit and minute50 stop. Native3 is unaffordable.",
+    "parameters_frozen": true,
+    "actual_endpoint": 1.4,
+    "final_signed_H": -2.3138496404319984,
+    "checkpoint": "runs/candidate_continuation/final.jls",
+    "checkpoint_sha256": "032cbd0de3815f0841446525d61d818a32a80fd53b4e0f42382df1100a39b634",
+    "result": "No recovery toward2 on the tested1.2-1.4 native interval; full tau1.8-4 holdout not covered."
+  },
+  "limitations": [
+    "Curvature target remains violated immediately after cut because of fixed spacing floor; no floor convergence demonstrated.",
+    "Core separation near cusp is only about3 integrated local core radii; thin-core error not bounded.",
+    "Published physical geometry/core/circulation/time conversion unestablished.",
+    "Second setting tests global spacing ceiling, not cusp-floor convergence."
+  ],
+  "field_accuracy": "All new difficult-state32^3 comparisons pass the predeclared velocity/helicity/energy targets.",
+  "empirical_numerical_uncertainty": "Up to0.2092 at equal native time,0.2185 event-aligned over partial second-setting support through t0.8724 (tau<=1.3868); no uniform bound at t1.2 or1.4.",
+  "calibration_note": "Selection used geometry/control/operation budgets, not paper closeness. The best numerical paper RMSE is the retained64-node curve, which was deliberately not selected."
+}

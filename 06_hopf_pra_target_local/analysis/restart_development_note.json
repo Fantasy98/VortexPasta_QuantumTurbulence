@@ -1,0 +1,5 @@
+{
+  "first_check": "Stored geometry/first helicity and five-step position/helicity tolerances passed; strict bitwise equality of subsequent adaptive dt fields failed. Source init recomputes dt and dt_prev; both are restored before advancing.",
+  "followup": "Record numerical differences in every time field; require integer counters exact, all time differences below1e-13 and geometry/helicity below1e-10. This allows floating summation/FFTW roundoff; it is not permission to reset counters or clocks.",
+  "note": "Original failed invocation log is preserved."
+}

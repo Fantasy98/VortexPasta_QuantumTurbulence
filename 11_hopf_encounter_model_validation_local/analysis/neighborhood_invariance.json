@@ -1,0 +1,162 @@
+[
+  {
+    "state": "half_29",
+    "half_length": 0.004,
+    "endpoint_error": 8.222488910419205e-14,
+    "old_chord": 0.015986835065329847,
+    "removed_arclength": 0.016,
+    "exchange_chord": 0.08182145648705286,
+    "length_gate": "false",
+    "physical_eligibility": "unsupported"
+  },
+  {
+    "state": "half_29",
+    "half_length": 0.02,
+    "endpoint_error": 1.1057732150366857e-14,
+    "old_chord": 0.07798743794659202,
+    "removed_arclength": 0.08,
+    "exchange_chord": 0.09647349850662726,
+    "length_gate": "false",
+    "physical_eligibility": "unsupported"
+  },
+  {
+    "state": "b_15",
+    "half_length": 0.004,
+    "endpoint_error": 8.381529440513477e-14,
+    "old_chord": 0.01598678994207106,
+    "removed_arclength": 0.016,
+    "exchange_chord": 0.08182131498840317,
+    "length_gate": "false",
+    "physical_eligibility": "unsupported"
+  },
+  {
+    "state": "b_15",
+    "half_length": 0.02,
+    "endpoint_error": 1.1957467920563633e-14,
+    "old_chord": 0.07797464605905616,
+    "removed_arclength": 0.08,
+    "exchange_chord": 0.09651190846494326,
+    "length_gate": "false",
+    "physical_eligibility": "unsupported"
+  },
+  {
+    "state": "b_00",
+    "half_length": 0.004,
+    "endpoint_error": 7.671311721569361e-14,
+    "old_chord": 0.015987481915625996,
+    "removed_arclength": 0.016,
+    "exchange_chord": 0.08137919077813405,
+    "length_gate": "false",
+    "physical_eligibility": "unsupported"
+  },
+  {
+    "state": "b_00",
+    "half_length": 0.02,
+    "endpoint_error": 1.1891312680308527e-14,
+    "old_chord": 0.07815220546759438,
+    "removed_arclength": 0.08,
+    "exchange_chord": 0.09538435452263594,
+    "length_gate": "false",
+    "physical_eligibility": "unsupported"
+  },
+  {
+    "state": "a_10",
+    "half_length": 0.004,
+    "endpoint_error": 7.687747330600701e-14,
+    "old_chord": 0.015987144003928432,
+    "removed_arclength": 0.016,
+    "exchange_chord": 0.0817738605972628,
+    "length_gate": "false",
+    "physical_eligibility": "unsupported"
+  },
+  {
+    "state": "a_10",
+    "half_length": 0.02,
+    "endpoint_error": 1.1949218545369531e-14,
+    "old_chord": 0.07807741980280816,
+    "removed_arclength": 0.08,
+    "exchange_chord": 0.09613861335381743,
+    "length_gate": "false",
+    "physical_eligibility": "unsupported"
+  },
+  {
+    "state": "a_15",
+    "half_length": 0.004,
+    "endpoint_error": 8.150700652900185e-14,
+    "old_chord": 0.015986792245187433,
+    "removed_arclength": 0.016,
+    "exchange_chord": 0.08182138101292435,
+    "length_gate": "false",
+    "physical_eligibility": "unsupported"
+  },
+  {
+    "state": "a_15",
+    "half_length": 0.02,
+    "endpoint_error": 7.49708873476879e-15,
+    "old_chord": 0.07797463964377253,
+    "removed_arclength": 0.08,
+    "exchange_chord": 0.09651189683831257,
+    "length_gate": "false",
+    "physical_eligibility": "unsupported"
+  },
+  {
+    "state": "half_30",
+    "half_length": 0.004,
+    "endpoint_error": 8.517719028776217e-14,
+    "old_chord": 0.015986792244253374,
+    "removed_arclength": 0.016,
+    "exchange_chord": 0.08182138120716415,
+    "length_gate": "false",
+    "physical_eligibility": "unsupported"
+  },
+  {
+    "state": "half_30",
+    "half_length": 0.02,
+    "endpoint_error": 1.0068198762484779e-14,
+    "old_chord": 0.07797463985699328,
+    "removed_arclength": 0.08,
+    "exchange_chord": 0.09651189635795446,
+    "length_gate": "false",
+    "physical_eligibility": "unsupported"
+  },
+  {
+    "state": "a_00",
+    "half_length": 0.004,
+    "endpoint_error": 7.578847845246988e-14,
+    "old_chord": 0.01598748191562728,
+    "removed_arclength": 0.016,
+    "exchange_chord": 0.08137919077813452,
+    "length_gate": "false",
+    "physical_eligibility": "unsupported"
+  },
+  {
+    "state": "a_00",
+    "half_length": 0.02,
+    "endpoint_error": 1.1417498175509914e-14,
+    "old_chord": 0.07815220546759216,
+    "removed_arclength": 0.08,
+    "exchange_chord": 0.0953843545226366,
+    "length_gate": "false",
+    "physical_eligibility": "unsupported"
+  },
+  {
+    "state": "a_14",
+    "half_length": 0.004,
+    "endpoint_error": 8.240098923231174e-14,
+    "old_chord": 0.015986875748124303,
+    "removed_arclength": 0.016,
+    "exchange_chord": 0.08182043883898164,
+    "length_gate": "false",
+    "physical_eligibility": "unsupported"
+  },
+  {
+    "state": "a_14",
+    "half_length": 0.02,
+    "endpoint_error": 9.627624648035926e-15,
+    "old_chord": 0.0779996477348025,
+    "removed_arclength": 0.08,
+    "exchange_chord": 0.0964354054227856,
+    "length_gate": "false",
+    "physical_eligibility": "unsupported"
+  }
+]

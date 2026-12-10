@@ -1,0 +1,12 @@
+fftw_runtime_version = "3.3.11"
+fftw_threads = 4
+manifest_sha256 = "5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d"
+julia_threads = 4
+fftw_version = "3.3.11"
+package_source = "/home/yuninw/.julia/packages/VortexPasta/3Josz/src/VortexPasta.jl"
+VortexPasta = "0.34.19"
+project = "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/Project.toml"
+blas_threads = 1
+fftw_provider = "fftw"
+fftw_thread_policy = "blocked CPU NUFFT planning sets FFTW threads to Julia worker count"
+julia = "1.13.1"

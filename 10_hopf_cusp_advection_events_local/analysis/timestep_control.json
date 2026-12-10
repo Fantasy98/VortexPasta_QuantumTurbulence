@@ -1,0 +1,231 @@
+{
+  "coarse": {
+    "full_step_with_output_events_seconds": [
+      2.421452045440674,
+      0.1120290756225586,
+      0.10560488700866699,
+      0.14516115188598633,
+      0.10389304161071777,
+      0.10553407669067383,
+      0.14977407455444336,
+      0.10572695732116699,
+      0.10511207580566406,
+      0.10438299179077148,
+      0.11785888671875,
+      0.13883304595947266,
+      0.10403203964233398,
+      0.14727497100830078,
+      0.10994696617126465
+    ],
+    "step_wall_seconds": [
+      2.207824962,
+      0.056509278,
+      0.054551702,
+      0.062503664,
+      0.055189326,
+      0.053972835,
+      0.054261902,
+      0.052534268,
+      0.05301274,
+      0.055364069,
+      0.05355948,
+      0.084446568,
+      0.05448767,
+      0.098508723,
+      0.052885057
+    ],
+    "requested_elapsed": 0.02,
+    "fixed_step_requested": 1e-05,
+    "reason": "approaching_encounter",
+    "mean_step_seconds": 0.20330748293333337,
+    "native_final_time": 0.6221148108727399,
+    "rejected": 0,
+    "achieved_elapsed": 0.00014999999999931735,
+    "steps": 15
+  },
+  "fine": {
+    "full_step_with_output_events_seconds": [
+      2.3342790603637695,
+      0.10787606239318848,
+      0.148453950881958,
+      0.10715508460998535,
+      0.10489296913146973,
+      0.10289406776428223,
+      0.14909696578979492,
+      0.14020109176635742,
+      0.12307095527648926,
+      0.1584169864654541,
+      0.15196609497070312,
+      0.12148785591125488,
+      0.10114002227783203,
+      0.12115001678466797,
+      0.1354069709777832,
+      0.1238560676574707,
+      0.1294081211090088,
+      0.10502004623413086,
+      0.15261316299438477,
+      0.1081540584564209,
+      0.10488510131835938,
+      0.10506701469421387,
+      0.10496997833251953,
+      0.14658284187316895,
+      0.15106415748596191,
+      0.14577913284301758,
+      0.11420702934265137,
+      0.11469507217407227,
+      0.1198279857635498,
+      0.14928293228149414
+    ],
+    "step_wall_seconds": [
+      2.201503974,
+      0.057515369,
+      0.053233095,
+      0.054823023,
+      0.054050766,
+      0.052036637,
+      0.067199395,
+      0.052825123,
+      0.062448848,
+      0.053833168,
+      0.09965483,
+      0.067532773,
+      0.05297432,
+      0.060199706,
+      0.084758865,
+      0.068592449,
+      0.07777844,
+      0.055216979,
+      0.058450025,
+      0.056705075,
+      0.052799909,
+      0.053780008,
+      0.053269912,
+      0.063486052,
+      0.100609089,
+      0.094161935,
+      0.052186918,
+      0.065366453,
+      0.053555109,
+      0.093296265
+    ],
+    "requested_elapsed": 0.02,
+    "fixed_step_requested": 5e-06,
+    "reason": "approaching_encounter",
+    "mean_step_seconds": 0.13579481699999998,
+    "native_final_time": 0.6221148108727416,
+    "rejected": 0,
+    "achieved_elapsed": 0.00015000000000098268,
+    "steps": 30
+  },
+  "common_elapsed": 0.00014999999999931735,
+  "requested_elapsed": 0.02,
+  "native_history_max_absolute": 1.0057101533789137e-06,
+  "native_endpoint_difference": -1.0136984363029455e-08,
+  "same_endpoint": true,
+  "shape_distances": [
+    4.1722583723821066e-10,
+    4.744435290221817e-10,
+    4.74159239577097e-10
+  ],
+  "shape_sampling_change": 2.8428944508475455e-13,
+  "geometric_H_endpoint_difference": 4.0952508051361747e-10,
+  "fine_geometry": {
+    "file": "analysis/geometry/resolved_a_fixed_requested_halfdt.csv",
+    "values": [
+      {
+        "nodes_per_loop": [
+          2048
+        ],
+        "writhe": -1.856885202750571,
+        "linking": 0,
+        "H_centerline": -1.856885202750571
+      },
+      {
+        "nodes_per_loop": [
+          4096
+        ],
+        "writhe": -1.8570061801484716,
+        "linking": 0,
+        "H_centerline": -1.8570061801484716
+      },
+      {
+        "nodes_per_loop": [
+          8192
+        ],
+        "writhe": -1.8570364913474788,
+        "linking": 0,
+        "H_centerline": -1.8570364913474788
+      }
+    ],
+    "finest_change": 3.0311199007204692e-05,
+    "max_nearest_image_link": 4.921646084239498e-16,
+    "winding": [
+      [
+        6.007714398319976e-16,
+        0.0,
+        0.0
+      ]
+    ],
+    "extent": [
+      2.941581058226021,
+      2.031409112749688,
+      2.0314091127497176
+    ],
+    "compact_lift_checks_pass": true,
+    "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+  },
+  "independent_events": {
+    "4": {
+      "factor": 4,
+      "subintervals": 1312,
+      "conservative_candidates": 775,
+      "optimized_pairs": 775,
+      "minima": [
+        {
+          "parameters": [
+            5.686876168926573,
+            12.358605525769487
+          ],
+          "distance": 0.04062653246564578,
+          "distance_core_radii": 40.62653246564578,
+          "tangent_cosine": -0.9889556774794271,
+          "stationarity_residual": 7.9732227764584e-16,
+          "hessian_min_eigenvalue": 0.9731213131889159,
+          "arclength_positions": [
+            5.690994487599397,
+            12.374878344179569
+          ],
+          "arclength_gap": 6.683883856580172
+        }
+      ],
+      "method": "Padded Bernstein bounding boxes under nearest periodic image; subinterval bounded optimization plus continuous cross-boundary stationary/Hessian check; physical arclength exclusion 0.2 and parameter deduplication. Floating bounds/optimization are not a certified all-minima algorithm."
+    },
+    "8": {
+      "factor": 8,
+      "subintervals": 2624,
+      "conservative_candidates": 2861,
+      "optimized_pairs": 2861,
+      "minima": [
+        {
+          "parameters": [
+            5.686876168926573,
+            12.358605525769487
+          ],
+          "distance": 0.04062653246564578,
+          "distance_core_radii": 40.62653246564578,
+          "tangent_cosine": -0.9889556774794271,
+          "stationarity_residual": 7.9732227764584e-16,
+          "hessian_min_eigenvalue": 0.9731213131889159,
+          "arclength_positions": [
+            5.690989576049365,
+            12.37487343262955
+          ],
+          "arclength_gap": 6.683883856580168
+        }
+      ],
+      "method": "Padded Bernstein bounding boxes under nearest periodic image; subinterval bounded optimization plus continuous cross-boundary stationary/Hessian check; physical arclength exclusion 0.2 and parameter deduplication. Floating bounds/optimization are not a certified all-minima algorithm."
+    }
+  },
+  "note": "Same requested0.02 window; both stopped by unchanged encounter guard. History interpolation comparison includes interpolation error at half-step times, separately retain exact shared-time maximum below.",
+  "native_history_max_at_exact_common_steps": 1.0136978811914332e-08
+}

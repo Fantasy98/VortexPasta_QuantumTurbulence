@@ -1,0 +1,123 @@
+[a_00_saved]
+fast_checked_pairs = 53628
+distance_actual_candidate_count = 0
+
+    [a_00_saved.distance_near_counts]
+    curved_distance = 403
+    length = 41
+
+    [a_00_saved.fast_all_pair_counts]
+    approach = 84
+    neighbour = 656
+    node_distance = 52800
+    closer_endpoint = 88
+
+    [a_00_saved.fast_actual_cell_counts]
+    approach = 84
+    neighbour = 458
+    node_distance = 362
+    closer_endpoint = 88
+
+[a_00_inserted]
+fast_checked_pairs = 62481
+distance_actual_candidate_count = 0
+
+    [a_00_inserted.distance_near_counts]
+    curved_distance = 908
+    length = 141
+
+    [a_00_inserted.fast_all_pair_counts]
+    approach = 228
+    neighbour = 708
+    node_distance = 61131
+    closer_endpoint = 414
+
+    [a_00_inserted.fast_actual_cell_counts]
+    approach = 228
+    neighbour = 510
+    node_distance = 857
+    closer_endpoint = 414
+
+[a_15_saved]
+fast_checked_pairs = 53628
+distance_actual_candidate_count = 0
+
+    [a_15_saved.distance_near_counts]
+    curved_distance = 409
+    length = 37
+
+    [a_15_saved.fast_all_pair_counts]
+    approach = 111
+    neighbour = 656
+    node_distance = 52802
+    closer_endpoint = 59
+
+    [a_15_saved.fast_actual_cell_counts]
+    approach = 111
+    neighbour = 458
+    node_distance = 360
+    closer_endpoint = 59
+
+[a_15_inserted]
+fast_checked_pairs = 62481
+distance_actual_candidate_count = 0
+
+    [a_15_inserted.distance_near_counts]
+    curved_distance = 918
+    length = 131
+
+    [a_15_inserted.fast_all_pair_counts]
+    length = 1
+    approach = 366
+    neighbour = 708
+    node_distance = 61139
+    closer_endpoint = 267
+
+    [a_15_inserted.fast_actual_cell_counts]
+    length = 1
+    approach = 366
+    neighbour = 510
+    node_distance = 857
+    closer_endpoint = 267
+
+[b_15_saved]
+fast_checked_pairs = 52326
+distance_actual_candidate_count = 0
+
+    [b_15_saved.distance_near_counts]
+    curved_distance = 365
+    length = 37
+
+    [b_15_saved.fast_all_pair_counts]
+    approach = 87
+    neighbour = 648
+    node_distance = 51536
+    closer_endpoint = 55
+
+    [b_15_saved.fast_actual_cell_counts]
+    approach = 87
+    neighbour = 450
+    node_distance = 314
+    closer_endpoint = 55
+
+[b_15_inserted]
+fast_checked_pairs = 60378
+distance_actual_candidate_count = 0
+
+    [b_15_inserted.distance_near_counts]
+    curved_distance = 802
+    length = 131
+
+    [b_15_inserted.fast_all_pair_counts]
+    length = 1
+    approach = 312
+    neighbour = 696
+    node_distance = 59114
+    closer_endpoint = 255
+
+    [b_15_inserted.fast_actual_cell_counts]
+    length = 1
+    approach = 312
+    neighbour = 498
+    node_distance = 755
+    closer_endpoint = 255

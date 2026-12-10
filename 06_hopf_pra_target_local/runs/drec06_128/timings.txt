@@ -1,0 +1,39 @@
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                     Time                             Allocations
+                                                       ────────────────────────────────    ──────────────────────────────────
+                  Tot / % measured:                              225s / 95.8%                       8.50GiB / 80.3%
+ ────────────────────────────────────────────────────  ────────────────────────────────    ──────────────────────────────────
+ Section                                       ncalls    time    %tot     avg                alloc    %tot      avg
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Update values at nodes                         25.7k    123s   57.2%  4.78ms  ████▋       5.87GiB   86.1%   240KiB  ██████▉
+ └─ Biot-Savart (full)                          25.7k    122s   56.8%  4.75ms  ████▌       5.78GiB   84.8%   236KiB  ██████▊
+    ├─ Long-range component (async)             25.7k   74.4s   34.6%  2.89ms  ██▊         3.19GiB   46.8%   130KiB  ███▊
+    │  ├─ Vorticity to Fourier                  25.7k   52.5s   24.4%  2.04ms  ██          1.28GiB   18.8%  52.4KiB  █▌
+    │  ├─ Interpolate to physical               32.1k   18.0s    8.4%   561μs  ▋           1.41GiB   20.7%  46.1KiB  █▋
+    │  ├─ Velocity field (Fourier)              25.7k   2.20s    1.0%  85.4μs  ▏           99.1MiB    1.4%  3.95KiB  ▏
+    │  ├─ Copy point charges (host -> device)   25.7k   1.17s    0.5%  45.5μs               346MiB    5.0%  13.8KiB  ▍
+    │  ├─ Streamfunction field (Fourier)        6.43k   329ms    0.2%  51.1μs              30.4MiB    0.4%  4.84KiB
+    │  ├─ Process point charges                 25.7k  17.8ms    0.0%   693ns              22.0KiB    0.0%    0.88B
+    │  └─ Synchronise GPU                       25.7k   559μs    0.0%  21.8ns                    ∅       ∅        ∅
+    ├─ Short-range component (async)            25.7k   38.8s   18.0%  1.51ms  █▌          1.11GiB   16.2%  45.1KiB  █▎
+    │  ├─ Pair interactions                     25.7k   35.0s   16.3%  1.36ms  █▎           193MiB    2.8%  7.70KiB  ▎
+    │  ├─ Copy point charges (host -> device)   51.4k   1.75s    0.8%  34.0μs  ▏            693MiB    9.9%  13.8KiB  ▊
+    │  ├─ Remove self-interactions              25.7k   1.13s    0.5%  43.9μs              73.3MiB    1.0%  2.92KiB  ▏
+    │  ├─ Process point charges                 25.7k   541ms    0.3%  21.1μs              89.5MiB    1.3%  3.57KiB  ▏
+    │  ├─ Local term (LIA)                      25.7k   275ms    0.1%  10.7μs              54.1MiB    0.8%  2.16KiB
+    │  └─ Synchronise GPU                       25.7k   755μs    0.0%  29.4ns                    ∅       ∅        ∅
+    ├─ CPU-only operations (synchronous)        25.7k   3.24s    1.5%   126μs  ▏            792MiB   11.3%  31.5KiB  ▉
+    │  └─ Add local integrals                   25.7k   3.23s    1.5%   126μs  ▏            792MiB   11.3%  31.5KiB  ▉
+    ├─ Add point charges                        25.7k   2.18s    1.0%  84.9μs  ▏            208MiB    3.0%  8.29KiB  ▎
+    ├─ Copy output (device -> host)             51.4k   521ms    0.2%  10.1μs               151MiB    2.2%  3.01KiB  ▏
+    └─ Wait for async task to finish            51.4k  17.0ms    0.0%   331ns                    ∅       ∅        ∅
+ After advection                                6.43k   90.6s   42.1%  14.1ms  ███▍         789MiB   11.3%   126KiB  ▉
+ ├─ Reconnect                                   6.43k   89.1s   41.4%  13.9ms  ███▍         148MiB    2.1%  23.5KiB  ▏
+ │  ├─ Reconnection pass                        6.43k   61.9s   28.8%  9.62ms  ██▎          123MiB    1.8%  19.6KiB  ▏
+ │  ├─ Set points (with vel.)                   6.43k   27.2s   12.7%  4.23ms  █           22.0MiB    0.3%  3.51KiB
+ │  └─ Reconstruct filaments                        1  12.5ms    0.0%  12.5ms              2.12MiB    0.0%  2.12MiB
+ └─ Fold and refine                             6.43k   432ms    0.2%  67.2μs              12.3MiB    0.2%  1.96KiB
+ Advect filaments                               25.7k   1.14s    0.5%  44.5μs               106MiB    1.5%  4.21KiB  ▏
+ Prepare interpolable fields                    6.43k   380ms    0.2%  59.0μs              79.5MiB    1.1%  12.7KiB  ▏
+ Resize timestepping cache                      6.43k  9.63ms    0.0%  1.50μs               170KiB    0.0%    27.1B
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────

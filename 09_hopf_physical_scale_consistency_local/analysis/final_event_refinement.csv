@@ -1,0 +1,10 @@
+case,factor,minimum_distance,approaching_local_minima
+physical_original_common,4,0.041377012558676034,0
+physical_original_common,8,0.04124231438611706,0
+physical_original_common,16,0.041158275401669275,0
+physical_inserted_common,4,0.04079951556551473,1
+physical_inserted_common,8,0.040706598124751615,1
+physical_inserted_common,16,0.04064781938645964,4
+baseline_inserted_common,4,0.04079733460262155,1
+baseline_inserted_common,8,0.04070441796626815,1
+baseline_inserted_common,16,0.04064561681803171,4

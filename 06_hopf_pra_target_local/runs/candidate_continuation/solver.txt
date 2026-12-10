@@ -1,0 +1,26 @@
+VortexFilamentSolver with fields:
+ ├─ prob: VortexFilamentProblem with fields:
+ │  ├─ p: ParamsBiotSavart{Float64}(Γ ≈ 2.08, a ≈ 0.001, Δ ≈ 0.615, splitting = KaiserBesselSplitting(Ls ≈ (6.28, 6.28, 6.28), rcut ≈ 1.2, Ns = (32, 32, 32), β ≈ 18.0, rtol ≈ 1.0e-8), …)
+ │  ├─ tspan: (1.2, 1.4) -- simulation timespan
+ │  └─ fs: 1-element VectorOfVectors -- vortex filaments at t = 1.2
+ ├─ fs: 1-element VectorOfVectors -- vortex filaments
+ ├─ vL: 1-element VectorOfVectors -- vortex line velocity (vs + mutual friction + forcing)
+ ├─ vs: 1-element VectorOfVectors -- self-induced superfluid velocity
+ ├─ ψs: 1-element VectorOfVectors -- streamfunction vector
+ ├─ time: TimeInfo(nstep = 10407, t = 1.2, dt = 7.65675006741109e-5, dt_prev = 4.870194743400447e-5, nrejected = 0)
+ ├─ stats: VortexPasta.Timestepping.SimulationStats{Float64}(...)
+ ├─ dtmin: 0.0
+ ├─ refinement: BoundedCurvature(RefineBasedOnCurvature(0.5, 0.2; ℓ_max = 0.06871543986413674, ℓ_min = 0.016), 0.016, 0.06871543986413674, 6, true)
+ ├─ adaptivity: AdaptBasedOnVelocity(0.004785539561966666; safety_factor = 0.8) | MaximumTimestep(0.001) | AdaptBasedOnSegmentLength(0.25)
+ ├─ reconnect: ReconnectFast(0.06; nthreads = 1, max_passes = 2, use_velocity = true, cos_max = 0.97, decrease_length = true)
+ ├─ fast_term: LocalTerm(nothing)
+ ├─ LIA: false
+ ├─ fold_periodic: false
+ ├─ reparametrise_arclength: false
+ ├─ cache_bs: BiotSavartCache
+ ├─ cache_timestepper: TemporalSchemeCache(RK4())
+ ├─ step_diagnostics: 1
+ ├─ step_adaptivity: 1
+ ├─ step_refinement: 1
+ ├─ step_reconnect: 1
+ └─ to: TimerOutputs.TimerOutput

@@ -1,0 +1,5 @@
+name = "resolved_b_native_short"
+representation = "resolved_b"
+policy = "native"
+duration = 0.0001
+step_cap = 0.00001

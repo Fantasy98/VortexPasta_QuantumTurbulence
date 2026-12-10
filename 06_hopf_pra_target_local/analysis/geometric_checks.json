@@ -1,0 +1,330 @@
+{
+  "states": {
+    "runs/curvature_floor128/operation_00002963_advected_dense.csv": {
+      "file": "runs/curvature_floor128/operation_00002963_advected_dense.csv",
+      "values": [
+        {
+          "nodes_per_loop": [
+            209,
+            209
+          ],
+          "writhe": 0.08208393754208448,
+          "linking": -0.9999999999999999,
+          "H_centerline": -1.9179160624579152
+        },
+        {
+          "nodes_per_loop": [
+            417,
+            417
+          ],
+          "writhe": 0.08237772855439904,
+          "linking": -1.0,
+          "H_centerline": -1.917622271445601
+        },
+        {
+          "nodes_per_loop": [
+            834,
+            834
+          ],
+          "writhe": 0.08245180797988708,
+          "linking": -1.0000000000000002,
+          "H_centerline": -1.9175481920201134
+        }
+      ],
+      "finest_change": 7.407942548764979e-05,
+      "max_nearest_image_link": 4.705950915411948e-16,
+      "winding": [
+        [
+          -1.4135798584282297e-16,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "extent": [
+        2.941603774157709,
+        2.025836763735485,
+        2.0258367637355237
+      ],
+      "compact_lift_checks_pass": true,
+      "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained.",
+      "native_H": -1.9175358855768336,
+      "native_minus_geometric": 1.2306443279763712e-05,
+      "nonlocal_distances": [
+        0.058244206388514914,
+        0.05815886251356425
+      ],
+      "distance_sampling_change": 8.534387495066215e-05,
+      "physical_arclength_exclusion": 1.0471975511965976
+    },
+    "runs/curvature_floor128/operation_00002963_refined_dense.csv": {
+      "file": "runs/curvature_floor128/operation_00002963_refined_dense.csv",
+      "values": [
+        {
+          "nodes_per_loop": [
+            435
+          ],
+          "writhe": -1.8567617005596437,
+          "linking": 0,
+          "H_centerline": -1.8567617005596437
+        },
+        {
+          "nodes_per_loop": [
+            870
+          ],
+          "writhe": -1.85781351398892,
+          "linking": 0,
+          "H_centerline": -1.85781351398892
+        },
+        {
+          "nodes_per_loop": [
+            1740
+          ],
+          "writhe": -1.8581196930673514,
+          "linking": 0,
+          "H_centerline": -1.8581196930673514
+        }
+      ],
+      "finest_change": 0.0003061790784313345,
+      "max_nearest_image_link": 2.629755498345486e-16,
+      "winding": [
+        [
+          -1.0601848938211722e-16,
+          0.0,
+          0.0
+        ]
+      ],
+      "extent": [
+        2.941603774157707,
+        2.030620509816312,
+        2.030620509816346
+      ],
+      "compact_lift_checks_pass": true,
+      "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained.",
+      "native_H": -1.858321244791172,
+      "native_minus_geometric": -0.0002015517238207476,
+      "nonlocal_distances": [
+        0.04236352795601757,
+        0.041908429384330745
+      ],
+      "distance_sampling_change": 0.0004550985716868239,
+      "physical_arclength_exclusion": 1.0471975511965976
+    },
+    "runs/curvature_floor128/curve_00010407_dense.csv": {
+      "file": "runs/curvature_floor128/curve_00010407_dense.csv",
+      "values": [
+        {
+          "nodes_per_loop": [
+            648
+          ],
+          "writhe": -2.2872741700016355,
+          "linking": 0,
+          "H_centerline": -2.2872741700016355
+        },
+        {
+          "nodes_per_loop": [
+            1296
+          ],
+          "writhe": -2.2960689061994755,
+          "linking": 0,
+          "H_centerline": -2.2960689061994755
+        },
+        {
+          "nodes_per_loop": [
+            2592
+          ],
+          "writhe": -2.2982948096673477,
+          "linking": 0,
+          "H_centerline": -2.2982948096673477
+        }
+      ],
+      "finest_change": 0.0022259034678722145,
+      "max_nearest_image_link": 2.569015738803648e-16,
+      "winding": [
+        [
+          -5.654319433712919e-16,
+          0.0,
+          0.0
+        ]
+      ],
+      "extent": [
+        3.1952750617877754,
+        2.710002421282839,
+        2.7100024212828786
+      ],
+      "compact_lift_checks_pass": true,
+      "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained.",
+      "native_H": -2.2968062868294927,
+      "native_minus_geometric": 0.0014885228378549442,
+      "nonlocal_distances": [
+        0.6010327379713954,
+        0.6009132697097453
+      ],
+      "distance_sampling_change": 0.00011946826165010194,
+      "physical_arclength_exclusion": 1.0471975511965976
+    },
+    "runs/curvature_validate/curve_00007485_dense.csv": {
+      "file": "runs/curvature_validate/curve_00007485_dense.csv",
+      "values": [
+        {
+          "nodes_per_loop": [
+            872
+          ],
+          "writhe": -2.435275015896054,
+          "linking": 0,
+          "H_centerline": -2.435275015896054
+        },
+        {
+          "nodes_per_loop": [
+            1743
+          ],
+          "writhe": -2.453659584745157,
+          "linking": 0,
+          "H_centerline": -2.453659584745157
+        },
+        {
+          "nodes_per_loop": [
+            3486
+          ],
+          "writhe": -2.458520491608689,
+          "linking": 0,
+          "H_centerline": -2.458520491608689
+        }
+      ],
+      "finest_change": 0.004860906863531689,
+      "max_nearest_image_link": 3.9097769082356967e-16,
+      "winding": [
+        [
+          -7.067899292141149e-17,
+          0.0,
+          0.0
+        ]
+      ],
+      "extent": [
+        3.083429358449084,
+        2.178477742695178,
+        2.17384501953136
+      ],
+      "compact_lift_checks_pass": true,
+      "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained.",
+      "native_H": -2.459662259476666,
+      "native_minus_geometric": -0.0011417678679772614,
+      "nonlocal_distances": [
+        0.489006331664334,
+        0.4889276926052605
+      ],
+      "distance_sampling_change": 7.863905907351532e-05,
+      "physical_arclength_exclusion": 1.0471975511965976
+    },
+    "runs/fine256/curve_00015751_dense.csv": {
+      "file": "runs/fine256/curve_00015751_dense.csv",
+      "values": [
+        {
+          "nodes_per_loop": [
+            896
+          ],
+          "writhe": -2.412815684970053,
+          "linking": 0,
+          "H_centerline": -2.412815684970053
+        },
+        {
+          "nodes_per_loop": [
+            1791
+          ],
+          "writhe": -2.428474945335035,
+          "linking": 0,
+          "H_centerline": -2.428474945335035
+        },
+        {
+          "nodes_per_loop": [
+            3582
+          ],
+          "writhe": -2.432695817245238,
+          "linking": 0,
+          "H_centerline": -2.432695817245238
+        }
+      ],
+      "finest_change": 0.004220871910202817,
+      "max_nearest_image_link": 6.271380172694773e-16,
+      "winding": [
+        [
+          3.5339496460705744e-16,
+          0.0,
+          0.0
+        ]
+      ],
+      "extent": [
+        3.238076851830333,
+        2.6642523581260886,
+        2.670773870949311
+      ],
+      "compact_lift_checks_pass": true,
+      "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained.",
+      "native_H": -2.434735271496443,
+      "native_minus_geometric": -0.0020394542512049973,
+      "nonlocal_distances": [
+        0.5850344603939522,
+        0.5818037569637503
+      ],
+      "distance_sampling_change": 0.003230703430201931,
+      "physical_arclength_exclusion": 1.0471975511965976
+    },
+    "runs/candidate_continuation/curve_00012974_dense.csv": {
+      "file": "runs/candidate_continuation/curve_00012974_dense.csv",
+      "values": [
+        {
+          "nodes_per_loop": [
+            684
+          ],
+          "writhe": -2.300939997831615,
+          "linking": 0,
+          "H_centerline": -2.300939997831615
+        },
+        {
+          "nodes_per_loop": [
+            1368
+          ],
+          "writhe": -2.311593921493351,
+          "linking": 0,
+          "H_centerline": -2.311593921493351
+        },
+        {
+          "nodes_per_loop": [
+            2736
+          ],
+          "writhe": -2.314489631729154,
+          "linking": 0,
+          "H_centerline": -2.314489631729154
+        }
+      ],
+      "finest_change": 0.0028957102358027065,
+      "max_nearest_image_link": 2.991260601300459e-16,
+      "winding": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "extent": [
+        2.4376516627943836,
+        2.833054569176503,
+        2.833054569176303
+      ],
+      "compact_lift_checks_pass": true,
+      "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained.",
+      "native_H": -2.313849640431999,
+      "native_minus_geometric": 0.0006399912971550847,
+      "nonlocal_distances": [
+        0.626055299743695,
+        0.6259814231365624
+      ],
+      "distance_sampling_change": 7.387660713265021e-05,
+      "physical_arclength_exclusion": 1.0471975511965976
+    }
+  }
+}

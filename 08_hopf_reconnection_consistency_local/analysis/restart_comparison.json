@@ -1,0 +1,17 @@
+{
+  "rows": 2502,
+  "native_interval": [
+    0.600221180439728,
+    0.799975738649873
+  ],
+  "max_absolute_differences": {
+    "t": 5.67323965583455e-14,
+    "dt": 7.81574241090488e-17,
+    "H_over_Gamma2": 2.0188295479783847e-12,
+    "length": 6.927791673660977e-14,
+    "energy": 4.996003610813204e-16,
+    "nodes": 0.0,
+    "reconnections": 0.0
+  },
+  "note": "Unchanged effective fast policy from shared exact checkpoint; comparison by accepted step; endpoint forced to0.8 excluded."
+}

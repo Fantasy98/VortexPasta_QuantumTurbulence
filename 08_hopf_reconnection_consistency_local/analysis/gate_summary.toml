@@ -1,0 +1,194 @@
+[approach_original]
+distance_scan_chord_cutoff = 0.12
+distance_actual_candidate_count = 0
+fast_checked_against_installed = 19044
+
+    [approach_original.distance_near_chord_counts]
+    curved_distance = 5
+
+    [approach_original.fast_operation]
+    H_before = -1.9496704387852732
+    spline_length_before = 13.2009891808231
+    delta_H = 0.0
+    spline_length_after = 13.2009891808231
+    polygon_length_before = 13.199563012022924
+    H_after = -1.9496704387852732
+    polygon_length_after = 13.199563012022924
+
+        [approach_original.fast_operation.result]
+        reconnection_length_loss = 0.0
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 0
+        npasses = 1
+
+    [approach_original.distance_operation]
+    H_before = -1.9496704387852732
+    spline_length_before = 13.2009891808231
+    delta_H = 0.0
+    spline_length_after = 13.2009891808231
+    polygon_length_before = 13.199563012022924
+    H_after = -1.9496704387852732
+    polygon_length_after = 13.199563012022924
+
+        [approach_original.distance_operation.result]
+        reconnection_length_loss = 0.0
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 0
+        npasses = 1
+
+    [approach_original.fast_cell_candidate_counts]
+    node_distance = 1
+
+    [approach_original.fast_all_crossloop_counts]
+    node_distance = 19044
+
+[precut_inserted]
+distance_scan_chord_cutoff = 0.12
+distance_actual_candidate_count = 0
+fast_checked_against_installed = 77284
+
+    [precut_inserted.distance_near_chord_counts]
+    curved_distance = 146
+    length = 6
+
+    [precut_inserted.fast_operation]
+    H_before = -1.9175263960689561
+    spline_length_before = 13.351554981545599
+    delta_H = 0.0
+    spline_length_after = 13.351554981545599
+    polygon_length_before = 13.351118741518729
+    H_after = -1.9175263960689561
+    polygon_length_after = 13.351118741518729
+
+        [precut_inserted.fast_operation.result]
+        reconnection_length_loss = 0.0
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 0
+        npasses = 1
+
+    [precut_inserted.distance_operation]
+    H_before = -1.9175263960689561
+    spline_length_before = 13.351554981545599
+    delta_H = 2.220446049250313e-16
+    spline_length_after = 13.351554981545599
+    polygon_length_before = 13.351118741518729
+    H_after = -1.917526396068956
+    polygon_length_after = 13.351118741518729
+
+        [precut_inserted.distance_operation.result]
+        reconnection_length_loss = 0.0
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 0
+        npasses = 1
+
+    [precut_inserted.fast_cell_candidate_counts]
+    length = 1
+    node_distance = 64
+    closer_endpoint = 2
+
+    [precut_inserted.fast_all_crossloop_counts]
+    length = 1
+    node_distance = 77281
+    closer_endpoint = 2
+
+[approach_inserted]
+distance_scan_chord_cutoff = 0.12
+distance_actual_candidate_count = 0
+fast_checked_against_installed = 76176
+
+    [approach_inserted.distance_near_chord_counts]
+    curved_distance = 13
+
+    [approach_inserted.fast_operation]
+    H_before = -1.9496675624661448
+    spline_length_before = 13.2009891808231
+    delta_H = -4.440892098500626e-16
+    spline_length_after = 13.2009891808231
+    polygon_length_before = 13.200632579417363
+    H_after = -1.9496675624661453
+    polygon_length_after = 13.200632579417363
+
+        [approach_inserted.fast_operation.result]
+        reconnection_length_loss = 0.0
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 0
+        npasses = 1
+
+    [approach_inserted.distance_operation]
+    H_before = -1.9496675624661448
+    spline_length_before = 13.2009891808231
+    delta_H = 0.0
+    spline_length_after = 13.2009891808231
+    polygon_length_before = 13.200632579417363
+    H_after = -1.9496675624661448
+    polygon_length_after = 13.200632579417363
+
+        [approach_inserted.distance_operation.result]
+        reconnection_length_loss = 0.0
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 0
+        npasses = 1
+
+    [approach_inserted.fast_cell_candidate_counts]
+    node_distance = 4
+
+    [approach_inserted.fast_all_crossloop_counts]
+    node_distance = 76176
+
+[precut_original]
+distance_scan_chord_cutoff = 0.12
+distance_actual_candidate_count = 2
+fast_checked_against_installed = 19321
+
+    [precut_original.distance_near_chord_counts]
+    curved_distance = 44
+    length = 2
+    accepted = 1
+
+    [precut_original.fast_operation]
+    H_before = -1.9175358855768332
+    spline_length_before = 13.3515549815456
+    delta_H = 0.0506240393366022
+    spline_length_after = 13.367820869004394
+    polygon_length_before = 13.349810957061232
+    H_after = -1.866911846240231
+    polygon_length_after = 13.344406562590184
+
+        [precut_original.fast_operation.result]
+        reconnection_length_loss = 0.0054043944710493175
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 1
+        npasses = 2
+
+    [precut_original.distance_operation]
+    H_before = -1.9175358855768336
+    spline_length_before = 13.351554981545599
+    delta_H = 0.0506240393366022
+    spline_length_after = 13.367820869004394
+    polygon_length_before = 13.349810957061232
+    H_after = -1.8669118462402314
+    polygon_length_after = 13.344406562590184
+
+        [precut_original.distance_operation.result]
+        reconnection_length_loss = 0.0054043944710493175
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 1
+        npasses = 1
+
+    [precut_original.fast_cell_candidate_counts]
+    accepted = 1
+    node_distance = 16
+    closer_endpoint = 1
+
+    [precut_original.fast_all_crossloop_counts]
+    accepted = 1
+    node_distance = 19319
+    closer_endpoint = 1

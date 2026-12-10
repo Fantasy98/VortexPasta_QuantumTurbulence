@@ -1,0 +1,364 @@
+{
+  "states": {
+    "baseline_inserted_common": {
+      "file": "analysis/geometry/baseline_inserted_common.csv",
+      "values": [
+        {
+          "nodes_per_loop": [
+            2048
+          ],
+          "writhe": -1.8588867992456295,
+          "linking": 0,
+          "H_centerline": -1.8588867992456295
+        },
+        {
+          "nodes_per_loop": [
+            4096
+          ],
+          "writhe": -1.859065694973012,
+          "linking": 0,
+          "H_centerline": -1.859065694973012
+        },
+        {
+          "nodes_per_loop": [
+            8192
+          ],
+          "writhe": -1.8591107588965148,
+          "linking": 0,
+          "H_centerline": -1.8591107588965148
+        }
+      ],
+      "finest_change": 4.5063923502786096e-05,
+      "max_nearest_image_link": 2.1286524821253224e-16,
+      "winding": [
+        [
+          -4.240739575284689e-16,
+          0.0,
+          0.0
+        ]
+      ],
+      "extent": [
+        2.9415764506248623,
+        2.0305681296514333,
+        2.0305681296514617
+      ],
+      "compact_lift_checks_pass": true,
+      "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained.",
+      "separation_exclusion_0p2": [
+        0.04065056009030008,
+        0.04065056009029986
+      ]
+    },
+    "baseline_original_common": {
+      "file": "analysis/geometry/baseline_original_common.csv",
+      "values": [
+        {
+          "nodes_per_loop": [
+            2048
+          ],
+          "writhe": -1.8578432645471272,
+          "linking": 0,
+          "H_centerline": -1.8578432645471272
+        },
+        {
+          "nodes_per_loop": [
+            4096
+          ],
+          "writhe": -1.8580028512727216,
+          "linking": 0,
+          "H_centerline": -1.8580028512727216
+        },
+        {
+          "nodes_per_loop": [
+            8192
+          ],
+          "writhe": -1.8580428451423852,
+          "linking": 0,
+          "H_centerline": -1.8580428451423852
+        }
+      ],
+      "finest_change": 3.999386966357932e-05,
+      "max_nearest_image_link": 3.724106506908942e-16,
+      "winding": [
+        [
+          -3.8873446106776316e-16,
+          0.0,
+          0.0
+        ]
+      ],
+      "extent": [
+        2.9415764092607772,
+        2.030736962403976,
+        2.030736962404003
+      ],
+      "compact_lift_checks_pass": true,
+      "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained.",
+      "separation_exclusion_0p2": [
+        0.041197049133071574,
+        0.041197049133071595
+      ]
+    },
+    "physical_inserted_common": {
+      "file": "analysis/geometry/physical_inserted_common.csv",
+      "values": [
+        {
+          "nodes_per_loop": [
+            2048
+          ],
+          "writhe": -1.858880770905713,
+          "linking": 0,
+          "H_centerline": -1.858880770905713
+        },
+        {
+          "nodes_per_loop": [
+            4096
+          ],
+          "writhe": -1.8590589201732888,
+          "linking": 0,
+          "H_centerline": -1.8590589201732888
+        },
+        {
+          "nodes_per_loop": [
+            8192
+          ],
+          "writhe": -1.8591037905192973,
+          "linking": 0,
+          "H_centerline": -1.8591037905192973
+        }
+      ],
+      "finest_change": 4.487034600852979e-05,
+      "max_nearest_image_link": 2.999025627378251e-16,
+      "winding": [
+        [
+          -8.481479150569378e-16,
+          0.0,
+          0.0
+        ]
+      ],
+      "extent": [
+        2.941576450551831,
+        2.0305658338738075,
+        2.0305658338738355
+      ],
+      "compact_lift_checks_pass": true,
+      "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained.",
+      "separation_exclusion_0p2": [
+        0.04065278030311814,
+        0.04065278030311834
+      ]
+    },
+    "physical_original": {
+      "file": "analysis/geometry/physical_original.csv",
+      "values": [
+        {
+          "nodes_per_loop": [
+            2048
+          ],
+          "writhe": -1.856611521112871,
+          "linking": 0,
+          "H_centerline": -1.856611521112871
+        },
+        {
+          "nodes_per_loop": [
+            4096
+          ],
+          "writhe": -1.8567932695718146,
+          "linking": 0,
+          "H_centerline": -1.8567932695718146
+        },
+        {
+          "nodes_per_loop": [
+            8192
+          ],
+          "writhe": -1.8568388610550408,
+          "linking": 0,
+          "H_centerline": -1.8568388610550408
+        }
+      ],
+      "finest_change": 4.5591483226248286e-05,
+      "max_nearest_image_link": 6.12643301924266e-16,
+      "winding": [
+        [
+          3.533949646070574e-17,
+          0.0,
+          0.0
+        ]
+      ],
+      "extent": [
+        2.941637551568527,
+        2.037981733787166,
+        2.0379817337872113
+      ],
+      "compact_lift_checks_pass": true,
+      "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained.",
+      "separation_exclusion_0p2": [
+        0.04121282296014192,
+        0.04118775837984838
+      ]
+    },
+    "physical_original_common": {
+      "file": "analysis/geometry/physical_original_common.csv",
+      "values": [
+        {
+          "nodes_per_loop": [
+            2048
+          ],
+          "writhe": -1.8579787855712575,
+          "linking": 0,
+          "H_centerline": -1.8579787855712575
+        },
+        {
+          "nodes_per_loop": [
+            4096
+          ],
+          "writhe": -1.858137924471607,
+          "linking": 0,
+          "H_centerline": -1.858137924471607
+        },
+        {
+          "nodes_per_loop": [
+            8192
+          ],
+          "writhe": -1.8581778037223546,
+          "linking": 0,
+          "H_centerline": -1.8581778037223546
+        }
+      ],
+      "finest_change": 3.9879250747665296e-05,
+      "max_nearest_image_link": 6.568866949541729e-16,
+      "winding": [
+        [
+          4.240739575284689e-16,
+          0.0,
+          0.0
+        ]
+      ],
+      "extent": [
+        2.9415764093840204,
+        2.0307145001150575,
+        2.030714500115085
+      ],
+      "compact_lift_checks_pass": true,
+      "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained.",
+      "separation_exclusion_0p2": [
+        0.04118734778651178,
+        0.041187347786511994
+      ]
+    },
+    "physical_original_halfdt_common": {
+      "file": "analysis/geometry/physical_original_halfdt_common.csv",
+      "values": [
+        {
+          "nodes_per_loop": [
+            2048
+          ],
+          "writhe": -1.8580552404420627,
+          "linking": 0,
+          "H_centerline": -1.8580552404420627
+        },
+        {
+          "nodes_per_loop": [
+            4096
+          ],
+          "writhe": -1.858206344042479,
+          "linking": 0,
+          "H_centerline": -1.858206344042479
+        },
+        {
+          "nodes_per_loop": [
+            8192
+          ],
+          "writhe": -1.8582440995618932,
+          "linking": 0,
+          "H_centerline": -1.8582440995618932
+        }
+      ],
+      "finest_change": 3.775551941420652e-05,
+      "max_nearest_image_link": 3.868018323550683e-16,
+      "winding": [
+        [
+          5.300924469105862e-16,
+          0.0,
+          0.0
+        ]
+      ],
+      "extent": [
+        2.9415764604533066,
+        2.0305426905797526,
+        2.0305426905797823
+      ],
+      "compact_lift_checks_pass": true,
+      "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained.",
+      "separation_exclusion_0p2": [
+        0.0410302289679236,
+        0.04103022896792315
+      ]
+    },
+    "shared_initial": {
+      "file": "analysis/geometry/shared_initial.csv",
+      "values": [
+        {
+          "nodes_per_loop": [
+            2048
+          ],
+          "writhe": -1.858073892102759,
+          "linking": 0,
+          "H_centerline": -1.858073892102759
+        },
+        {
+          "nodes_per_loop": [
+            4096
+          ],
+          "writhe": -1.858215072733147,
+          "linking": 0,
+          "H_centerline": -1.858215072733147
+        },
+        {
+          "nodes_per_loop": [
+            8192
+          ],
+          "writhe": -1.8582503654096074,
+          "linking": 0,
+          "H_centerline": -1.8582503654096074
+        }
+      ],
+      "finest_change": 3.529267646040779e-05,
+      "max_nearest_image_link": 3.8787168039245295e-16,
+      "winding": [
+        [
+          5.654319433712919e-16,
+          0.0,
+          0.0
+        ]
+      ],
+      "extent": [
+        2.941567102549719,
+        2.0295383825361135,
+        2.0295383825361393
+      ],
+      "compact_lift_checks_pass": true,
+      "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained.",
+      "separation_exclusion_0p2": [
+        0.04041898930095736,
+        0.04041898930095715
+      ]
+    }
+  },
+  "shape": {
+    "physical": {
+      "sampled_hausdorff_4096": 0.001492875461240922,
+      "sampled_hausdorff_8192": 0.0014928326768490294,
+      "method": "symmetric point-to-segment distance at common physical arclength fractions; four nearest segment midpoints"
+    },
+    "baseline": {
+      "sampled_hausdorff_4096": 0.0015369927978986166,
+      "sampled_hausdorff_8192": 0.001536950948400295,
+      "method": "symmetric point-to-segment distance at common physical arclength fractions; four nearest segment midpoints"
+    },
+    "timestep": {
+      "sampled_hausdorff_4096": 0.0004244373533809573,
+      "sampled_hausdorff_8192": 0.0004244229352499091,
+      "method": "symmetric point-to-segment distance at common physical arclength fractions; four nearest segment midpoints"
+    }
+  }
+}

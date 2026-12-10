@@ -1,0 +1,80 @@
+Executed bounded study, 2026-10-28
+
+Working directory:
+/home/yuninw/codes/simulations/vortexPasta/05_hopf_kaiser_bessel_local
+
+All Julia launches used:
+julia --startup-file=no --threads=N --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases SCRIPT ARGUMENTS...
+
+monitor.py sets OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1, MKL_NUM_THREADS=1,
+JULIA_PKG_PRECOMPILE_AUTO=0, the cooperative stop-file path and an absolute
+process deadline capped by campaign.json. It samples actual Julia RSS, host
+available memory, project free disk and all new study output once per second.
+A shared lock prevents concurrent monitored Julia invocations. The heap hint
+is not a hard resident-memory limit. The active Manifest SHA256 is asserted.
+
+Historical launch commands, in order (all completed, no simulation resume):
+python3 monitor.py --threads 4 --seconds 650 bench4 benchmark.jl
+BENCH_MESHES=32,48 python3 monitor.py --threads 8 --seconds 250 bench8 benchmark.jl
+# The recorded selection rule chose mesh=32 and threads=4.
+python3 monitor.py --threads 4 --seconds 900 control64 dynamics.jl control64 64
+python3 monitor.py --threads 4 --seconds 1100 fine128 dynamics.jl fine128 128
+BENCH_TAG=evolved BENCH_MESHES=32 python3 monitor.py --threads 4 --seconds 180 evolved benchmark.jl runs/control64/operation_00000996_refined.jls runs/fine128/operation_00002959_refined.jls
+DIAGNOSTICS_EVERY_STEP=1 python3 monitor.py --threads 4 --seconds 300 control64_dense dynamics.jl control64_dense 64
+DIAGNOSTICS_EVERY_STEP=1 python3 monitor.py --threads 4 --seconds 800 halfdt128 dynamics.jl halfdt128 128 0.5
+python3 monitor.py --threads 4 --seconds 240 postcheck postcheck.jl
+BENCH_TAG=final_states BENCH_MESHES=32 python3 monitor.py --threads 4 --seconds 180 final_states benchmark.jl runs/halfdt128/operation_00005920_refined.jls runs/halfdt128/curve_00012853.jls runs/fine128/curve_00006427.jls runs/control64/curve_00002221.jls
+
+The public, reusable tuning entry point is now python3 tune.py. It runs the
+three 4-worker candidates, the two fastest passing candidates at 8 workers,
+and selection.py, enforcing a maximum 900-second tuning phase inside the
+campaign. It refuses existing benchmarks. The executed equivalent commands
+above and the original selection.json are retained. Selection.py was checked
+against the retained benchmark rows and an all-candidates-fail case; no
+accuracy threshold is relaxed when no candidate passes.
+
+Historical helper-source copies are inside each run. benchmark.jl later
+added reference startup/cache instrumentation and serialized-spline input;
+these additions do not change benchmark configurations. common.jl now sets
+FFTW to the effective worker count explicitly and verifies it after planning.
+The old scripts set 1 before planning, but NonuniformFFTs 0.9.7 overrides it
+with the Julia worker count while constructing the actual plans. Thus all
+executed 4-worker trajectories used FFTW=4; bench8 used FFTW=8. Read
+provenance/fftw_accounting_correction.json and analysis/corrected_configuration.json.
+Original pre-planning metadata is preserved for audit, not treated as effective.
+
+Read-only reanalysis of retained results (no Julia trajectory is launched):
+python3 analyze.py
+python3 geometric.py
+python3 report.py
+
+geometric.py skips already analyzed geometry files. Its finest new checks
+sample the exact stored quintic spline 24 times per original segment, not a
+new fitted centerline. See analysis/geometric_checks.json for nested-sampling
+sensitivity, winding and image-linking checks. postcheck.jl verifies exact
+checkpoint-coordinate reloads, clocks, steps and reconnection counters and
+produces finer geometric samples and diagnostic/refinement comparisons.
+No checkpoint continuation trajectory was needed or claimed.
+
+To reproduce later, obtain a fresh bounded campaign rather than editing this
+campaign's clock or overwriting its results. This command only prepares a new,
+unused sibling directory and starts that new campaign's setup clock:
+python3 prepare_reproduction.py --destination ../06_hopf_kaiser_bessel_local
+
+Within that new directory, run python3 tune.py, inspect the selected settings
+and pilot estimates, and use new run names with the dynamics commands above.
+Use the actual selected Julia worker count for the new campaign. The explicit
+pinned project path stays unchanged. All useful computation must stop before
+minute 55, leaving five minutes of the one-hour budget for final outputs.
+The report.py narrative contains historical notes specific to this study;
+review those notes when adapting it for a new campaign. Do not automatically
+repeat the diagnostic replay or extra tests if a new uncertainty does not
+justify them. No new reproduction campaign was prepared or run here.
+
+The stored VTKHDF checkpoints can be loaded with
+load_checkpoint(path, Float64, QuinticSplineMethod()) and passed to
+VortexFilamentProblem(checkpoint, remaining_physical_duration, parameters).
+The saved configuration must also be reapplied (RK4, refinement, all adaptive
+caps, ReconnectFast, continuous coordinates). VortexPasta restores the saved
+clock and cumulative counters. The current dynamics CLI intentionally refuses
+existing run directories; it does not silently resume or extend this campaign.

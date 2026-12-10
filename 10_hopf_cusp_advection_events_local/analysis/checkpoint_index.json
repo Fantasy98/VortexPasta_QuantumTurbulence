@@ -1,0 +1,418 @@
+{
+  "resolved_a_fixed_half": {
+    "completion": {
+      "fixed_step_requested": 5e-06,
+      "step_wall_seconds": [
+        0.050942223,
+        0.052005125
+      ],
+      "requested_elapsed": 1e-05,
+      "native_final_time": 0.6219748108727405,
+      "reason": "complete",
+      "mean_step_seconds": 0.051473674,
+      "rejected": 0,
+      "achieved_elapsed": 9.99999999995449e-06,
+      "steps": 2
+    },
+    "initial_sha256": "262b4f34c1fe147b102cd6714ee343354ae33da38767aa97d0d74b7b4b6763fe",
+    "final_sha256": "8f600efe85d7dd46cbc552eac92fe22fed011ba353a947e3f039ff2dedf07dad",
+    "final_path": "runs/resolved_a_fixed_half/final.jls",
+    "accepted_checkpoints": 3
+  },
+  "resolved_a_fixed_one": {
+    "completion": {
+      "fixed_step_requested": 1e-05,
+      "step_wall_seconds": [
+        0.05044814
+      ],
+      "requested_elapsed": 1e-05,
+      "native_final_time": 0.6219748108727405,
+      "reason": "complete",
+      "mean_step_seconds": 0.05044814,
+      "rejected": 0,
+      "achieved_elapsed": 9.99999999995449e-06,
+      "steps": 1
+    },
+    "initial_sha256": "1e8828d08eee649924e040f5e3e5213a8d2848d8ce685bf0ef5b72bd42169dcf",
+    "final_sha256": "7707aab08f9d2a2d758b60351884ca3be30c4a2346d7ef9da9863d1a63858dd4",
+    "final_path": "runs/resolved_a_fixed_one/final.jls",
+    "accepted_checkpoints": 2
+  },
+  "resolved_a_fixed_requested": {
+    "completion": {
+      "full_step_with_output_events_seconds": [
+        2.421452045440674,
+        0.1120290756225586,
+        0.10560488700866699,
+        0.14516115188598633,
+        0.10389304161071777,
+        0.10553407669067383,
+        0.14977407455444336,
+        0.10572695732116699,
+        0.10511207580566406,
+        0.10438299179077148,
+        0.11785888671875,
+        0.13883304595947266,
+        0.10403203964233398,
+        0.14727497100830078,
+        0.10994696617126465
+      ],
+      "step_wall_seconds": [
+        2.207824962,
+        0.056509278,
+        0.054551702,
+        0.062503664,
+        0.055189326,
+        0.053972835,
+        0.054261902,
+        0.052534268,
+        0.05301274,
+        0.055364069,
+        0.05355948,
+        0.084446568,
+        0.05448767,
+        0.098508723,
+        0.052885057
+      ],
+      "requested_elapsed": 0.02,
+      "fixed_step_requested": 1e-05,
+      "reason": "approaching_encounter",
+      "mean_step_seconds": 0.20330748293333337,
+      "native_final_time": 0.6221148108727399,
+      "rejected": 0,
+      "achieved_elapsed": 0.00014999999999931735,
+      "steps": 15
+    },
+    "initial_sha256": "78b277343155aea6d23e97d12893f6a0ff536a9659400adb9bcae705eb4a6806",
+    "final_sha256": "5010c9bcc71392a75e5829cc0f70ff2c5be071b3d7c60da0e294ac9ee3319d03",
+    "final_path": "runs/resolved_a_fixed_requested/final.jls",
+    "accepted_checkpoints": 16
+  },
+  "resolved_a_fixed_requested_halfdt": {
+    "completion": {
+      "full_step_with_output_events_seconds": [
+        2.3342790603637695,
+        0.10787606239318848,
+        0.148453950881958,
+        0.10715508460998535,
+        0.10489296913146973,
+        0.10289406776428223,
+        0.14909696578979492,
+        0.14020109176635742,
+        0.12307095527648926,
+        0.1584169864654541,
+        0.15196609497070312,
+        0.12148785591125488,
+        0.10114002227783203,
+        0.12115001678466797,
+        0.1354069709777832,
+        0.1238560676574707,
+        0.1294081211090088,
+        0.10502004623413086,
+        0.15261316299438477,
+        0.1081540584564209,
+        0.10488510131835938,
+        0.10506701469421387,
+        0.10496997833251953,
+        0.14658284187316895,
+        0.15106415748596191,
+        0.14577913284301758,
+        0.11420702934265137,
+        0.11469507217407227,
+        0.1198279857635498,
+        0.14928293228149414
+      ],
+      "step_wall_seconds": [
+        2.201503974,
+        0.057515369,
+        0.053233095,
+        0.054823023,
+        0.054050766,
+        0.052036637,
+        0.067199395,
+        0.052825123,
+        0.062448848,
+        0.053833168,
+        0.09965483,
+        0.067532773,
+        0.05297432,
+        0.060199706,
+        0.084758865,
+        0.068592449,
+        0.07777844,
+        0.055216979,
+        0.058450025,
+        0.056705075,
+        0.052799909,
+        0.053780008,
+        0.053269912,
+        0.063486052,
+        0.100609089,
+        0.094161935,
+        0.052186918,
+        0.065366453,
+        0.053555109,
+        0.093296265
+      ],
+      "requested_elapsed": 0.02,
+      "fixed_step_requested": 5e-06,
+      "reason": "approaching_encounter",
+      "mean_step_seconds": 0.13579481699999998,
+      "native_final_time": 0.6221148108727416,
+      "rejected": 0,
+      "achieved_elapsed": 0.00015000000000098268,
+      "steps": 30
+    },
+    "initial_sha256": "0645da3b598ac6951185a691b911c281cb0a40effaa6955f894017a322e43fcd",
+    "final_sha256": "1fd1b591e3f3ecd0c33bd6a02037cbe150e7fff77a96dff4d34c80e9214edc5f",
+    "final_path": "runs/resolved_a_fixed_requested_halfdt/final.jls",
+    "accepted_checkpoints": 31
+  },
+  "resolved_a_fixed_short": {
+    "completion": {
+      "full_step_with_output_events_seconds": [
+        2.33917498588562,
+        0.13466596603393555,
+        0.10275506973266602,
+        0.14743804931640625,
+        0.120635986328125,
+        0.13525700569152832,
+        0.11472010612487793,
+        0.1359410285949707,
+        0.11093997955322266,
+        0.1030120849609375
+      ],
+      "step_wall_seconds": [
+        2.16504821,
+        0.065802228,
+        0.054086978,
+        0.096839462,
+        0.062346169,
+        0.083160769,
+        0.052503254,
+        0.085492395,
+        0.060434593,
+        0.053751098
+      ],
+      "requested_elapsed": 0.0001,
+      "fixed_step_requested": 1e-05,
+      "reason": "complete",
+      "mean_step_seconds": 0.27794651560000005,
+      "native_final_time": 0.6220648108727401,
+      "rejected": 0,
+      "achieved_elapsed": 9.99999999995449e-05,
+      "steps": 10
+    },
+    "initial_sha256": "d0922537cd82e25e69e60a3b11e13587c4e07170a15b212d42e5a8e7cffc4082",
+    "final_sha256": "c860ce2d76dd11fa721498a17aaba25b31335fdeed3c65ddf97a20a14fda42db",
+    "final_path": "runs/resolved_a_fixed_short/final.jls",
+    "accepted_checkpoints": 11
+  },
+  "resolved_a_native_half": {
+    "completion": {
+      "fixed_step_requested": 5e-06,
+      "step_wall_seconds": [
+        2.163635675,
+        0.054749875
+      ],
+      "requested_elapsed": 1e-05,
+      "native_final_time": 0.6219748108727405,
+      "reason": "complete",
+      "mean_step_seconds": 1.1091927750000001,
+      "rejected": 0,
+      "achieved_elapsed": 9.99999999995449e-06,
+      "steps": 2
+    },
+    "initial_sha256": "e2e5e5178b55bd470174492d508ff9bcd2e9859ccbd64daf42ad9d53600144a8",
+    "final_sha256": "9b7e5d5c5fbeb9d5d016a0feeffba697d9828b9b0d051c1c0c8c5f12a6840b4f",
+    "final_path": "runs/resolved_a_native_half/final.jls",
+    "accepted_checkpoints": 3
+  },
+  "resolved_a_native_one": {
+    "completion": {
+      "fixed_step_requested": 1e-05,
+      "step_wall_seconds": [
+        2.234222208
+      ],
+      "requested_elapsed": 1e-05,
+      "native_final_time": 0.6219748108727405,
+      "reason": "complete",
+      "mean_step_seconds": 2.234222208,
+      "rejected": 0,
+      "achieved_elapsed": 9.99999999995449e-06,
+      "steps": 1
+    },
+    "initial_sha256": "4851bf568c8ab91a25b36b927bc5b112f14ea366f66a1acaf9cdede0079d8be9",
+    "final_sha256": "1013060c2f554ddbd37a331174cad7afa3eb265158abe1222834301468888430",
+    "final_path": "runs/resolved_a_native_one/final.jls",
+    "accepted_checkpoints": 2
+  },
+  "resolved_b_fixed_half": {
+    "completion": {
+      "fixed_step_requested": 5e-06,
+      "step_wall_seconds": [
+        0.055086286,
+        0.048853878
+      ],
+      "requested_elapsed": 1e-05,
+      "native_final_time": 0.6219748108727405,
+      "reason": "complete",
+      "mean_step_seconds": 0.051970082,
+      "rejected": 0,
+      "achieved_elapsed": 9.99999999995449e-06,
+      "steps": 2
+    },
+    "initial_sha256": "b384d7197100667b0cde3a4508e5893617fe49f1b370157a13430d3ee5d54a8c",
+    "final_sha256": "e5c4c50ecb218ea27212cba5a75d97e80c45502f14e58bab36141403ba9b9c2a",
+    "final_path": "runs/resolved_b_fixed_half/final.jls",
+    "accepted_checkpoints": 3
+  },
+  "resolved_b_fixed_one": {
+    "completion": {
+      "fixed_step_requested": 1e-05,
+      "step_wall_seconds": [
+        0.052218579
+      ],
+      "requested_elapsed": 1e-05,
+      "native_final_time": 0.6219748108727405,
+      "reason": "complete",
+      "mean_step_seconds": 0.052218579,
+      "rejected": 0,
+      "achieved_elapsed": 9.99999999995449e-06,
+      "steps": 1
+    },
+    "initial_sha256": "097f5bf73244fc235075208a8b94531c56a6b3dbf66db89537b04991775d6123",
+    "final_sha256": "18c4b3ae5b0eb5e6d571d699414fdb2ff49db13d3ae4560cd6520e6ecf0293ca",
+    "final_path": "runs/resolved_b_fixed_one/final.jls",
+    "accepted_checkpoints": 2
+  },
+  "resolved_b_fixed_requested": {
+    "completion": {
+      "full_step_with_output_events_seconds": [
+        2.341269016265869,
+        0.15169191360473633,
+        0.10872817039489746,
+        0.1380610466003418,
+        0.13616418838500977,
+        0.1068429946899414,
+        0.1020350456237793,
+        0.14618301391601562,
+        0.10470318794250488,
+        0.1041719913482666,
+        0.10210299491882324,
+        0.15622520446777344,
+        0.12038803100585938,
+        0.10222697257995605,
+        0.10443687438964844
+      ],
+      "step_wall_seconds": [
+        2.170721936,
+        0.101784016,
+        0.055255664,
+        0.076170745,
+        0.083906493,
+        0.054504004,
+        0.051374888,
+        0.098419677,
+        0.053648479,
+        0.05248604,
+        0.052371004,
+        0.073839464,
+        0.06849012,
+        0.055711026,
+        0.053043983
+      ],
+      "requested_elapsed": 0.02,
+      "fixed_step_requested": 1e-05,
+      "reason": "approaching_encounter",
+      "mean_step_seconds": 0.2067818359333333,
+      "native_final_time": 0.6221148108727399,
+      "rejected": 0,
+      "achieved_elapsed": 0.00014999999999931735,
+      "steps": 15
+    },
+    "initial_sha256": "91cd0266d4e45d057e30fd5aafe00c9bc8a8694b98cc028f95341eeaadb42e49",
+    "final_sha256": "5aa0b8d037fb2a10ef0dedfe4eff13411fca5dce9e664d13215f03b0f0434683",
+    "final_path": "runs/resolved_b_fixed_requested/final.jls",
+    "accepted_checkpoints": 16
+  },
+  "resolved_b_fixed_short": {
+    "completion": {
+      "full_step_with_output_events_seconds": [
+        0.1487281322479248,
+        0.10167407989501953,
+        0.10498309135437012,
+        0.10460805892944336,
+        0.11181998252868652,
+        0.14628100395202637,
+        0.13019490242004395,
+        0.12284684181213379,
+        0.10374307632446289,
+        0.14681291580200195
+      ],
+      "step_wall_seconds": [
+        0.053151363,
+        0.051388621,
+        0.057526552,
+        0.054855681,
+        0.051711861,
+        0.089940808,
+        0.069056655,
+        0.07092042,
+        0.054481313,
+        0.063793756
+      ],
+      "requested_elapsed": 0.0001,
+      "fixed_step_requested": 1e-05,
+      "reason": "complete",
+      "mean_step_seconds": 0.061682703000000005,
+      "native_final_time": 0.6220648108727401,
+      "rejected": 0,
+      "achieved_elapsed": 9.99999999995449e-05,
+      "steps": 10
+    },
+    "initial_sha256": "b4a41819bbfd0e97b6ffb7e5f96802b6c27463cde8d9c58248b748f38287f8ca",
+    "final_sha256": "e27c47f9228b2fc8ba46e24e5d43d098c9301571c6409d2c2692296aa823b6f1",
+    "final_path": "runs/resolved_b_fixed_short/final.jls",
+    "accepted_checkpoints": 11
+  },
+  "resolved_b_native_half": {
+    "completion": {
+      "fixed_step_requested": 5e-06,
+      "step_wall_seconds": [
+        0.05828913,
+        0.100884028
+      ],
+      "requested_elapsed": 1e-05,
+      "native_final_time": 0.6219748108727405,
+      "reason": "complete",
+      "mean_step_seconds": 0.079586579,
+      "rejected": 0,
+      "achieved_elapsed": 9.99999999995449e-06,
+      "steps": 2
+    },
+    "initial_sha256": "33819394eb4fdf82450c0d46743ca5db89dc0f57cc742299e60441ae6c66e0b9",
+    "final_sha256": "37fc920ad7e25a4ef75a1d4b9eeafdaa8ccded30ea925ce45572b0261dfd8a2f",
+    "final_path": "runs/resolved_b_native_half/final.jls",
+    "accepted_checkpoints": 3
+  },
+  "resolved_b_native_one": {
+    "completion": {
+      "fixed_step_requested": 1e-05,
+      "step_wall_seconds": [
+        0.065048991
+      ],
+      "requested_elapsed": 1e-05,
+      "native_final_time": 0.6219748108727405,
+      "reason": "complete",
+      "mean_step_seconds": 0.065048991,
+      "rejected": 0,
+      "achieved_elapsed": 9.99999999995449e-06,
+      "steps": 1
+    },
+    "initial_sha256": "7188ee822f2ce444ef7cf29b1369a54671aac62116c037f887a17cc400da5e41",
+    "final_sha256": "7f075f57f0972baa1bf1821fbcc610330f922c3b4cded37397228b2f07ce9fff",
+    "final_path": "runs/resolved_b_native_one/final.jls",
+    "accepted_checkpoints": 2
+  }
+}

@@ -1,0 +1,1 @@
+Derived common.jl, dynamics.jl, instrumentation.jl, monitor.py and geometric.py from study 05. Old studies and references read-only. No applicable AGENTS.md found. Installed source: /home/yuninw/.julia/packages/VortexPasta/3Josz. No package changes.

@@ -1,0 +1,13 @@
+{
+  "declared_utc": "2026-11-04T20:19:07.617629+00:00",
+  "selected": [
+    "resolved_a_fixed_short",
+    "resolved_b_fixed_short"
+  ],
+  "duration": 0.0001,
+  "step_cap": 1e-05,
+  "reason": "Both fixed-knot representations pass one-step shape, geometry, velocity and step-halving checks. Native one-step representation shape difference 1.71e-5 exceeds predeclared 1e-5, so native long/short continuation is not promoted.",
+  "native_short_cases": "Prepared but not executed; retained only as explicit diagnostic configurations.",
+  "refinement": "Frozen mesh, no insertion/coarsening",
+  "target_not_shortened": true
+}

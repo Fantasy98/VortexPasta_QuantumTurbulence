@@ -1,0 +1,10 @@
+cache_bytes = 53382566
+effective_fftw_threads = 4
+H = -1.8694229464859466
+both_seconds = 0.013575346
+setup_compile_seconds = 0.116040944
+energy = 0.12836907296957736
+first_eval_seconds = 2.796210993
+velocity_seconds = 0.009510029
+first_eval_compile_seconds = 4.830133826
+setup_seconds = 0.69005208

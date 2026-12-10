@@ -1,0 +1,1905 @@
+{
+  "states": {
+    "resolved_a_fixed_requested_checkpoint_000000": {
+      "meta": {
+        "samples": 4096,
+        "step": 0,
+        "nodes": 328,
+        "time": 0.6219648108727406,
+        "run": "resolved_a_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_a_fixed_requested_checkpoint_000000.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8575087975380447,
+            "linking": 0,
+            "H_centerline": -1.8575087975380447
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.858073892102754,
+            "linking": 0,
+            "H_centerline": -1.858073892102754
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8582150727331472,
+            "linking": 0,
+            "H_centerline": -1.8582150727331472
+          }
+        ],
+        "finest_change": 0.00014118063039325612,
+        "max_nearest_image_link": 2.261175593852969e-16,
+        "winding": [
+          [
+            1.4135798584282297e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.941565965092552,
+          2.0295287891346696,
+          2.0295287891346936
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_b_fixed_requested_checkpoint_000000": {
+      "meta": {
+        "samples": 4096,
+        "step": 0,
+        "nodes": 324,
+        "time": 0.6219648108727406,
+        "run": "resolved_b_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_b_fixed_requested_checkpoint_000000.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8575087975380424,
+            "linking": 0,
+            "H_centerline": -1.8575087975380424
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8580738921027544,
+            "linking": 0,
+            "H_centerline": -1.8580738921027544
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.858215072733149,
+            "linking": 0,
+            "H_centerline": -1.858215072733149
+          }
+        ],
+        "finest_change": 0.0001411806303945884,
+        "max_nearest_image_link": 3.8300559738370345e-16,
+        "winding": [
+          [
+            1.0601848938211722e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.9415659650925523,
+          2.0295287891346696,
+          2.0295287891346927
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_a_fixed_requested_checkpoint_000001": {
+      "meta": {
+        "samples": 4096,
+        "step": 1,
+        "nodes": 328,
+        "time": 0.6219748108727405,
+        "run": "resolved_a_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_a_fixed_requested_checkpoint_000001.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8574298398664884,
+            "linking": 0,
+            "H_centerline": -1.8574298398664884
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.85798890804203,
+            "linking": 0,
+            "H_centerline": -1.85798890804203
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.858128254806859,
+            "linking": 0,
+            "H_centerline": -1.858128254806859
+          }
+        ],
+        "finest_change": 0.00013934676482896258,
+        "max_nearest_image_link": 5.309897388129087e-16,
+        "winding": [
+          [
+            -3.533949646070574e-17,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.9415669055639717,
+          2.0296486041598754,
+          2.0296486041598993
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_b_fixed_requested_checkpoint_000001": {
+      "meta": {
+        "samples": 4096,
+        "step": 1,
+        "nodes": 324,
+        "time": 0.6219748108727405,
+        "run": "resolved_b_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_b_fixed_requested_checkpoint_000001.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8574308346577164,
+            "linking": 0,
+            "H_centerline": -1.8574308346577164
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.857990163273853,
+            "linking": 0,
+            "H_centerline": -1.857990163273853
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.858129554791059,
+            "linking": 0,
+            "H_centerline": -1.858129554791059
+          }
+        ],
+        "finest_change": 0.0001393915172061,
+        "max_nearest_image_link": 4.904390470733294e-16,
+        "winding": [
+          [
+            1.4135798584282297e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.941566905545314,
+          2.0296486043027433,
+          2.029648604302769
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_a_fixed_requested_checkpoint_000002": {
+      "meta": {
+        "samples": 4096,
+        "step": 2,
+        "nodes": 328,
+        "time": 0.6219848108727405,
+        "run": "resolved_a_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_a_fixed_requested_checkpoint_000002.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8573514472827184,
+            "linking": 0,
+            "H_centerline": -1.8573514472827184
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.857904615522981,
+            "linking": 0,
+            "H_centerline": -1.857904615522981
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8580421696039038,
+            "linking": 0,
+            "H_centerline": -1.8580421696039038
+          }
+        ],
+        "finest_change": 0.00013755408092275268,
+        "max_nearest_image_link": 4.806033473747931e-16,
+        "winding": [
+          [
+            5.654319433712919e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.9415678458203267,
+          2.0297688565589667,
+          2.029768856558992
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_b_fixed_requested_checkpoint_000002": {
+      "meta": {
+        "samples": 4096,
+        "step": 2,
+        "nodes": 324,
+        "time": 0.6219848108727405,
+        "run": "resolved_b_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_b_fixed_requested_checkpoint_000002.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8573534391491047,
+            "linking": 0,
+            "H_centerline": -1.8573534391491047
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8579071274755812,
+            "linking": 0,
+            "H_centerline": -1.8579071274755812
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8580447713875126,
+            "linking": 0,
+            "H_centerline": -1.8580447713875126
+          }
+        ],
+        "finest_change": 0.00013764391193138437,
+        "max_nearest_image_link": 2.552105237567568e-16,
+        "winding": [
+          [
+            -6.361109362927033e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.9415678457845735,
+          2.0297688568039063,
+          2.029768856803932
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_a_fixed_requested_checkpoint_000003": {
+      "meta": {
+        "samples": 4096,
+        "step": 3,
+        "nodes": 328,
+        "time": 0.6219948108727404,
+        "run": "resolved_a_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_a_fixed_requested_checkpoint_000003.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8572736693066172,
+            "linking": 0,
+            "H_centerline": -1.8572736693066172
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8578210143725964,
+            "linking": 0,
+            "H_centerline": -1.8578210143725964
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.85795682536296,
+            "linking": 0,
+            "H_centerline": -1.85795682536296
+          }
+        ],
+        "finest_change": 0.0001358109903635274,
+        "max_nearest_image_link": 3.5822653638879454e-16,
+        "winding": [
+          [
+            3.8873446106776316e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.941568785867055,
+          2.0298895821142917,
+          2.0298895821143175
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_b_fixed_requested_checkpoint_000003": {
+      "meta": {
+        "samples": 4096,
+        "step": 3,
+        "nodes": 324,
+        "time": 0.6219948108727404,
+        "run": "resolved_b_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_b_fixed_requested_checkpoint_000003.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8572766642383565,
+            "linking": 0,
+            "H_centerline": -1.8572766642383565
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.85782478856106,
+            "linking": 0,
+            "H_centerline": -1.85782478856106
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8579607354263328,
+            "linking": 0,
+            "H_centerline": -1.8579607354263328
+          }
+        ],
+        "finest_change": 0.00013594686527285127,
+        "max_nearest_image_link": 2.877546108294575e-16,
+        "winding": [
+          [
+            1.7669748230352872e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.941568785815346,
+          2.029889582472978,
+          2.0298895824730057
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_a_fixed_requested_checkpoint_000004": {
+      "meta": {
+        "samples": 4096,
+        "step": 4,
+        "nodes": 328,
+        "time": 0.6220048108727404,
+        "run": "resolved_a_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_a_fixed_requested_checkpoint_000004.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8571965535060537,
+            "linking": 0,
+            "H_centerline": -1.8571965535060537
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8577381101284398,
+            "linking": 0,
+            "H_centerline": -1.8577381101284398
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8578722356065294,
+            "linking": 0,
+            "H_centerline": -1.8578722356065294
+          }
+        ],
+        "finest_change": 0.00013412547808955289,
+        "max_nearest_image_link": 3.5767435675659603e-16,
+        "winding": [
+          [
+            3.533949646070574e-17,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.941569725710788,
+          2.030010811536523,
+          2.0300108115365494
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_b_fixed_requested_checkpoint_000004": {
+      "meta": {
+        "samples": 4096,
+        "step": 4,
+        "nodes": 324,
+        "time": 0.6220048108727404,
+        "run": "resolved_b_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_b_fixed_requested_checkpoint_000004.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8572005625055934,
+            "linking": 0,
+            "H_centerline": -1.8572005625055934
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8577431573153604,
+            "linking": 0,
+            "H_centerline": -1.8577431573153604
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8578774663086723,
+            "linking": 0,
+            "H_centerline": -1.8578774663086723
+          }
+        ],
+        "finest_change": 0.0001343089933119046,
+        "max_nearest_image_link": 4.456089631842115e-16,
+        "winding": [
+          [
+            -1.4135798584282297e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.941569725643573,
+          2.030010812054798,
+          2.030010812054824
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_a_fixed_requested_checkpoint_000005": {
+      "meta": {
+        "samples": 4096,
+        "step": 5,
+        "nodes": 328,
+        "time": 0.6220148108727404,
+        "run": "resolved_a_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_a_fixed_requested_checkpoint_000005.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8571201426716364,
+            "linking": 0,
+            "H_centerline": -1.8571201426716364
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8576559167761002,
+            "linking": 0,
+            "H_centerline": -1.8576559167761002
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8577884217427187,
+            "linking": 0,
+            "H_centerline": -1.8577884217427187
+          }
+        ],
+        "finest_change": 0.00013250496661854072,
+        "max_nearest_image_link": 2.609048762138041e-16,
+        "winding": [
+          [
+            -6.361109362927033e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.9415706653592952,
+          2.0301325697101795,
+          2.0301325697102053
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_b_fixed_requested_checkpoint_000005": {
+      "meta": {
+        "samples": 4096,
+        "step": 5,
+        "nodes": 324,
+        "time": 0.6220148108727404,
+        "run": "resolved_b_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_b_fixed_requested_checkpoint_000005.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8571251835167608,
+            "linking": 0,
+            "H_centerline": -1.8571251835167608
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.857662254609621,
+            "linking": 0,
+            "H_centerline": -1.857662254609621
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.857794992946015,
+            "linking": 0,
+            "H_centerline": -1.857794992946015
+          }
+        ],
+        "finest_change": 0.00013273833639382282,
+        "max_nearest_image_link": 3.2267997256601435e-16,
+        "winding": [
+          [
+            4.947529504498804e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.9415706652761777,
+          2.03013257044791,
+          2.0301325704479365
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_a_fixed_requested_checkpoint_000006": {
+      "meta": {
+        "samples": 4096,
+        "step": 6,
+        "nodes": 328,
+        "time": 0.6220248108727403,
+        "run": "resolved_a_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_a_fixed_requested_checkpoint_000006.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8570444732481282,
+            "linking": 0,
+            "H_centerline": -1.8570444732481282
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.857574459099824,
+            "linking": 0,
+            "H_centerline": -1.857574459099824
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8577054153209647,
+            "linking": 0,
+            "H_centerline": -1.8577054153209647
+          }
+        ],
+        "finest_change": 0.00013095622114067673,
+        "max_nearest_image_link": 3.411089677906402e-16,
+        "winding": [
+          [
+            -2.8271597168564594e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.94157160482148,
+          2.030254874782611,
+          2.030254874782634
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_b_fixed_requested_checkpoint_000006": {
+      "meta": {
+        "samples": 4096,
+        "step": 6,
+        "nodes": 324,
+        "time": 0.6220248108727403,
+        "run": "resolved_b_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_b_fixed_requested_checkpoint_000006.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8570505725268829,
+            "linking": 0,
+            "H_centerline": -1.8570505725268829
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8575821139963804,
+            "linking": 0,
+            "H_centerline": -1.8575821139963804
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8577133562519756,
+            "linking": 0,
+            "H_centerline": -1.8577133562519756
+          }
+        ],
+        "finest_change": 0.00013124225559524305,
+        "max_nearest_image_link": 4.812590606880289e-16,
+        "winding": [
+          [
+            -4.240739575284689e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.9415716047211053,
+          2.0302548757933523,
+          2.030254875793377
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_a_fixed_requested_checkpoint_000007": {
+      "meta": {
+        "samples": 4096,
+        "step": 7,
+        "nodes": 328,
+        "time": 0.6220348108727403,
+        "run": "resolved_a_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_a_fixed_requested_checkpoint_000007.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.856969575307505,
+            "linking": 0,
+            "H_centerline": -1.856969575307505
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8574937745381297,
+            "linking": 0,
+            "H_centerline": -1.8574937745381297
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8576232598264817,
+            "linking": 0,
+            "H_centerline": -1.8576232598264817
+          }
+        ],
+        "finest_change": 0.0001294852883519937,
+        "max_nearest_image_link": 4.583781171788024e-16,
+        "winding": [
+          [
+            -6.361109362927033e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.941572544107316,
+          2.0303777371454848,
+          2.0303777371455105
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_b_fixed_requested_checkpoint_000007": {
+      "meta": {
+        "samples": 4096,
+        "step": 7,
+        "nodes": 324,
+        "time": 0.6220348108727403,
+        "run": "resolved_b_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_b_fixed_requested_checkpoint_000007.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8569767705074682,
+            "linking": 0,
+            "H_centerline": -1.8569767705074682
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8575027836101623,
+            "linking": 0,
+            "H_centerline": -1.8575027836101623
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8576326109700627,
+            "linking": 0,
+            "H_centerline": -1.8576326109700627
+          }
+        ],
+        "finest_change": 0.00012982735990041405,
+        "max_nearest_image_link": 2.9313836224339313e-16,
+        "winding": [
+          [
+            -8.481479150569378e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.941572543987361,
+          2.0303777384574357,
+          2.0303777384574624
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_a_fixed_requested_checkpoint_000008": {
+      "meta": {
+        "samples": 4096,
+        "step": 8,
+        "nodes": 328,
+        "time": 0.6220448108727402,
+        "run": "resolved_a_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_a_fixed_requested_checkpoint_000008.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8568954741206263,
+            "linking": 0,
+            "H_centerline": -1.8568954741206263
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.857413914456523,
+            "linking": 0,
+            "H_centerline": -1.857413914456523
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8575420119115331,
+            "linking": 0,
+            "H_centerline": -1.8575420119115331
+          }
+        ],
+        "finest_change": 0.00012809745501018988,
+        "max_nearest_image_link": 2.550379676216948e-16,
+        "winding": [
+          [
+            2.8271597168564594e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.94157348322776,
+          2.030501158368884,
+          2.03050115836891
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_b_fixed_requested_checkpoint_000008": {
+      "meta": {
+        "samples": 4096,
+        "step": 8,
+        "nodes": 324,
+        "time": 0.6220448108727402,
+        "run": "resolved_b_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_b_fixed_requested_checkpoint_000008.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8569038155417055,
+            "linking": 0,
+            "H_centerline": -1.8569038155417055
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8574243272743072,
+            "linking": 0,
+            "H_centerline": -1.8574243272743072
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.857552826724332,
+            "linking": 0,
+            "H_centerline": -1.857552826724332
+          }
+        ],
+        "finest_change": 0.00012849945002479934,
+        "max_nearest_image_link": 4.826395097685252e-16,
+        "winding": [
+          [
+            -1.4135798584282297e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.9415734830850004,
+          2.0305011599683733,
+          2.0305011599684026
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_a_fixed_requested_checkpoint_000009": {
+      "meta": {
+        "samples": 4096,
+        "step": 9,
+        "nodes": 328,
+        "time": 0.6220548108727402,
+        "run": "resolved_a_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_a_fixed_requested_checkpoint_000009.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8568221931492135,
+            "linking": 0,
+            "H_centerline": -1.8568221931492135
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8573349447766316,
+            "linking": 0,
+            "H_centerline": -1.8573349447766316
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8574617419873716,
+            "linking": 0,
+            "H_centerline": -1.8574617419873716
+          }
+        ],
+        "finest_change": 0.00012679721073993733,
+        "max_nearest_image_link": 5.499709136697331e-16,
+        "winding": [
+          [
+            -1.4135798584282297e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.9415744221946145,
+          2.0306251301543132,
+          2.0306251301543403
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_b_fixed_requested_checkpoint_000009": {
+      "meta": {
+        "samples": 4096,
+        "step": 9,
+        "nodes": 324,
+        "time": 0.6220548108727402,
+        "run": "resolved_b_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_b_fixed_requested_checkpoint_000009.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.856831745415794,
+            "linking": 0,
+            "H_centerline": -1.856831745415794
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8573468247604397,
+            "linking": 0,
+            "H_centerline": -1.8573468247604397
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.857474088224741,
+            "linking": 0,
+            "H_centerline": -1.857474088224741
+          }
+        ],
+        "finest_change": 0.00012726346430125268,
+        "max_nearest_image_link": 5.038984256081685e-16,
+        "winding": [
+          [
+            -2.8271597168564594e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.9415744220250692,
+          2.0306251319728075,
+          2.0306251319728337
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_a_fixed_requested_checkpoint_000010": {
+      "meta": {
+        "samples": 4096,
+        "step": 10,
+        "nodes": 328,
+        "time": 0.6220648108727401,
+        "run": "resolved_a_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_a_fixed_requested_checkpoint_000010.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8567497580667367,
+            "linking": 0,
+            "H_centerline": -1.8567497580667367
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8572569459326973,
+            "linking": 0,
+            "H_centerline": -1.8572569459326973
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8573825341387438,
+            "linking": 0,
+            "H_centerline": -1.8573825341387438
+          }
+        ],
+        "finest_change": 0.00012558820604646748,
+        "max_nearest_image_link": 5.59357967417108e-16,
+        "winding": [
+          [
+            -7.067899292141149e-17,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.9415753610203663,
+          2.0307496333747106,
+          2.0307496333747395
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_b_fixed_requested_checkpoint_000010": {
+      "meta": {
+        "samples": 4096,
+        "step": 10,
+        "nodes": 324,
+        "time": 0.6220648108727401,
+        "run": "resolved_b_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_b_fixed_requested_checkpoint_000010.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8567606010397113,
+            "linking": 0,
+            "H_centerline": -1.8567606010397113
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8572703711940128,
+            "linking": 0,
+            "H_centerline": -1.8572703711940128
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8573964946128876,
+            "linking": 0,
+            "H_centerline": -1.8573964946128876
+          }
+        ],
+        "finest_change": 0.0001261234188747462,
+        "max_nearest_image_link": 3.6606058492061113e-16,
+        "winding": [
+          [
+            -2.8271597168564594e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.941575360819496,
+          2.0307496352799,
+          2.0307496352799275
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_a_fixed_requested_checkpoint_000011": {
+      "meta": {
+        "samples": 4096,
+        "step": 11,
+        "nodes": 328,
+        "time": 0.6220748108727401,
+        "run": "resolved_a_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_a_fixed_requested_checkpoint_000011.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8566782012543641,
+            "linking": 0,
+            "H_centerline": -1.8566782012543641
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.857180012157321,
+            "linking": 0,
+            "H_centerline": -1.857180012157321
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8573044853657583,
+            "linking": 0,
+            "H_centerline": -1.8573044853657583
+          }
+        ],
+        "finest_change": 0.00012447320843733678,
+        "max_nearest_image_link": 6.096753364011988e-16,
+        "winding": [
+          [
+            -1.7669748230352872e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.9415762997179415,
+          2.030874637267004,
+          2.030874637267031
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_b_fixed_requested_checkpoint_000011": {
+      "meta": {
+        "samples": 4096,
+        "step": 11,
+        "nodes": 324,
+        "time": 0.6220748108727401,
+        "run": "resolved_b_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_b_fixed_requested_checkpoint_000011.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8566904301855265,
+            "linking": 0,
+            "H_centerline": -1.8566904301855265
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8571950756453985,
+            "linking": 0,
+            "H_centerline": -1.8571950756453985
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8573201579916574,
+            "linking": 0,
+            "H_centerline": -1.8573201579916574
+          }
+        ],
+        "finest_change": 0.0001250823462588535,
+        "max_nearest_image_link": 4.691111087796613e-16,
+        "winding": [
+          [
+            -6.361109362927033e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.941576299480906,
+          2.030874639058229,
+          2.0308746390582564
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_a_fixed_requested_checkpoint_000012": {
+      "meta": {
+        "samples": 4096,
+        "step": 12,
+        "nodes": 328,
+        "time": 0.62208481087274,
+        "run": "resolved_a_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_a_fixed_requested_checkpoint_000012.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8566075661272412,
+            "linking": 0,
+            "H_centerline": -1.8566075661272412
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.857104250125941,
+            "linking": 0,
+            "H_centerline": -1.857104250125941
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.857227704198216,
+            "linking": 0,
+            "H_centerline": -1.857227704198216
+          }
+        ],
+        "finest_change": 0.00012345407227498661,
+        "max_nearest_image_link": 3.8231537284345526e-16,
+        "winding": [
+          [
+            -3.533949646070574e-17,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.9415772383004506,
+          2.031000098836778,
+          2.0310000988368078
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_b_fixed_requested_checkpoint_000012": {
+      "meta": {
+        "samples": 4096,
+        "step": 12,
+        "nodes": 324,
+        "time": 0.62208481087274,
+        "run": "resolved_b_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_b_fixed_requested_checkpoint_000012.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.856621290951638,
+            "linking": 0,
+            "H_centerline": -1.856621290951638
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8571210589828397,
+            "linking": 0,
+            "H_centerline": -1.8571210589828397
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.857245201232224,
+            "linking": 0,
+            "H_centerline": -1.857245201232224
+          }
+        ],
+        "finest_change": 0.00012414224938428475,
+        "max_nearest_image_link": 3.545683463254793e-16,
+        "winding": [
+          [
+            -8.481479150569378e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.9415772380223824,
+          2.0310001002445746,
+          2.031000100244602
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_a_fixed_requested_checkpoint_000013": {
+      "meta": {
+        "samples": 4096,
+        "step": 13,
+        "nodes": 328,
+        "time": 0.62209481087274,
+        "run": "resolved_a_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_a_fixed_requested_checkpoint_000013.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8565379106387896,
+            "linking": 0,
+            "H_centerline": -1.8565379106387896
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8570297770080606,
+            "linking": 0,
+            "H_centerline": -1.8570297770080606
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8571523087553101,
+            "linking": 0,
+            "H_centerline": -1.8571523087553101
+          }
+        ],
+        "finest_change": 0.00012253174724952132,
+        "max_nearest_image_link": 3.6916659535172785e-16,
+        "winding": [
+          [
+            3.533949646070574e-17,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.941578176780884,
+          2.0311259625259757,
+          2.031125962526005
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_b_fixed_requested_checkpoint_000013": {
+      "meta": {
+        "samples": 4096,
+        "step": 13,
+        "nodes": 324,
+        "time": 0.62209481087274,
+        "run": "resolved_b_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_b_fixed_requested_checkpoint_000013.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8565532543610075,
+            "linking": 0,
+            "H_centerline": -1.8565532543610075
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8570484510882255,
+            "linking": 0,
+            "H_centerline": -1.8570484510882255
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8571717551853169,
+            "linking": 0,
+            "H_centerline": -1.8571717551853169
+          }
+        ],
+        "finest_change": 0.00012330409709138124,
+        "max_nearest_image_link": 3.4790767951208454e-16,
+        "winding": [
+          [
+            -3.1805546814635167e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.94157817645719,
+          2.0311259632151897,
+          2.031125963215218
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_a_fixed_requested_checkpoint_000014": {
+      "meta": {
+        "samples": 4096,
+        "step": 14,
+        "nodes": 328,
+        "time": 0.6221048108727399,
+        "run": "resolved_a_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_a_fixed_requested_checkpoint_000014.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8564693093869695,
+            "linking": 0,
+            "H_centerline": -1.8564693093869695
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8569567179817725,
+            "linking": 0,
+            "H_centerline": -1.8569567179817725
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.857078424332217,
+            "linking": 0,
+            "H_centerline": -1.857078424332217
+          }
+        ],
+        "finest_change": 0.00012170635044439493,
+        "max_nearest_image_link": 2.370921295752426e-16,
+        "winding": [
+          [
+            3.1805546814635167e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.9415791151718147,
+          2.03125216018388,
+          2.0312521601839104
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_b_fixed_requested_checkpoint_000014": {
+      "meta": {
+        "samples": 4096,
+        "step": 14,
+        "nodes": 324,
+        "time": 0.6221048108727399,
+        "run": "resolved_b_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_b_fixed_requested_checkpoint_000014.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8564864055797854,
+            "linking": 0,
+            "H_centerline": -1.8564864055797854
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.856977387546762,
+            "linking": 0,
+            "H_centerline": -1.856977387546762
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8570999554338448,
+            "linking": 0,
+            "H_centerline": -1.8570999554338448
+          }
+        ],
+        "finest_change": 0.00012256788708286948,
+        "max_nearest_image_link": 4.538226352131646e-16,
+        "winding": [
+          [
+            2.8271597168564594e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.941579114798447,
+          2.031252159759494,
+          2.0312521597595214
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_a_fixed_requested_checkpoint_000015": {
+      "meta": {
+        "samples": 4096,
+        "step": 15,
+        "nodes": 328,
+        "time": 0.6221148108727399,
+        "run": "resolved_a_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_a_fixed_requested_checkpoint_000015.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8564018538977025,
+            "linking": 0,
+            "H_centerline": -1.8564018538977025
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.856885203268688,
+            "linking": 0,
+            "H_centerline": -1.856885203268688
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8570061805857325,
+            "linking": 0,
+            "H_centerline": -1.8570061805857325
+          }
+        ],
+        "finest_change": 0.00012097731704452386,
+        "max_nearest_image_link": 3.640934449809039e-16,
+        "winding": [
+          [
+            3.533949646070574e-17,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.9415800534850947,
+          2.031380328212938,
+          2.0313803282129657
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    },
+    "resolved_b_fixed_requested_checkpoint_000015": {
+      "meta": {
+        "samples": 4096,
+        "step": 15,
+        "nodes": 324,
+        "time": 0.6221148108727399,
+        "run": "resolved_b_fixed_requested"
+      },
+      "geometry": {
+        "file": "analysis/geometry/resolved_b_fixed_requested_checkpoint_000015.csv",
+        "values": [
+          {
+            "nodes_per_loop": [
+              1024
+            ],
+            "writhe": -1.8564208433896001,
+            "linking": 0,
+            "H_centerline": -1.8564208433896001
+          },
+          {
+            "nodes_per_loop": [
+              2048
+            ],
+            "writhe": -1.8569080059181495,
+            "linking": 0,
+            "H_centerline": -1.8569080059181495
+          },
+          {
+            "nodes_per_loop": [
+              4096
+            ],
+            "writhe": -1.8570299387099811,
+            "linking": 0,
+            "H_centerline": -1.8570299387099811
+          }
+        ],
+        "finest_change": 0.00012193279183159156,
+        "max_nearest_image_link": 2.9320738469741797e-16,
+        "winding": [
+          [
+            1.4135798584282297e-16,
+            0.0,
+            0.0
+          ]
+        ],
+        "extent": [
+          2.941580053058826,
+          2.031380343844147,
+          2.0313803438441718
+        ],
+        "compact_lift_checks_pass": true,
+        "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained."
+      }
+    }
+  },
+  "common": [
+    {
+      "step": 0,
+      "time": 0.6219648108727406,
+      "elapsed": 0.0,
+      "geometric_H_a": -1.8582150727331472,
+      "geometric_H_b": -1.858215072733149,
+      "geometric_difference": -1.7763568394002505e-15,
+      "shape_distance": 3.685076606125923e-15,
+      "shape_sample_change": 1.3612916186954932e-18
+    },
+    {
+      "step": 1,
+      "time": 0.6219748108727405,
+      "elapsed": 9.99999999995449e-06,
+      "geometric_H_a": -1.858128254806859,
+      "geometric_H_b": -1.858129554791059,
+      "geometric_difference": -1.2999842000649409e-06,
+      "shape_distance": 4.502002694481626e-07,
+      "shape_sample_change": 9.506862809378716e-12
+    },
+    {
+      "step": 2,
+      "time": 0.6219848108727405,
+      "elapsed": 1.999999999990898e-05,
+      "geometric_H_a": -1.8580421696039038,
+      "geometric_H_b": -1.8580447713875126,
+      "geometric_difference": -2.6017836087799395e-06,
+      "shape_distance": 8.965248277792044e-07,
+      "shape_sample_change": 2.142388414960989e-11
+    },
+    {
+      "step": 3,
+      "time": 0.6219948108727404,
+      "elapsed": 2.999999999986347e-05,
+      "geometric_H_a": -1.85795682536296,
+      "geometric_H_b": -1.8579607354263328,
+      "geometric_difference": -3.9100633728583745e-06,
+      "shape_distance": 1.3393194944426237e-06,
+      "shape_sample_change": 3.5564551128810815e-11
+    },
+    {
+      "step": 4,
+      "time": 0.6220048108727404,
+      "elapsed": 3.999999999981796e-05,
+      "geometric_H_a": -1.8578722356065294,
+      "geometric_H_b": -1.8578774663086723,
+      "geometric_difference": -5.230702142977606e-06,
+      "shape_distance": 1.7789299321733508e-06,
+      "shape_sample_change": 5.163314967072e-11
+    },
+    {
+      "step": 5,
+      "time": 0.6220148108727404,
+      "elapsed": 4.999999999977245e-05,
+      "geometric_H_a": -1.8577884217427187,
+      "geometric_H_b": -1.857794992946015,
+      "geometric_difference": -6.5712032961684486e-06,
+      "shape_distance": 2.215696236259641e-06,
+      "shape_sample_change": 6.924537546084105e-11
+    },
+    {
+      "step": 6,
+      "time": 0.6220248108727403,
+      "elapsed": 5.999999999972694e-05,
+      "geometric_H_a": -1.8577054153209647,
+      "geometric_H_b": -1.8577133562519756,
+      "geometric_difference": -7.940931010974595e-06,
+      "shape_distance": 2.6499479934761246e-06,
+      "shape_sample_change": 8.795542026030965e-11
+    },
+    {
+      "step": 7,
+      "time": 0.6220348108727403,
+      "elapsed": 6.999999999968143e-05,
+      "geometric_H_a": -1.8576232598264817,
+      "geometric_H_b": -1.8576326109700627,
+      "geometric_difference": -9.351143581026733e-06,
+      "shape_distance": 3.0819999585230546e-06,
+      "shape_sample_change": 1.0728728344694746e-10
+    },
+    {
+      "step": 8,
+      "time": 0.6220448108727402,
+      "elapsed": 7.999999999963592e-05,
+      "geometric_H_a": -1.8575420119115331,
+      "geometric_H_b": -1.857552826724332,
+      "geometric_difference": -1.0814812798853879e-05,
+      "shape_distance": 3.5121485254243876e-06,
+      "shape_sample_change": 1.2676691784374683e-10
+    },
+    {
+      "step": 9,
+      "time": 0.6220548108727402,
+      "elapsed": 8.999999999959041e-05,
+      "geometric_H_a": -1.8574617419873716,
+      "geometric_H_b": -1.857474088224741,
+      "geometric_difference": -1.2346237369342816e-05,
+      "shape_distance": 3.940669122301393e-06,
+      "shape_sample_change": 1.4595305057670292e-10
+    },
+    {
+      "step": 10,
+      "time": 0.6220648108727401,
+      "elapsed": 9.99999999995449e-05,
+      "geometric_H_a": -1.8573825341387438,
+      "geometric_H_b": -1.8573964946128876,
+      "geometric_difference": -1.396047414381485e-05,
+      "shape_distance": 4.367814639563074e-06,
+      "shape_sample_change": 1.6446347717935864e-10
+    },
+    {
+      "step": 11,
+      "time": 0.6220748108727401,
+      "elapsed": 0.00010999999999949939,
+      "geometric_H_a": -1.8573044853657583,
+      "geometric_H_b": -1.8573201579916574,
+      "geometric_difference": -1.567262589907692e-05,
+      "shape_distance": 4.793814896359148e-06,
+      "shape_sample_change": 1.8199518988999312e-10
+    },
+    {
+      "step": 12,
+      "time": 0.62208481087274,
+      "elapsed": 0.00011999999999945388,
+      "geometric_H_a": -1.857227704198216,
+      "geometric_H_b": -1.857245201232224,
+      "geometric_difference": -1.7497034008107093e-05,
+      "shape_distance": 5.218877175113719e-06,
+      "shape_sample_change": 1.983370788958427e-10
+    },
+    {
+      "step": 13,
+      "time": 0.62209481087274,
+      "elapsed": 0.00012999999999940837,
+      "geometric_H_a": -1.8571523087553101,
+      "geometric_H_b": -1.8571717551853169,
+      "geometric_difference": -1.9446430006730964e-05,
+      "shape_distance": 5.643187808556683e-06,
+      "shape_sample_change": 2.1337415864422531e-10
+    },
+    {
+      "step": 14,
+      "time": 0.6221048108727399,
+      "elapsed": 0.00013999999999936286,
+      "geometric_H_a": -1.857078424332217,
+      "geometric_H_b": -1.8570999554338448,
+      "geometric_difference": -2.1531101627836335e-05,
+      "shape_distance": 6.066914636467559e-06,
+      "shape_sample_change": 2.2708414555584197e-10
+    },
+    {
+      "step": 15,
+      "time": 0.6221148108727399,
+      "elapsed": 0.00014999999999931735,
+      "geometric_H_a": -1.8570061805857325,
+      "geometric_H_b": -1.8570299387099811,
+      "geometric_difference": -2.3758124248596246e-05,
+      "shape_distance": 6.4902102900761e-06,
+      "shape_sample_change": 2.3952698211356153e-10
+    }
+  ],
+  "summary": {
+    "common_elapsed": 0.00014999999999931735,
+    "requested_elapsed": 0.02,
+    "common_samples": 16,
+    "max_geometric_H_difference": 2.3758124248596246e-05,
+    "max_shape_distance": 6.4902102900761e-06,
+    "max_shape_sampling_change": 2.3952698211356153e-10,
+    "max_geometric_sampling_change": 0.0001411806303945884,
+    "all_compact_checks": true,
+    "note": "Every accepted common time, including encounter endpoint. No pass claimed for the unachieved elapsed0.02 window. Interior 1024/2048/4096 samples, endpoints independently also4096/8192."
+  }
+}

@@ -1,0 +1,6 @@
+direct_nodes = 534
+direct_wall_seconds = 4.736424448
+centers_arclength = [5.658442134129029, 12.341921292732758]
+half_width = 0.25
+shape_errors = [3.688882027804963e-15, 1.794734520665884e-13, 6.720914533633238e-11]
+count = 256

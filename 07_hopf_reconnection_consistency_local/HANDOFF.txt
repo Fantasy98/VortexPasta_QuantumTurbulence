@@ -1,0 +1,11 @@
+STOPPED BY USER — 2026-11-04
+
+The user requested stopping this execution and will assign another agent separately. All launched numerical processes have exited. Prior studies and installed package files were not edited.
+
+Completed: representation.jl and representation_geometry.py; results in analysis/representation.csv, field_setting_sensitivity.csv, representation_geometry.json.
+Partial: fast_shared trajectory; exact completion status below. Distance-method and inserted-representation trajectories were not launched. Source/configurations prepared for those branches remain unvalidated. No final scientific report or candidate selection was completed.
+
+{'steps': 3037, 'init_compile_seconds': 5.875064862, 'init_seconds': 4.361238035, 'first_step_seconds': 3.019918129, 'nodes': 308, 'final_time': 0.6272154500068553, 'reason': 'resource/time stop', 'reconnections': 1, 'dynamics_seconds': 15.933862209320068, 'requested_final_time': 0.85, 'status': 'checkpointed', 'median_warm_step_seconds': 0.035381057}
+
+Prompt: ../docs/261104-prompt03-Hopf-Reconnection-Consistency.md
+Reuse completed checks and preserve this stopped campaign clock/results. A subsequently assigned agent should establish its own bounded campaign without overwriting this directory.

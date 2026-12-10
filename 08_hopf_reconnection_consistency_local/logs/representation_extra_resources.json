@@ -1,0 +1,41 @@
+{
+  "command": [
+    "julia",
+    "--startup-file=no",
+    "--threads=4",
+    "--heap-size-hint=6G",
+    "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+    "representation_extra.jl"
+  ],
+  "env": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "JULIA_NUM_THREADS": "4",
+    "STUDY_DEADLINE": "1793812295.6317415"
+  },
+  "started_epoch": 1793812075.6317415,
+  "source_sha256": {
+    "representation_extra.jl": "178967ac88ebd6f4152984594f22f9ce2db5693ea07e3e1638695f34946c4aa0",
+    "instrumentation.jl": "c4afc7e3bced497d8d3dea1f7e1fbb64408c8baa933d1d3da273f802c3225364",
+    "gate_audit.jl": "3d3c7b26275d2d7bbf8bd94eb57169cca2148ad32e9c6bb90b1bc58aadf5760d",
+    "audit_helpers.jl": "92274748cadbaeac7e72b06aa87decafd953d247b4106765b109de199115d528",
+    "dynamics.jl": "72813a662bf4864ba4a05974b41f4183219be0d80122c3f81035d391f276edc9",
+    "representation.jl": "ff59690f22e5b260913f3dccc0e06164b2418b6a749136881eae00ef71572a99",
+    "common.jl": "a52cbfb7a502babbafa7da29e2ef1f46dbecc9b9ffcdc07f001f4e2e3da9db3b",
+    "refinement.jl": "b7852918ded25e83afb14b1b53be0a9fab51d177c2ffd361791b21dad3153e8a",
+    "fast_gate_copy.jl": "abba7aa1fc40b3f0c4854e12a4b269df6363eff3a65ed8824569f4f710231688",
+    "monitor.py": "e8d95c4bb37545f72b77b66221d15d2d316583ad5743f1c9d3fa956c3185ef45",
+    "geometric.py": "3bb4177e4e55e806745c568de2d8c140b93f0a890d05716f35057a1680bc754f",
+    "independent_geometry.py": "da838b40b2a3c59643ace03ec4366fabf3aa51aed8dfc689e93a0f7572e75501",
+    "representation_geometry.py": "03005c155009bc4454b46ed986dfc2f01448042b9f59e957cf0df75baecfa881",
+    "geometry_checks.py": "4b497f2dd1974e39e44373f43bae09f144516fce8b035be5bf63ace78062afff"
+  },
+  "returncode": 0,
+  "elapsed_seconds": 14.046334743499756,
+  "peak_rss_bytes": 927854592,
+  "stop_reason": "",
+  "final_output_bytes": 15633819,
+  "min_host_available_bytes": 27395006464,
+  "min_disk_free_bytes": 20590559232
+}

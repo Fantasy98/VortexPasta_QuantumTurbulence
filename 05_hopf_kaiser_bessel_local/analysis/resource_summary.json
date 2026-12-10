@@ -1,0 +1,18 @@
+{
+  "campaign_elapsed_seconds": 1920.028480052948,
+  "summed_julia_invocation_seconds": 769.530467748642,
+  "peak_julia_rss_bytes": 1108344832,
+  "min_host_available_bytes": 23977476096,
+  "min_disk_free_bytes": 21585887232,
+  "study_output_bytes": 20542252,
+  "finished_utc": "2026-10-28T21:18:00.028480+00:00",
+  "limits": {
+    "rss_GiB": 8,
+    "host_available_GiB_min": 8,
+    "output_GiB_max": 2,
+    "free_disk_GiB_min": 10,
+    "threads_max": 10,
+    "invocation_seconds_max": 1200,
+    "nodes_max": 1024
+  }
+}

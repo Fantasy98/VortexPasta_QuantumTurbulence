@@ -1,0 +1,937 @@
+{
+  "fast_shared": {
+    "initial_H": -1.9498292274688398,
+    "final_H": -2.23589572818138,
+    "total_change": -0.28606650071254003,
+    "sums": {
+      "cut": {
+        "count": 1,
+        "delta_H": 0.05062403933656956,
+        "delta_spline_length": 0.016265887458802197,
+        "max_abs_H": 0.05062403933656956
+      },
+      "coarsening": {
+        "count": 1,
+        "delta_H": -0.0009107827061949347,
+        "delta_spline_length": -8.655757794073793e-06,
+        "max_abs_H": 0.0009107827061949347
+      },
+      "insertion": {
+        "count": 40,
+        "delta_H": -0.03832115954988313,
+        "delta_spline_length": -4.270184206234262e-11,
+        "max_abs_H": 0.011745949906700304
+      }
+    },
+    "remaining_evolution": -0.2974585977930315,
+    "interpretation": "Accounting identity of numerical diagnostics. Insertion jumps are representation effects; the remainder includes discretization/model/diagnostic effects and is not a physical helicity source. No subtraction from reported histories.",
+    "events": [
+      {
+        "phase": "cut",
+        "step": 2963,
+        "t": 0.6224819693827645,
+        "delta_H": 0.05062403933656956,
+        "delta_spline_length": 0.016265887458802197,
+        "delta_energy": -6.930188864193165e-05
+      },
+      {
+        "phase": "coarsening",
+        "step": 3140,
+        "t": 0.633797208276244,
+        "delta_H": -0.0009107827061949347,
+        "delta_spline_length": -8.655757794073793e-06,
+        "delta_energy": 8.954195360177941e-08
+      },
+      {
+        "phase": "insertion",
+        "step": 2836,
+        "t": 0.6009049802733211,
+        "delta_H": 1.6717254869291764e-07,
+        "delta_spline_length": 0.0,
+        "delta_energy": -6.5562214268677366e-09
+      },
+      {
+        "phase": "insertion",
+        "step": 2963,
+        "t": 0.6224819693827645,
+        "delta_H": 0.008590601449123714,
+        "delta_spline_length": -4.271605291705782e-11,
+        "delta_energy": 2.722280734260285e-05
+      },
+      {
+        "phase": "insertion",
+        "step": 2964,
+        "t": 0.6225436437561025,
+        "delta_H": 0.0017320279307264652,
+        "delta_spline_length": 1.7763568394002505e-15,
+        "delta_energy": -7.79199388484253e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 2966,
+        "t": 0.6226757669268348,
+        "delta_H": -0.0028267509597974527,
+        "delta_spline_length": -3.552713678800501e-15,
+        "delta_energy": -8.948302191169599e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 2992,
+        "t": 0.6243706103001319,
+        "delta_H": 0.0010335116639641484,
+        "delta_spline_length": 0.0,
+        "delta_energy": -2.1585421324243903e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 3012,
+        "t": 0.6256577668611487,
+        "delta_H": -0.0002201639118770693,
+        "delta_spline_length": -3.552713678800501e-15,
+        "delta_energy": -1.841292924520399e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3021,
+        "t": 0.6262434210728821,
+        "delta_H": -0.005941147645157185,
+        "delta_spline_length": -3.552713678800501e-15,
+        "delta_energy": -7.027504889123293e-08
+      },
+      {
+        "phase": "insertion",
+        "step": 3031,
+        "t": 0.6268945060952881,
+        "delta_H": -0.005045038409096314,
+        "delta_spline_length": -1.7763568394002505e-15,
+        "delta_energy": 2.545156410072025e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3034,
+        "t": 0.6270874174728421,
+        "delta_H": 0.007838394209267685,
+        "delta_spline_length": -1.7763568394002505e-15,
+        "delta_energy": 1.6191484947247758e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3048,
+        "t": 0.6279800853170489,
+        "delta_H": -0.004880040983806788,
+        "delta_spline_length": 3.552713678800501e-15,
+        "delta_energy": -1.2405389968050962e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3058,
+        "t": 0.6286152294603173,
+        "delta_H": 0.009882202264567042,
+        "delta_spline_length": 0.0,
+        "delta_energy": 1.3234379881432723e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 3065,
+        "t": 0.6290591547494973,
+        "delta_H": -0.005994253717833464,
+        "delta_spline_length": -3.552713678800501e-15,
+        "delta_energy": 1.4853248089807813e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3081,
+        "t": 0.6300710047919927,
+        "delta_H": -0.006016457107113959,
+        "delta_spline_length": 1.7763568394002505e-15,
+        "delta_energy": 3.513112264152962e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3086,
+        "t": 0.6303866790884248,
+        "delta_H": 0.006776368897928542,
+        "delta_spline_length": 3.552713678800501e-15,
+        "delta_energy": 2.9011750746488207e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 3104,
+        "t": 0.6315247247761058,
+        "delta_H": -0.0024920347565973167,
+        "delta_spline_length": 0.0,
+        "delta_energy": 2.382601630351866e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 3239,
+        "t": 0.6405039920965423,
+        "delta_H": 0.0028490948841166652,
+        "delta_spline_length": 3.552713678800501e-15,
+        "delta_energy": 3.072283364380368e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3266,
+        "t": 0.642359874153823,
+        "delta_H": 0.002168429022533447,
+        "delta_spline_length": 0.0,
+        "delta_energy": 8.444997172674107e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3294,
+        "t": 0.644293417520279,
+        "delta_H": 0.0017835610653573752,
+        "delta_spline_length": -1.7763568394002505e-15,
+        "delta_energy": 7.549069068191194e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3332,
+        "t": 0.6469397927583822,
+        "delta_H": 0.001914523882954322,
+        "delta_spline_length": 1.7763568394002505e-15,
+        "delta_energy": -3.8485200298810085e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3338,
+        "t": 0.6473575619812165,
+        "delta_H": 0.002172810375622669,
+        "delta_spline_length": 0.0,
+        "delta_energy": 1.3395794268289407e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3409,
+        "t": 0.6523520833869628,
+        "delta_H": -0.00865543194392071,
+        "delta_spline_length": 0.0,
+        "delta_energy": 6.600779385301792e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3769,
+        "t": 0.6784996373799399,
+        "delta_H": -0.001266901024669309,
+        "delta_spline_length": 0.0,
+        "delta_energy": -6.66576388225204e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3931,
+        "t": 0.6906167052511495,
+        "delta_H": -0.003272883301221885,
+        "delta_spline_length": 3.552713678800501e-15,
+        "delta_energy": 3.82034570342582e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4084,
+        "t": 0.7022107199195333,
+        "delta_H": -0.0035785802756307383,
+        "delta_spline_length": 0.0,
+        "delta_energy": 5.664619931622372e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4086,
+        "t": 0.702362956166498,
+        "delta_H": -0.0010792487817945506,
+        "delta_spline_length": -1.7763568394002505e-15,
+        "delta_energy": 5.910439223599795e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 4103,
+        "t": 0.7036558839771317,
+        "delta_H": -0.0020963826845448175,
+        "delta_spline_length": 0.0,
+        "delta_energy": 3.2964650760747283e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4108,
+        "t": 0.7040365605747733,
+        "delta_H": -0.001397093922394177,
+        "delta_spline_length": 3.552713678800501e-15,
+        "delta_energy": 5.169923983361358e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 4122,
+        "t": 0.7051050890859969,
+        "delta_H": -0.0018755299233514933,
+        "delta_spline_length": -3.552713678800501e-15,
+        "delta_energy": -1.639067506054026e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4162,
+        "t": 0.7081598208141687,
+        "delta_H": -0.0055243243994005375,
+        "delta_spline_length": 0.0,
+        "delta_energy": -7.167962430554287e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 4175,
+        "t": 0.7091534553014469,
+        "delta_H": -0.004184817773416061,
+        "delta_spline_length": 0.0,
+        "delta_energy": 2.90519587556326e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4176,
+        "t": 0.7092299839305728,
+        "delta_H": 0.0033630476900277095,
+        "delta_spline_length": 1.7763568394002505e-15,
+        "delta_energy": -5.773602547165524e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 4209,
+        "t": 0.7117549290382436,
+        "delta_H": -0.003775609394191193,
+        "delta_spline_length": 0.0,
+        "delta_energy": 3.5917033216203986e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4210,
+        "t": 0.7118313373439469,
+        "delta_H": 7.508835304825823e-05,
+        "delta_spline_length": 0.0,
+        "delta_energy": -1.9018975199180943e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4229,
+        "t": 0.7132844252974019,
+        "delta_H": -0.002666808246895247,
+        "delta_spline_length": 1.7763568394002505e-15,
+        "delta_energy": 2.0946146342404326e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4230,
+        "t": 0.7133610860919657,
+        "delta_H": 0.0025876463922687165,
+        "delta_spline_length": 5.329070518200751e-15,
+        "delta_energy": -8.592307309540637e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 4279,
+        "t": 0.717122690847131,
+        "delta_H": -0.006495113720805357,
+        "delta_spline_length": 0.0,
+        "delta_energy": -6.891969393796327e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 4310,
+        "t": 0.7195055839774587,
+        "delta_H": -0.011745949906700304,
+        "delta_spline_length": 0.0,
+        "delta_energy": 9.240808190869032e-08
+      },
+      {
+        "phase": "insertion",
+        "step": 4311,
+        "t": 0.7195827544164213,
+        "delta_H": 0.004486341090860879,
+        "delta_spline_length": 0.0,
+        "delta_energy": 1.9630853815844063e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4599,
+        "t": 0.7419753808163798,
+        "delta_H": 0.0009698837088039092,
+        "delta_spline_length": 0.0,
+        "delta_energy": 2.1805481437153773e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 4617,
+        "t": 0.7433857747614675,
+        "delta_H": -0.005514296813387443,
+        "delta_spline_length": 7.105427357601002e-15,
+        "delta_energy": 3.500135183881481e-06
+      }
+    ]
+  },
+  "distance_shared": {
+    "initial_H": -1.9498292274688402,
+    "final_H": -2.2334321260969636,
+    "total_change": -0.2836028986281234,
+    "sums": {
+      "cut": {
+        "count": 1,
+        "delta_H": 0.0498424876249326,
+        "delta_spline_length": 0.02041323642538906,
+        "max_abs_H": 0.0498424876249326
+      },
+      "coarsening": {
+        "count": 1,
+        "delta_H": 0.00041196155958322933,
+        "delta_spline_length": -1.2455915134879092e-05,
+        "max_abs_H": 0.00041196155958322933
+      },
+      "insertion": {
+        "count": 39,
+        "delta_H": -0.02801262286739581,
+        "delta_spline_length": -3.1869618055679894e-11,
+        "max_abs_H": 0.011450343222403792
+      }
+    },
+    "remaining_evolution": -0.3058447249452434,
+    "interpretation": "Accounting identity of numerical diagnostics. Insertion jumps are representation effects; the remainder includes discretization/model/diagnostic effects and is not a physical helicity source. No subtraction from reported histories.",
+    "events": [
+      {
+        "phase": "cut",
+        "step": 2960,
+        "t": 0.6219648108727406,
+        "delta_H": 0.0498424876249326,
+        "delta_spline_length": 0.02041323642538906,
+        "delta_energy": -5.1191943543527074e-05
+      },
+      {
+        "phase": "coarsening",
+        "step": 3117,
+        "t": 0.6320856081000391,
+        "delta_H": 0.00041196155958322933,
+        "delta_spline_length": -1.2455915134879092e-05,
+        "delta_energy": -2.7519010320498083e-08
+      },
+      {
+        "phase": "insertion",
+        "step": 2836,
+        "t": 0.6009049802733211,
+        "delta_H": 1.6717254958109606e-07,
+        "delta_spline_length": 1.7763568394002505e-15,
+        "delta_energy": -6.5562214268677366e-09
+      },
+      {
+        "phase": "insertion",
+        "step": 2960,
+        "t": 0.6219648108727406,
+        "delta_H": 0.010566069193278071,
+        "delta_spline_length": -3.1890934337752697e-11,
+        "delta_energy": 2.6272617054984293e-05
+      },
+      {
+        "phase": "insertion",
+        "step": 2963,
+        "t": 0.622163646312532,
+        "delta_H": 0.0012176441212494726,
+        "delta_spline_length": 1.7763568394002505e-15,
+        "delta_energy": -5.259425554793307e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 2964,
+        "t": 0.6222314658306862,
+        "delta_H": -0.002488830041156742,
+        "delta_spline_length": -1.7763568394002505e-15,
+        "delta_energy": -5.487784314750499e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 2988,
+        "t": 0.6238387082501021,
+        "delta_H": 0.00011189607140704716,
+        "delta_spline_length": 0.0,
+        "delta_energy": -1.5240612116218522e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 2989,
+        "t": 0.6239043479258942,
+        "delta_H": 0.002045188447228563,
+        "delta_spline_length": -1.7763568394002505e-15,
+        "delta_energy": -2.03109297824966e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3007,
+        "t": 0.6250917025473262,
+        "delta_H": 0.005604682358567148,
+        "delta_spline_length": -5.329070518200751e-15,
+        "delta_energy": -1.5611453023089972e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 3008,
+        "t": 0.6251566433709748,
+        "delta_H": -0.001298060030705761,
+        "delta_spline_length": 0.0,
+        "delta_energy": -5.012146766791847e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3026,
+        "t": 0.6263357749072361,
+        "delta_H": -0.00478371304329217,
+        "delta_spline_length": 3.552713678800501e-15,
+        "delta_energy": 2.694643484180137e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3030,
+        "t": 0.6265925265037844,
+        "delta_H": 0.007925563292225934,
+        "delta_spline_length": 0.0,
+        "delta_energy": 1.4059757144635476e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3044,
+        "t": 0.6274831509363884,
+        "delta_H": -0.005137740097952204,
+        "delta_spline_length": 0.0,
+        "delta_energy": 2.6822246951274664e-08
+      },
+      {
+        "phase": "insertion",
+        "step": 3054,
+        "t": 0.6281166165993808,
+        "delta_H": 0.009968622003911465,
+        "delta_spline_length": -1.7763568394002505e-15,
+        "delta_energy": 1.3327940373564218e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 3061,
+        "t": 0.6285591103057477,
+        "delta_H": -0.005705377761353381,
+        "delta_spline_length": 1.7763568394002505e-15,
+        "delta_energy": 1.4586879659717056e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3078,
+        "t": 0.629630692061402,
+        "delta_H": -0.006265343970559778,
+        "delta_spline_length": -1.7763568394002505e-15,
+        "delta_energy": 5.26273438106184e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3082,
+        "t": 0.6298822915329222,
+        "delta_H": 0.006182314947723366,
+        "delta_spline_length": 3.552713678800501e-15,
+        "delta_energy": 2.710083855855805e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 3098,
+        "t": 0.6308902595731317,
+        "delta_H": -0.004841247154366846,
+        "delta_spline_length": -3.552713678800501e-15,
+        "delta_energy": 1.806394421044466e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 3151,
+        "t": 0.634352394309583,
+        "delta_H": 0.003394169228699395,
+        "delta_spline_length": 3.552713678800501e-15,
+        "delta_energy": 5.664994462500905e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 3241,
+        "t": 0.640442692729706,
+        "delta_H": 0.0032078986714436653,
+        "delta_spline_length": 0.0,
+        "delta_energy": -5.260077775848249e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3262,
+        "t": 0.6418836925974449,
+        "delta_H": 0.0035709031037707284,
+        "delta_spline_length": 0.0,
+        "delta_energy": 2.357806118402639e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3295,
+        "t": 0.6441548495182733,
+        "delta_H": -0.0037222834438392916,
+        "delta_spline_length": 1.7763568394002505e-15,
+        "delta_energy": 4.2540248060274344e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3298,
+        "t": 0.6443622740062441,
+        "delta_H": 0.0012406493181011946,
+        "delta_spline_length": 3.552713678800501e-15,
+        "delta_energy": 1.5904810010403114e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 3765,
+        "t": 0.6778858271720026,
+        "delta_H": -0.00336545061882898,
+        "delta_spline_length": 1.7763568394002505e-15,
+        "delta_energy": -6.896319102722703e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3926,
+        "t": 0.6898783136758628,
+        "delta_H": -0.0032948024133059306,
+        "delta_spline_length": 0.0,
+        "delta_energy": 3.8146123884086336e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4084,
+        "t": 0.7018022277786838,
+        "delta_H": -0.003646019842929782,
+        "delta_spline_length": 1.7763568394002505e-15,
+        "delta_energy": 5.822239992042677e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4085,
+        "t": 0.7018779894888374,
+        "delta_H": -0.0009629890844489175,
+        "delta_spline_length": 0.0,
+        "delta_energy": 6.441516305077943e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 4102,
+        "t": 0.7031654980550084,
+        "delta_H": -0.002127539537303935,
+        "delta_spline_length": 1.7763568394002505e-15,
+        "delta_energy": 3.417264264032882e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4121,
+        "t": 0.7046086370778972,
+        "delta_H": -0.00310569620986767,
+        "delta_spline_length": 0.0,
+        "delta_energy": -3.1704601832771573e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 4122,
+        "t": 0.7046847583047272,
+        "delta_H": 0.0016187436384229592,
+        "delta_spline_length": 1.7763568394002505e-15,
+        "delta_energy": -1.1311637930777607e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4163,
+        "t": 0.7078090549696742,
+        "delta_H": -0.004894110072774183,
+        "delta_spline_length": 0.0,
+        "delta_energy": -9.610668056936333e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 4176,
+        "t": 0.7087992745787531,
+        "delta_H": -0.0005263683330594127,
+        "delta_spline_length": 0.0,
+        "delta_energy": 2.1528201746556785e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4210,
+        "t": 0.7113980999067614,
+        "delta_H": -0.004262168961100432,
+        "delta_spline_length": 0.0,
+        "delta_energy": 3.1819332453053573e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4211,
+        "t": 0.7114746875171458,
+        "delta_H": 0.0005235086076975648,
+        "delta_spline_length": 0.0,
+        "delta_energy": -1.9387929379999225e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4229,
+        "t": 0.7128525528494871,
+        "delta_H": -0.0022510066335197365,
+        "delta_spline_length": 0.0,
+        "delta_energy": 2.0070016946982516e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4231,
+        "t": 0.7130056424282765,
+        "delta_H": 0.002426057993075048,
+        "delta_spline_length": 0.0,
+        "delta_energy": -9.626551739638778e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 4278,
+        "t": 0.7166089579658492,
+        "delta_H": -0.010155946792577364,
+        "delta_spline_length": -1.7763568394002505e-15,
+        "delta_energy": 3.0020854835388633e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 4288,
+        "t": 0.7173774244965612,
+        "delta_H": 0.001103896889829592,
+        "delta_spline_length": -1.7763568394002505e-15,
+        "delta_energy": 8.473426328092781e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 4312,
+        "t": 0.7192227374941385,
+        "delta_H": -0.011450343222403792,
+        "delta_spline_length": 0.0,
+        "delta_energy": -2.6584119972028475e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 4616,
+        "t": 0.7427841503071938,
+        "delta_H": -0.004945874924335847,
+        "delta_spline_length": 1.0658141036401503e-14,
+        "delta_energy": 3.282279396832344e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 5042,
+        "t": 0.7761823087293576,
+        "delta_H": 0.0005103142631055491,
+        "delta_spline_length": 1.7763568394002505e-15,
+        "delta_energy": -5.647305058864571e-07
+      }
+    ]
+  },
+  "distance_inserted": {
+    "initial_H": -1.949826376025811,
+    "final_H": -2.375266876145676,
+    "total_change": -0.4254405001198649,
+    "sums": {
+      "cut": {
+        "count": 1,
+        "delta_H": 0.01893229754326997,
+        "delta_spline_length": 0.012048296119271384,
+        "max_abs_H": 0.01893229754326997
+      },
+      "coarsening": {
+        "count": 9,
+        "delta_H": -0.007300945502308975,
+        "delta_spline_length": -0.0001291856547833703,
+        "max_abs_H": 0.004841431433523891
+      },
+      "insertion": {
+        "count": 13,
+        "delta_H": 0.06358516830467309,
+        "delta_spline_length": -5.2507331815832003e-11,
+        "max_abs_H": 0.030922987100854726
+      }
+    },
+    "remaining_evolution": -0.500657020465499,
+    "interpretation": "Accounting identity of numerical diagnostics. Insertion jumps are representation effects; the remainder includes discretization/model/diagnostic effects and is not a physical helicity source. No subtraction from reported histories.",
+    "events": [
+      {
+        "phase": "cut",
+        "step": 3233,
+        "t": 0.6290673255559174,
+        "delta_H": 0.01893229754326997,
+        "delta_spline_length": 0.012048296119271384,
+        "delta_energy": -3.0352056650861936e-05
+      },
+      {
+        "phase": "coarsening",
+        "step": 3381,
+        "t": 0.6381563092479144,
+        "delta_H": -0.003055351588886923,
+        "delta_spline_length": -0.00012503701007915424,
+        "delta_energy": -2.6430393873511093e-07
+      },
+      {
+        "phase": "coarsening",
+        "step": 3406,
+        "t": 0.6396710822026502,
+        "delta_H": -0.00357954349121381,
+        "delta_spline_length": -9.358865771247338e-06,
+        "delta_energy": -1.1171864519599062e-07
+      },
+      {
+        "phase": "coarsening",
+        "step": 3423,
+        "t": 0.6407021841465225,
+        "delta_H": 0.0006233498774503854,
+        "delta_spline_length": -1.4728658808138562e-05,
+        "delta_energy": 2.974509730746533e-07
+      },
+      {
+        "phase": "coarsening",
+        "step": 3432,
+        "t": 0.6412468191270989,
+        "delta_H": 0.0021091903675687362,
+        "delta_spline_length": 9.574276266022252e-06,
+        "delta_energy": 3.5868900336022413e-07
+      },
+      {
+        "phase": "coarsening",
+        "step": 3443,
+        "t": 0.6419126176894885,
+        "delta_H": -0.002456449153907858,
+        "delta_spline_length": -8.965140521510762e-06,
+        "delta_energy": 2.4324475478287866e-07
+      },
+      {
+        "phase": "coarsening",
+        "step": 3470,
+        "t": 0.6435428985698416,
+        "delta_H": -0.0026496649276974704,
+        "delta_spline_length": -2.595702127905497e-06,
+        "delta_energy": 4.921376474675832e-07
+      },
+      {
+        "phase": "coarsening",
+        "step": 3487,
+        "t": 0.6445669514162254,
+        "delta_H": -0.0032823008801463605,
+        "delta_spline_length": 2.1365615690882578e-05,
+        "delta_energy": -9.913346568635184e-07
+      },
+      {
+        "phase": "coarsening",
+        "step": 3506,
+        "t": 0.6457336042372138,
+        "delta_H": 0.004841431433523891,
+        "delta_spline_length": 4.696523131286767e-06,
+        "delta_energy": -4.361644448946933e-07
+      },
+      {
+        "phase": "coarsening",
+        "step": 3781,
+        "t": 0.6629587848983394,
+        "delta_H": 0.0001483928610004348,
+        "delta_spline_length": -4.136692563605493e-06,
+        "delta_energy": -3.674453372126685e-08
+      },
+      {
+        "phase": "insertion",
+        "step": 3233,
+        "t": 0.6290673255559174,
+        "delta_H": 0.0026989717536207714,
+        "delta_spline_length": 7.462475082320452e-12,
+        "delta_energy": 8.2717837267543e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 3235,
+        "t": 0.6292027930227312,
+        "delta_H": 0.018828745469193997,
+        "delta_spline_length": -6.731859514275129e-11,
+        "delta_energy": 4.149052326568592e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 3237,
+        "t": 0.6293357737507005,
+        "delta_H": 0.030922987100854726,
+        "delta_spline_length": 7.352340958277637e-12,
+        "delta_energy": 3.1581134716518466e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 3243,
+        "t": 0.6297295172367294,
+        "delta_H": -0.001266892493496652,
+        "delta_spline_length": 0.0,
+        "delta_energy": -4.792356950167331e-08
+      },
+      {
+        "phase": "insertion",
+        "step": 3244,
+        "t": 0.6297946089255227,
+        "delta_H": 0.0018357888357070085,
+        "delta_spline_length": -1.7763568394002505e-15,
+        "delta_energy": -2.5398566250167676e-08
+      },
+      {
+        "phase": "insertion",
+        "step": 3246,
+        "t": 0.629924447376631,
+        "delta_H": 0.0015070507353771578,
+        "delta_spline_length": 0.0,
+        "delta_energy": 2.1871063196621243e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3254,
+        "t": 0.6304414688158322,
+        "delta_H": 0.002986541587464142,
+        "delta_spline_length": -3.552713678800501e-15,
+        "delta_energy": -1.5109323214801407e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 3255,
+        "t": 0.630506063978259,
+        "delta_H": 0.00183975864832564,
+        "delta_spline_length": -1.7763568394002505e-15,
+        "delta_energy": 1.4000383186107968e-08
+      },
+      {
+        "phase": "insertion",
+        "step": 3263,
+        "t": 0.6310183295895461,
+        "delta_H": 0.0031473421407033353,
+        "delta_spline_length": -1.7763568394002505e-15,
+        "delta_energy": -5.950134046583955e-08
+      },
+      {
+        "phase": "insertion",
+        "step": 3284,
+        "t": 0.6323054507901996,
+        "delta_H": -0.0030768037837789475,
+        "delta_spline_length": 3.552713678800501e-15,
+        "delta_energy": 1.6117425864492496e-06
+      },
+      {
+        "phase": "insertion",
+        "step": 3628,
+        "t": 0.6533024831881334,
+        "delta_H": -0.0022567230807701844,
+        "delta_spline_length": 1.7763568394002505e-15,
+        "delta_energy": 6.944611459225314e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 4760,
+        "t": 0.7299659195356965,
+        "delta_H": 0.001865644775429498,
+        "delta_spline_length": 1.7763568394002505e-15,
+        "delta_energy": 9.861834373015022e-07
+      },
+      {
+        "phase": "insertion",
+        "step": 5759,
+        "t": 0.7972446446767779,
+        "delta_H": 0.004552756616042597,
+        "delta_spline_length": -1.7763568394002505e-15,
+        "delta_energy": 4.893074719569679e-07
+      }
+    ]
+  }
+}

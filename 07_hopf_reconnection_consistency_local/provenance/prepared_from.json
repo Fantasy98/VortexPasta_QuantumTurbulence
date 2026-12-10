@@ -1,0 +1,14 @@
+{
+  "source": "/home/yuninw/codes/simulations/vortexPasta/06_hopf_pra_target_local",
+  "copied_files": [
+    "common.jl",
+    "dynamics.jl",
+    "refinement.jl",
+    "instrumentation.jl",
+    "monitor.py",
+    "geometric.py",
+    "geometry_checks.py",
+    "run.sh"
+  ],
+  "note": "New study; all earlier campaign clocks and results retained"
+}

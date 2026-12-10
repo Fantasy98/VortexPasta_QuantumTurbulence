@@ -1,0 +1,32 @@
+Primary material checked in this campaign, 2026-11-04:
+Published article retained locally:
+/home/yuninw/codes/post_process/quantum_vortex_comparison/references/pra_2016/paper.pdf
+and paper.txt, particularly Secs.II,III.B,IV.A and Eq.9.
+https://doi.org/10.1103/PhysRevA.94.043605
+Primary preprint identity checked: https://arxiv.org/abs/1602.06880
+Reconnection API checked: https://jipolanco.github.io/VortexPasta.jl/dev/modules/Reconnections
+Installed VortexPasta0.34.19 source governs the executed API, not current dev docs.
+
+Established: periodic GPE solved with pseudospectral GHOST/RK4/two-thirds dealiasing;
+256^3 displayed knot calculations; Biot-Savart-based phase, Pade density and ARGLE
+preparation intended to reduce acoustic preparation errors. Gamma=4*pi*alpha=h/m.
+The paper regularizes the velocity parallel to the quantum vortex using wavefunction
+derivatives and integrates its product with singular centerline vorticity (Eq.9).
+Its Biot-Savart example relates the corresponding isolated-line quantity to writhe.
+This does not authorize adding a separate twist correction to the present diagnostic.
+During overlap/reconnection the paper explicitly describes the regularization as
+ill-defined. The transient dip and later recovery/plateau are separate targets.
+
+Still unestablished: exact prepared Hopf centerlines, R/xi, numerical circulation,
+and conversion of published time to this VFM clock. The retained primary material
+and brief primary-page check did not provide a matched input deck. Local comparison
+GPE parameters are not evidence for the paper's original physical scales.
+No new GPE run, paper-selected calibration, core tuning or clock fit was performed.
+
+The retained digitization gives the nadir1.521645 at tau1.392308. Approximate nadir
+tau bounds are[1.345865,1.440945]; amplitude digitization uncertainty0.017316.
+Paper event arrow4.193548387, bracket[4.096774194,4.290322581].
+This campaign declared transient tau[0.8,1.6] and late tau[3,4] before branches.
+All branches stop near tau1.27-1.286 and miss the published nadir and late window.
+No paper RMSE ranking is reported on that incomplete window. Native clocks remain
+separate; tau uses independently measured reconnection event brackets, never a fit.

@@ -1,0 +1,114 @@
+{
+  "local_operator_representation_pass": true,
+  "affected_quadrature_pass": true,
+  "physical_length_validation_pass": false,
+  "physical_length_reason": "Only h=0.004 passes declared curvature screens; h/a=4 is marginal, and h=0.008\u21920.016 changes normal velocity by2.03%. No useful validated scale range.",
+  "requested_postcut_duration": 0.02,
+  "requested_trajectory_completed": false,
+  "requested_trajectory_0p02_sensitivity_pass": false,
+  "requested_trajectory_status": "Not established: additional approaching encounter stopped disabled-reconnection experiment",
+  "early_common_duration": 0.0001,
+  "early_common_history": {
+    "physical": {
+      "interval": [
+        0.6219648108727406,
+        0.6220648108727406
+      ],
+      "max_abs": 0.011335112745307407,
+      "endpoint_difference": 0.0067830731183686765,
+      "sample_count": 3,
+      "method": "union of accepted-step times; linear interpolation only for comparison, no smoothing or jump subtraction"
+    },
+    "baseline": {
+      "interval": [
+        0.6219648108727406,
+        0.6220648108727406
+      ],
+      "max_abs": 0.011077734580754894,
+      "endpoint_difference": 0.006639794311979363,
+      "sample_count": 3,
+      "method": "union of accepted-step times; linear interpolation only for comparison, no smoothing or jump subtraction"
+    },
+    "timestep": {
+      "interval": [
+        0.6219648108727406,
+        0.6220648108727406
+      ],
+      "max_abs": 0.0031223792903489755,
+      "endpoint_difference": 0.0011410911487628184,
+      "sample_count": 3,
+      "method": "union of accepted-step times; linear interpolation only for comparison, no smoothing or jump subtraction"
+    }
+  },
+  "early_common_not_a_trajectory_validation": true,
+  "timestep_check_limitation": "Halved timestep safeguard factors also change when adaptive refinement is applied; this is an integration/refinement timing check, not a pure RK4 truncation-error measurement.",
+  "new_reconnection_model_validated": false,
+  "paper_agreement_established": false,
+  "executed": [
+    "baseline_inserted_common",
+    "baseline_inserted_safe",
+    "baseline_original_common",
+    "baseline_original_safe",
+    "physical_inserted_common",
+    "physical_inserted_safe",
+    "physical_original",
+    "physical_original_common",
+    "physical_original_halfdt_common",
+    "physical_original_halfdt_safe",
+    "physical_original_safe"
+  ],
+  "deferred": [
+    "Physical-arclength reconnection acceptance/construction: conditional gate not met",
+    "Full pre-cut/post-cut comparison and extension to1.2",
+    "New GPE or paper calibration"
+  ],
+  "runnable": "run_comparison.sh",
+  "checkpoints": {
+    "baseline_inserted_common": {
+      "path": "runs/baseline_inserted_common/final.jls",
+      "sha256": "e1153d132984edefda0fd18ffba526f2317c8f0472a7c651ab0fd5ebcdee4210"
+    },
+    "baseline_inserted_safe": {
+      "path": "runs/baseline_inserted_safe/final.jls",
+      "sha256": "b1ded16d58475c7d6ba276a438fb9e94d6db795f03eda2c468b85cac62031229"
+    },
+    "baseline_original_common": {
+      "path": "runs/baseline_original_common/final.jls",
+      "sha256": "37c8474a9d1ed5797d3beb9085b30171c31727e071dce4635f9f306c8340c6d7"
+    },
+    "baseline_original_safe": {
+      "path": "runs/baseline_original_safe/final.jls",
+      "sha256": "4a7144825eb7fd1948a5f667f63ad1b36d7dbb18dcca8904044c215b51514b51"
+    },
+    "physical_inserted_common": {
+      "path": "runs/physical_inserted_common/final.jls",
+      "sha256": "a7c834979da0aefc3e9713c572ac2bc061c26e57f5e4c1d5155fc3835eb7ed5e"
+    },
+    "physical_inserted_safe": {
+      "path": "runs/physical_inserted_safe/final.jls",
+      "sha256": "e9856abcc474e5577e1d9eabdb697ed7ba511d4ce45013e8071e4a8c9ed5d0e0"
+    },
+    "physical_original": {
+      "path": "runs/physical_original/final.jls",
+      "sha256": "2c91e42a5a1957dadb439df7c1ea33c8030959297a0c8c5eeb2af53c0f46273f"
+    },
+    "physical_original_common": {
+      "path": "runs/physical_original_common/final.jls",
+      "sha256": "d828f72cb105385ae1f85263921ab3a2bb1087c98a76138ecb13142f6d399b21"
+    },
+    "physical_original_halfdt_common": {
+      "path": "runs/physical_original_halfdt_common/final.jls",
+      "sha256": "d762cbdd5ae6dd074eaf73ea93f65c61b3828a8a43cd84c1183895b90a88ec7c"
+    },
+    "physical_original_halfdt_safe": {
+      "path": "runs/physical_original_halfdt_safe/final.jls",
+      "sha256": "a3420799e3c43370a777062217e45661e180ad5d752db8f64dbbb6b91e58720b"
+    },
+    "physical_original_safe": {
+      "path": "runs/physical_original_safe/final.jls",
+      "sha256": "a1ed0429e8683030a36f215816a6480ef53a31e62e89210d467796effa7949b7"
+    }
+  },
+  "early_common_isolation_pass": false,
+  "event_monitor_limitation": "Two-sample screening missed an approaching continuous minimum at the physical-inserted common endpoint. Dense sampling plus direct field confirmed it. Final runnable guard checks8 samples every step and confirms at16; executed source versions are archived. No additional evolution after this finding."
+}

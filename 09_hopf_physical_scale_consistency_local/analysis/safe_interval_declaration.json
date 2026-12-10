@@ -1,0 +1,7 @@
+{
+  "initial_time": 0.6219648108727406,
+  "requested_end_time": 0.6221648108727406,
+  "duration": 0.0002,
+  "reason": "Initial 0.02 request stopped at t=0.6227130101938924; continuous minimum and direct field confirm approaching distance0.04095713 below drec0.06. Restrict subsequent comparisons to early separating portion; same guard remains active every step.",
+  "status": "Short diagnostic window, not completion or pass of intended 0.02 trajectory"
+}

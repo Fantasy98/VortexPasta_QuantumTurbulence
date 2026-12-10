@@ -1,0 +1,139 @@
+{
+  "numerical_field_evaluation": {
+    "status": "passed tested numerical screens",
+    "D_absolute_target": 2.6e-05,
+    "max_empirical_D_uncertainty": 3.024566900752812e-09,
+    "max_affected_quadrature_change": 7.863718357037364e-14,
+    "max_exact_insertion_change": 5.817685742870449e-13,
+    "saved_to_polished_localization_changes": {
+      "half_29": 4.336808689942018e-19,
+      "b_15": 5.8581611783736776e-15,
+      "b_00": 0.0,
+      "a_10": 0.0,
+      "a_15": 0.0,
+      "half_30": 3.0239753288224813e-09,
+      "a_00": 0.0,
+      "a_14": 0.0
+    },
+    "uncertainty_note": "Sum of observed quadrature, exact insertion and max inherited-to-polished baseline changes. Empirical controls, not a rigorous bound or a total periodic-field/physical error estimate."
+  },
+  "local_approximation": {
+    "status": "resolved quantitative sensitivity; tested signs persist",
+    "h_values": [
+      0.004,
+      0.005,
+      0.006
+    ],
+    "endpoint_D_changes_h006_minus_h004": {
+      "half_29": 0.0002513757751501295,
+      "b_15": 0.00025833311077224676,
+      "b_00": -8.560644862348754e-05,
+      "a_10": 0.00012127246261575686,
+      "a_15": 0.0002598592958994849,
+      "half_30": 0.0002598699657702665,
+      "a_00": -8.560644833253972e-05,
+      "a_14": 0.0002410066616793079
+    },
+    "endpoint_fractional_D_change": 0.10024602554389796,
+    "screen": "h=.004 passes h*kappa<=.2; .005/.006 are stress tests outside screen on every selected state",
+    "physical_accuracy": "unvalidated; h/a=4 is marginal; weak/sign-preserving sensitivity is not a physical reference"
+  },
+  "approach_transition": {
+    "status": "persists on frozen baseline curves for all tested h",
+    "baseline_halfstep_crossing_bracket_elapsed": [
+      0.000145,
+      0.00015
+    ],
+    "alternate_h_event_time": "not established; no alternate-h trajectories",
+    "between_samples": "unresolved interval retained; no certified continuous-time detection"
+  },
+  "reconnection_eligibility": {
+    "status": "unsupported",
+    "distance_core_radii": 40.62653237938876,
+    "installed_accepts": 0,
+    "notes": "Model distance threshold .06, approach and anti-alignment do not establish physical core overlap; rejection does not establish safe continuation"
+  },
+  "construction_invariance": {
+    "status": "neighborhood measurement invariant; bridge not constructed or validated",
+    "max_physical_endpoint_error": 8.517719028776217e-14,
+    "length_gates_all_reject": true,
+    "mutations": 0
+  },
+  "physical_accuracy": {
+    "status": "unestablished",
+    "missing": "Independent core-convention-matched local-field reference, applicability/eligibility at this separation, and matched prepared paper initial data/scales/clocks"
+  },
+  "geometry": {
+    "status": "passed",
+    "max_position_error": 2.8435583831733384e-15,
+    "max_derivative_error": 2.6230456920508006e-13,
+    "max_second_derivative_error": 8.869310599977253e-11,
+    "max_curvature_error": 1.0405187822470907e-10,
+    "max_geometric_H_sampling_change": 3.5292676458631433e-05,
+    "all_compact_checks": true,
+    "independent_shape": {
+      "a_15_inserted": {
+        "arclength_sample_counts": [
+          2048,
+          4096,
+          8192
+        ],
+        "symmetric_polygon_distances": [
+          1.4020233647371205e-14,
+          6.881044954603906e-15,
+          3.5081881061635902e-15
+        ],
+        "sampling_change": 3.372856848440316e-15,
+        "continuous_target_sample_counts": [
+          256,
+          512
+        ],
+        "continuous_spline_distances": [
+          2.6146303970583736e-15,
+          2.6146303970583736e-15
+        ],
+        "continuous_sampling_change": 0.0,
+        "continuous_method": "Point-to-quintic stationary roots, candidate intervals around four nearest dense-sample points; symmetric physical-arclength samples. Not certified global Hausdorff."
+      }
+    }
+  },
+  "recommended_next_work": "Resolve the reconnection prescription before applying a cut; independently validate the local approximation before physical trajectory claims",
+  "skipped": [
+    "counterfactual bridge: no eligible prescription or decreasing exchange in declared neighborhoods; constructing smooth surgery would add unvalidated model choices",
+    "optional evolution: frozen signs already resolve the declared persistence question; alternative-h event times remain unmeasured",
+    "independent physical reference: no core-convention-matched resolved reference in this bounded study",
+    "new campaign/full trajectory/GPE: outside scope"
+  ],
+  "failed_invocations": [
+    "frozen: erroneously required positive timestep restrictions on frozen inserted grids",
+    "frozen_v2: strict stationarity check exposed inherited roundoff line-search stagnation at half-step endpoint; gradient-based tiny Newton polishing fixed it; completed states retained"
+  ],
+  "source_scope": "Stage07 stopped; Stage08-10 complete and read-only; Stage11 frozen only",
+  "preservation": {
+    "checked_files": 8899,
+    "changed": [],
+    "all_unchanged": true,
+    "physical_local_byte_identical": true
+  },
+  "resources": {
+    "invocations": 8,
+    "monitored_wall_seconds": 272.0891897678375,
+    "longest_invocation_seconds": 203.8376386165619,
+    "peak_rss_bytes": 1220157440,
+    "min_host_available_bytes": 25674997760,
+    "min_disk_free_bytes": 19764117504,
+    "last_computation_minute": 17.63753077586492,
+    "report_minute": 18.536835690339405,
+    "output_bytes": 13916629,
+    "failed_invocations": [
+      {
+        "label": "frozen_resources.json",
+        "returncode": 1
+      },
+      {
+        "label": "frozen_v2_resources.json",
+        "returncode": 1
+      }
+    ]
+  }
+}

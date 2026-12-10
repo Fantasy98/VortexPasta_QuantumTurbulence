@@ -1,0 +1,52 @@
+{
+  "4": {
+    "factor": 4,
+    "subintervals": 1112,
+    "conservative_candidates": 46,
+    "optimized_pairs": 46,
+    "minima": [
+      {
+        "parameters": [
+          5.687053977640266,
+          12.358783334483181
+        ],
+        "distance": 0.040414336970630016,
+        "distance_core_radii": 40.41433697063002,
+        "tangent_cosine": -0.9938659597723091,
+        "stationarity_residual": 1.3595895242968226e-15,
+        "hessian_min_eigenvalue": 0.9463178391487476,
+        "arclength_positions": [
+          5.691400630574103,
+          12.374879789177829
+        ],
+        "arclength_gap": 6.683479158603719
+      }
+    ],
+    "method": "Padded Bernstein bounding boxes under nearest periodic image; subinterval bounded optimization plus continuous cross-boundary stationary/Hessian check; physical arclength exclusion 0.2 and parameter deduplication. Floating bounds/optimization are not a certified all-minima algorithm."
+  },
+  "8": {
+    "factor": 8,
+    "subintervals": 2224,
+    "conservative_candidates": 120,
+    "optimized_pairs": 120,
+    "minima": [
+      {
+        "parameters": [
+          5.687053977640266,
+          12.358783334483181
+        ],
+        "distance": 0.040414336970630016,
+        "distance_core_radii": 40.41433697063002,
+        "tangent_cosine": -0.9938659597723091,
+        "stationarity_residual": 1.3595895242968226e-15,
+        "hessian_min_eigenvalue": 0.9463178391487476,
+        "arclength_positions": [
+          5.691199078850529,
+          12.374678237454274
+        ],
+        "arclength_gap": 6.6834791586037205
+      }
+    ],
+    "method": "Padded Bernstein bounding boxes under nearest periodic image; subinterval bounded optimization plus continuous cross-boundary stationary/Hessian check; physical arclength exclusion 0.2 and parameter deduplication. Floating bounds/optimization are not a certified all-minima algorithm."
+  }
+}

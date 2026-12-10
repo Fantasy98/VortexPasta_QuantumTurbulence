@@ -1,0 +1,20 @@
+[
+  {
+    "h": 0.004,
+    "h_over_a": 4.0,
+    "max_h_kappa": 0.18527721505513217,
+    "max_binormal_variation_h": 0.030261973050448844
+  },
+  {
+    "h": 0.008,
+    "h_over_a": 8.0,
+    "max_h_kappa": 0.37055443011026434,
+    "max_binormal_variation_h": 0.1150552421466455
+  },
+  {
+    "h": 0.016,
+    "h_over_a": 16.0,
+    "max_h_kappa": 0.7411088602205287,
+    "max_binormal_variation_h": 0.4358051775632405
+  }
+]

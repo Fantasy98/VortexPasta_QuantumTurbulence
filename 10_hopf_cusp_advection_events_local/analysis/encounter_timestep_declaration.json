@@ -1,0 +1,10 @@
+{
+  "declared_utc": "2026-11-04T20:24:07.313256+00:00",
+  "duration": 0.02,
+  "step_cap": 5e-06,
+  "representation": "resolved_a",
+  "purpose": "Check whether the approaching encounter survives a halved step after the independently resolved pair stopped at elapsed0.00015. Keep the same target and guards; this is not a shorter acceptance window.",
+  "mesh": "fixed",
+  "half_length": 0.004,
+  "core": 0.001
+}

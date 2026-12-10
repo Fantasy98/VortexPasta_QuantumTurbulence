@@ -1,0 +1,30 @@
+{
+  "native_interval": [
+    1.2,
+    1.4
+  ],
+  "tau_interval": [
+    1.9277666808403902,
+    2.249061127647122
+  ],
+  "declared_tau_window": [
+    1.8,
+    4.0
+  ],
+  "declared_window_completed": false,
+  "signed_endpoint": -2.3138496404319984,
+  "sign_aligned_mean": 2.304402643526886,
+  "sign_aligned_min": 2.2925227605337275,
+  "sign_aligned_max": 2.3185895918561403,
+  "rms_from_2": 0.3044531161164515,
+  "paper_samples": 9,
+  "paper_total_samples": 176,
+  "paper_rmse": 0.5030449135728648,
+  "note": "Frozen-config continuation, not used for selection. Paper RMSE only over actual overlap; partial interval is not compared against a longer run.",
+  "uncertainty_supported_samples": 5,
+  "uncertainty_supported_rmse": 0.5055703176800632,
+  "uncertainty_supported_rmse_envelope": [
+    0.4802971760309853,
+    0.5307888290965603
+  ]
+}

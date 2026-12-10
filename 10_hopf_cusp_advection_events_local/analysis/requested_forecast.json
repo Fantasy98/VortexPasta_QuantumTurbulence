@@ -1,0 +1,13 @@
+{
+  "warmed_max_full_step_seconds": 0.14743804931640625,
+  "warmed_mean_full_step_seconds": 0.12101829051971436,
+  "estimated_two_branch_wall_seconds": 1299.50439453125,
+  "estimated_new_output_bytes": 945065400.0,
+  "remaining_compute_seconds": 1741.5802762508392,
+  "host_available_bytes": 29037297664,
+  "disk_free_bytes": 20496646144,
+  "interval": 0.02,
+  "step_cap": 1e-05,
+  "assumption": "Fixed node counts and sampled pilot timestep; stop/checkpoint if restrictions, resolution, encounter or cost changes.",
+  "native_policy": "Not selected after one-step shape failure; fixed knots remain a diagnostic intervention."
+}

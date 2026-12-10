@@ -1,0 +1,6 @@
+{
+  "reason": "Complete q10 versus q20 affected-region control for h=0.005 and 0.006, which initially used q20 only; retain uninserted-target native diagnostics separately.",
+  "model_or_geometry_selection_changed": false,
+  "further_tightening": "None: this uses the already predeclared two quadratures, not a new tighter rule.",
+  "accuracy_targets_changed": false
+}

@@ -1,0 +1,43 @@
+{
+  "declared_epoch": 1793296745.1734838,
+  "native_sign": "H/Gamma^2; plot only multiplies by -1",
+  "event": "first accepted step with an actual ReconnectFast cut; bracket preceding accepted time to first post-cut time; same for every candidate",
+  "event_point": "upper bracket",
+  "paper_event": 4.193548387096774,
+  "paper_event_bracket": [
+    4.096774193548387,
+    4.290322580645161
+  ],
+  "selection_native_window": [
+    0,
+    1.2
+  ],
+  "common_tau_window": [
+    0,
+    1.8
+  ],
+  "transient_tau_window": [
+    0.8,
+    1.3
+  ],
+  "late_tau_window": [
+    1.5,
+    1.8
+  ],
+  "continuation_tau_window": [
+    1.8,
+    4.0
+  ],
+  "metrics": [
+    "initial native H",
+    "event bracket",
+    "sign-aligned trough and tau location in transient window",
+    "recovery: late mean minus trough",
+    "late time-weighted mean and RMS deviation from 2",
+    "geometric/native difference with sampling sensitivity",
+    "RMSE on retained paper samples, only common overlapping support, with coverage and event/digitization uncertainty"
+  ],
+  "ranking": "field accuracy, geometry/core separation, topology/operation budgets, stability, then paper metrics; incomplete runs are not ranked on a shorter interval",
+  "uncertainty": "event and digitization extrema sampled without fitted time shifts or amplitude changes; empirical numerical differences at native time and equal tau; no confidence-level claim",
+  "forbidden": "no fitted scaling, shifts, smoothing, spike removal, per-run amplitude normalization or diagnostic LIA subtraction"
+}

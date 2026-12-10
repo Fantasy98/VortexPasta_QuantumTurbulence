@@ -1,0 +1,90 @@
+BOUNDED PHYSICAL-ARCLENGTH LOCAL CORRECTION
+
+This completed campaign must never be reactivated or have its clock reset.
+REPORT.txt and analysis/decision.json distinguish the validated frozen operator
+from the incomplete 0.02 trajectory and the very short common diagnostic window.
+No new reconnection model or paper reproduction is claimed.
+
+Pinned environment: Julia1.13.1 / VortexPasta0.34.19, project
+../04_helicity_64_three_cases. Manifest SHA256:
+5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d
+Four Julia/effective FFTW threads; BLAS/OMP/MKL one. The monitor supplies these
+settings, a6GiB Julia heap hint, sampled7.7GiB RSS guard,8GiB host-available floor,
+10GiB free-disk floor,1.9GiB output guard, one numerical-process lock, per-launch
+20minute maximum and the original50minute compute deadline. No environment edits.
+
+Main implementation: physical_local.jl; mathematical accounting: DERIVATION.txt.
+Source/near/diagnostic quadrature10 and retained32^3 periodic KB operator.
+The only region-replacement quadrature change is bounded panel subdivision,
+validated against q20/eight panels. All predeclared lengths are physical HALF-
+lengths on each side of the node; a and Delta are fixed, not fitted.
+
+Input: inputs/shared_postcut.jls is the EXACT Stage08 distance_shared
+operation_00002960_reconnected.jls, before refinement, physical time
+0.6219648108727406 from that run's operations.csv. It is geometry only.
+Every branch uses this same curve or its exact midpoint insertion. New solver
+clock/counters are initialized explicitly; exact spline is restored and fields/
+Kelvin timestep recomputed. This is not an exact continuation of Stage08.
+
+Executed command families (exact argv, timestamps, environment and loaded-source
+hashes are in logs/*_launch.json; complete sources in provenance/sources_LABEL):
+  python3 monitor.py --seconds 600 frozen_local validate_local.jl
+  python3 monitor.py --seconds 600 frozen_local_v2 validate_local.jl
+  python3 monitor.py --seconds 900 physical_original dynamics.jl cases/physical_original.toml
+  python3 monitor.py --seconds 300 event_stationarity_fixed event_audit.jl
+  python3 monitor.py --seconds 300 event_candidates event_audit.jl
+  python3 monitor.py --seconds 300 event_direct_fixed event_direct.jl
+  python3 monitor.py --seconds 300 operator_controls operator_controls.jl
+  python3 monitor.py --seconds 600 NAME dynamics.jl cases/NAME.toml
+  python3 monitor.py --seconds 600 postprocess_fields postprocess_fields.jl
+  python3 monitor.py --seconds 900 geometric_analysis python3 analyze_geometry.py
+  python3 monitor.py --seconds 300 final_velocity final_velocity_check.jl
+  python3 monitor.py --seconds 300 final_events final_event_check.jl
+  python3 monitor.py --seconds 300 final_events_candidates final_event_check.jl
+  python3 monitor.py --seconds 300 inserted_event_direct event_direct.jl physical_inserted_common
+  python3 monitor.py --seconds 120 continuous_scales python3 continuous_scales.py
+  python3 monitor.py --seconds 120 streamfunction streamfunction_check.jl
+  python3 monitor.py --seconds 120 final_analysis python3 analyze.py
+NAME runs include *_safe (attempted0.0002) and *_common (0.0001),
+with physical/baseline original and inserted, and one original half-dt control.
+The full exact executed list is generated in analysis/executed_commands.txt.
+Two startup syntax/scope failures in event audit helpers were fixed; their logs
+and source archives are retained. The first ring test exposed insufficient local
+panel resolution; v1 results are retained in analysis/frozen_v1.
+
+Requested long isolation endpoint:0.6419648108727406 (elapsed0.02).
+The first physical-original attempt stops at0.6227130101938924, when a new
+approaching minimum below0.06 becomes relevant. Independent continuous spline
+minimization and direct nodal field evaluation on an exactly inserted curve
+confirm it. This guard event is NOT a newly predicted reconnection time.
+Later comparisons also retain mandatory event stops. The original and inserted
+physical common endpoints are0.6220648108727406 (elapsed0.0001). The baseline
+inserted case flags at that endpoint. A finer retrospective check also finds an
+approaching continuous minimum in the physical-inserted endpoint, confirmed by
+direct corrected velocity. Thus even this tiny window is NOT a validated isolated
+trajectory. The archived run called complete only reached its requested clock.
+The final runnable monitor now uses8 samples/interval at every step and confirms
+at16; it may stop earlier than the archived coarse-screening runs. No additional
+evolution was launched after that finding. All achieved endpoints are reported.
+
+Runnable comparison: bash run_comparison.sh common
+This is only the early-time diagnostic. The intended0.02 pair with event guards
+is available as bash run_comparison.sh requested; it is expected to stop early.
+Neither script overwrites a run or restarts a completed campaign clock.
+For a NEW separately assigned reproduction, explicitly prepare an unused sibling
+with the ACTUAL beginning of that assignment's reading/setup:
+  python3 prepare_reproduction.py UNUSED_NUMBERED_SIBLING --start-utc ACTUAL_UTC_START
+Then run the desired monitored commands in that copy within the SAME60minute
+budget. This helper is not run automatically and no follow-up is allocated here.
+
+All final.jls and initial.jls checkpoints contain exact spline coefficients/knots,
+time fields (including dt,dt_prev,rejection count), simulation statistics, case
+model and signed native H. They are retained for future assigned work. The current
+driver starts from the prescribed geometry; it does not claim to implement an
+exact-resume path from those final checkpoints.
+
+Derived plots/tables only can be regenerated without evolving curves:
+  OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python3 analyze.py
+Independent geometry and field recalculation are numerical work and should use
+the monitor in an authorized active bounded copy. Existing completed results and
+their clocks, including Stage07 and Stage08, must remain preserved.

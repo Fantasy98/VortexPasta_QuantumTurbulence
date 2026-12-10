@@ -1,0 +1,8 @@
+counters_equal = true
+source = "/home/yuninw/codes/simulations/vortexPasta/06_hopf_pra_target_local/runs/curvature_floor128/final.jls"
+step = 10407
+spline_max_difference = 0.0
+knots_equal = true
+dt_restored = 7.65675006741109e-5
+time = 1.2
+H_difference = 0.0

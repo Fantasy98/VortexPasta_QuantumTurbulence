@@ -1,0 +1,10 @@
+reason = "additional approaching close event relevant; isolation no longer justified"
+peak_nodes = 560
+load_setup_seconds = 9.73849606513977
+status = "checkpointed"
+final_time = 0.6221060942090416
+steps = 2
+median_step_seconds = 1.7269683485
+requested_end_time = 0.6221648108727406
+init_seconds = 4.246873789
+dynamics_seconds = 4.368166923522949

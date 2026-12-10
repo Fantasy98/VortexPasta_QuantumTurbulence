@@ -1,0 +1,7 @@
+inserted_below_floor_count = 0
+initial_time = 0.6219648108727406
+restored_shape_error = 0.0
+initializer_shape_error = 3.8968670012594065e-15
+new_dt = 7.208610558828634e-5
+exact_spline_restored = true
+initial_step = 0

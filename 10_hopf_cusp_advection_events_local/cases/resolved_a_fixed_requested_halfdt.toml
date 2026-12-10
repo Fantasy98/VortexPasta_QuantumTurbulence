@@ -1,0 +1,5 @@
+name = "resolved_a_fixed_requested_halfdt"
+representation = "resolved_a"
+policy = "fixed"
+duration = 0.02
+step_cap = 0.000005

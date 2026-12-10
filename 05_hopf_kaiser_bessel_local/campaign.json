@@ -1,0 +1,18 @@
+{
+  "start_epoch": 1793220360.0,
+  "deadline_epoch": 1793223960.0,
+  "compute_deadline_epoch": 1793223660.0,
+  "start_note": "Conservative 20:46:00 UTC, before first inspection; first recorded tool timestamp 20:46:45.501 UTC. Replaces provisional seven-minute lookback.",
+  "limits": {
+    "rss_GiB": 8,
+    "host_available_GiB_min": 8,
+    "output_GiB_max": 2,
+    "free_disk_GiB_min": 10,
+    "threads_max": 10,
+    "invocation_seconds_max": 1200,
+    "nodes_max": 1024
+  },
+  "initial_provisional_start_epoch": 1793220049.9831257,
+  "status": "complete",
+  "finished_epoch": 1793222280.02848
+}

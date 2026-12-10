@@ -1,0 +1,273 @@
+PHYSICAL LOCAL SCALE CONSISTENCY — BOUNDED CAMPAIGN, 2026-11-04
+
+Strongest result: a complete physical-arclength replacement of the local velocity
+and streamfunction contributions passes the frozen-curve representation tests.
+For the retained post-cut spline, exact midpoint insertion changes common-node
+normal velocity by 0.01138446 relative with the native operator, but only
+2.48346e-9 with the physical half-length h=0.004 correction. This fixes the
+identified instantaneous local-region dependence, not the complete evolution.
+
+No validated post-cut trajectory is promoted. The requested elapsed0.02 isolation
+cannot be completed with reconnections disabled: a new approaching close minimum
+becomes relevant. Finer checks also invalidate the isolation assumption at the
+inserted branch's elapsed0.0001 diagnostic endpoint. Physical-length accuracy at
+the cusp remains unestablished. No new reconnection model was implemented or
+independently validated, and no paper reproduction is claimed.
+
+Main files: physical_local.jl, DERIVATION.txt, run_comparison.sh, REPRODUCE.txt;
+machine-readable decisions: analysis/decision.json. Exact commands, loaded source
+versions, monitored resources, case files, and all executed checkpoints accompany
+the report. The runnable comparison keeps event guards and can stop early.
+
+Scope, reuse, and preservation
+The campaign starts conservatively at2026-11-04T18:56:00Z, rounded down to include
+the beginning of assigned reading/setup, not the first numerical launch. It is
+isolated in09_hopf_physical_scale_consistency_local. Stage07 remains stopped and
+Stage08 remains complete; neither clock or prior result was restarted/overwritten.
+The specified Stage08 report, decision, reproduction guide, interpolation and
+trajectory tables, gate/history/independent-geometry/restart/thread checks and
+their source were read. Prompt03 was background only. Its broad campaign and
+quadrature/FFT sweeps were not repeated.
+
+The pinned Julia1.13.1/VortexPasta0.34.19 environment was asserted in each Julia
+invocation. Manifest SHA256:
+5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d
+R=1, L=2pi, Gamma=2.0826013772617338, a=0.001, Delta=0.615; full periodic
+KaiserBesselSplitting32^3, rtol1e-8, NUFFT sigma1.5/support6, source/near/diagnostic
+Gauss-Legendre10, quintic splines, RK4. No forcing, added dissipation, smoothing,
+core fit, helicity projection, amplitude correction, or normalization by initial H.
+Four Julia/effective FFTW threads and one BLAS/OMP/MKL thread; no subagents,
+remote computation or GPUs. The installed sources and retained helpers are
+archived; all5397 hashed prior/project/reference/installed files are unchanged.
+
+Exactly shared physical curve
+The input is Stage08 runs/distance_shared/operation_00002960_reconnected.jls,
+BEFORE refinement, with time0.6219648108727406 established from operations.csv.
+Its exact preserved copy is inputs/shared_postcut.jls. This is a geometry-only
+operation snapshot: each new solver starts at that physical time with zero new
+step/rejection/event counters and recomputed dt. It is not an exact continuation.
+Initializer changes are measured, exact spline coefficients/knots restored, and
+fields/timestep restrictions recomputed. All restoration checks pass.
+This distance-rule cut is not the earlier fast-rule frozen cusp used in Stage08's
+interpolation decomposition; its freshly measured native1.1384% sensitivity
+therefore differs slightly from the retained1.0815% figure for that other curve.
+
+Original278 nodes become556 by exact midpoint insertion. Common original-
+parameter position error is3.11e-15, first derivative4.11e-14, second derivative
+3.11e-12. Original knots are retained; exact spline objects and piecewise degree-
+five evaluations are saved. Neither starting representation has a chord below
+the physical refinement floor0.016. Both retain ceiling0.0687154398641, curvature
+target0.5, the same floor and displacement cap, and all Kelvin/max-dt/velocity/
+displacement-rejection safeguards. Insertion recomputes the Kelvin restriction:
+initial dt0.000141965988 original versus0.000072086106 inserted at h=0.004.
+Frozen common-quarter-point checks use556 and834 nodes, below the1024 cap.
+
+What the correction actually replaces
+At each node, arc_boundary walks whole spline intervals and solves within the
+boundary interval for arclength h on BOTH sides. It never clamps to adjacent
+nodes. Let A be the whole-interval union covering both the old fractional region
+and this physical region. The new field is
+  native + new_local - old_local
+         - native_explicit_integrals_on_A + new_exterior_integrals_on_A.
+The old explicit adjacent contributions use the native near quadrature; any
+additional whole intervals use its source quadrature. New exterior integrals
+exclude exactly the physical region. A path-length assertion ensures A remains
+inside the retained short-range cutoff. The periodic far field and other-image
+contributions remain intact. There is no omission or double counting of the
+nearest-image local kernel. DERIVATION.txt gives the full accounting.
+
+Both local terms retain the fixed core conventions: velocity cutoff exp(Delta)a/2
+and streamfunction cutoff exp(Delta-1)a/2. Their factor exp(1) is preserved. The
+integration_cutoff keyword is never repurposed as an outer length. The fixed-
+length local-vector helper alone is not used as the full periodic correction.
+Energy is evaluated with corrected streamfunction. This is compatible local
+asymptotic accounting, not a proof of exact discrete Hamiltonian conservation.
+
+Affected-region integration initially used q10/four uniform panels. A coarse
+smooth-ring h=0.004 check exposed4.68e-6 relative tightening error, exceeding the
+predeclared1e-6 target. Panel count now also bounds mean panel arclength by2h;
+source and native near quadratures remain10. The initial failure and source are
+retained in analysis/frozen_v1 and logs/frozen_local*. Final tightened affected
+integration uses q20/at least eight panels. No broad field sweep was run.
+
+Frozen validation and declared tolerances
+Tolerances were recorded before selection:1e-5 relative normal/tangential-total
+representation sensitivity;1e-6 affected-integration sensitivity;1% nearby-length
+normal sensitivity; absolute native H/Gamma^2 history sensitivity0.02. Physical
+screens were h/a>=4, h*kappa<=0.2, h times curvature-binormal variation<=0.1.
+These are engineering screens, not rigorous error bounds or universal VFM laws.
+
+At h=0.004, post-cut common-node normal relative difference is2.48346e-9,
+tangential difference relative to total speed2.23967e-10, maximum normal
+difference7.61588e-8. Direct values at shared added quarter-point locations give
+normal relative4.84077e-10. The retained Fourier contribution differs by at most
+7.83e-13 at common post-cut nodes. Ring common-node differences are4.82e-10,
+including a deliberately large h=0.3 case crossing two original/four inserted
+intervals per side. Its physical boundary positions agree within1.84e-15 and
+arclength residuals within5.56e-17 in the ring boundary tests.
+
+The final affected-integration normal differences are at most1.32e-12 on the
+ring and6.83e-13 on the cusp. Independent signed-shell accounting agrees to
+7.80e-8 absolute velocity and3.37e-9 streamfunction; the residual includes the
+known native q10 quadrature being subtracted versus a tightened shell reference.
+An independent closed-form circular-ring shell agrees within6.44e-9 velocity
+and3.37e-9 streamfunction. Changing ONLY the old auxiliary fraction to0.1 or0.4
+with h fixed leaves corrected cusp velocity unchanged to1.46e-12 absolute and
+streamfunction to3.79e-15. This directly tests complete accounting rather than
+merely adjusting the logarithm. Streamfunction common-node representation
+metrics and native energies are in analysis/streamfunction_representation.csv:
+common-node streamfunction relative differences are2.46e-11 or less, while the
+energy diagnostic still changes through its representation/interpolation.
+
+Physical length is still a limitation
+Only the predeclared set h=0.004,0.008,0.016 was considered for cusp dynamics.
+Independent degree-five polynomial reconstruction/root checks find continuous
+maximum curvature47.83382973. The original eight-sample estimate46.3193 slightly
+underestimated it; the independent audit is retained, not hidden.
+
+  h          h/a   max h*kappa   sampled max h*Delta(kappa*b)
+  0.004       4       0.191335                0.030262
+  0.008       8       0.382671                0.115055
+  0.016      16       0.765341                0.435805
+
+Changing h0.004->0.008 changes common-node normal velocity by0.59564%; changing
+0.008->0.016 changes it by2.03176%. Only h0.004 passes all declared scale screens,
+and four core radii is marginal separation. There is no demonstrated useful
+accuracy/scale-separation range. h0.004 was selected for the diagnostic pair by
+these scale/velocity checks, never by closeness to H=2. Native frozen H changes
+under insertion by+0.0113351 even with invariant common-node velocity. The
+normal velocity interpolants on common off-node locations differ by26.13%.
+Thus invariant nodal field values do not resolve sparse interpolation/advection.
+
+Dynamics, event guards, and achieved endpoints
+The initial declared interval was0.6219648108727406->0.6419648108727406, elapsed
+0.02. Further cuts were disabled only for this prescribed-cut isolation; periodic
+geometry and approaching minima were monitored with physical arclength exclusion
+0.2 and retained distance0.06. No event acceptance/surgery was silently changed.
+
+The original physical branch stopped after10 accepted steps at0.6227130101938924.
+Its initial guard sampled every10 steps and first considered all approaching
+close segment pairs. A stationary-minimum check across neighboring intervals
+then removed false positives caused solely by constrained interval endpoints.
+For the stopped spline, independent continuous minimization gives distance
+0.04095713219 and tangent cosine-0.915864. Direct corrected velocities evaluated
+after exact insertion at the minimizing locations give approach dot product
+-0.0554406. This is a genuine approaching close minimum under the stated guard,
+not merely an interpolated-velocity or clipped-Newton artifact. It is not a new
+predicted reconnection time, nor proof that the installed length gate would cut.
+
+An attempted common elapsed0.0002 comparison stopped the inserted physical and
+native branches near elapsed0.000141283. A final predeclared common diagnostic
+window ended at elapsed0.0001; the original took one step, inserted two. Baseline
+and one original half-dt-policy control were included, all from the same spline.
+Every attempted/achieved endpoint and completion reason is in trajectory_summary.
+
+Crucially, the two-samples-per-interval screen missed a minimum in the physical-
+inserted elapsed0.0001 endpoint. Retrospective4/8/16-sample checks found it.
+Independent continuous minimization and direct corrected field give separation
+0.04064610654, tangent cosine-0.986892, approach-0.00470039, stationarity residual
+7.20e-13 and positive minimum Hessian eigenvalue0.68618. Its isolation assumption
+therefore also fails. The archived solver's "complete" denotes reaching its clock,
+NOT passing this later physical check. The final runnable monitor always uses
+eight samples per interval, confirming candidates at16. No additional evolution
+was launched after this finding. This is still sampled event monitoring, not a
+certified continuous all-pairs detection algorithm. All versions are archived.
+
+No more shortened windows or longer extensions were pursued. The conditional
+gate for new geometric reconnection work was not met;
+remaining wall time was not used to bypass it. No full Hopf pre-cut test, t1.2/3/10
+extension, new GPE run or calibration was performed. This driver is explicitly
+post-cut isolation only; a future full test must restore normal event treatment.
+
+The tiny common window is diagnostic evidence, not a trajectory pass
+All values below retain signed native H/Gamma^2. Differences are inserted-original
+on common accepted-step times (linear time interpolation for comparison only).
+
+                                      physical correction      native baseline
+  max absolute history difference        0.011335113             0.011077735
+  endpoint difference                    0.006783073             0.006639794
+  original endpoint native H            -1.858354973            -1.858115734
+  inserted endpoint native H            -1.851571900            -1.851475940
+  geometric endpoint difference         -0.000925987            -0.001067914
+  sampled symmetric shape distance       0.001492833             0.001536951
+
+The raw native sensitivity is numerically below0.02 on this0.0001 window, but it
+does not establish the requested0.02 trajectory criterion: coverage is0.5% of the
+requested interval, only1-2 accepted steps, and isolation fails at the inserted
+endpoint. There is no substantial demonstrated trajectory improvement. The
+corrected shape difference is1.49 core radii; it changes by4.28e-8 on doubling
+geometric samples4096->8192. At32 corresponding physical arclength locations
+around the cusp, directly recomputed normal velocities on the DIFFERENT final
+curves differ by8.54% (native baseline8.40%). This is distinct from the2.5e-9
+operator comparison on an identical frozen curve.
+
+The half-dt-policy original control changes the native endpoint H by0.00114109,
+the maximum interpolated history by0.00312238, geometric H by-0.00006630 and shape
+by0.000424423. It also changes when refinement occurs, so this is an integration/
+refinement-timing check, not an isolated RK4 truncation-error measurement.
+The original cusp has sampled kappa*spacing2.84; after refinement values around
+1.5 persist, above target0.5 because the fixed floor limits further insertion.
+All timestep safeguards remain enabled; zero displacement rejections occurred.
+Maximum evolving nodes560; original attempted branch294. No loop was removed.
+
+Operations, diagnostics, and geometry
+Fresh corrected fields before/after insertion give native H jumps+0.01124446
+(original common branch) and+0.00571749 (inserted common branch). Their remaining
+evolution changes are-0.00040685 and+0.00056808. No jump was subtracted from the
+reported histories; the remainder is not identified as a physical helicity source.
+Corrected native energy changes are+3.78048e-5 and-2.19806e-7 over that same tiny
+window. These native interpolation-sensitive energies are not conservation or
+finite-core validation. Full signed operation/energy/length tables are retained.
+
+Independent sum(Wr)+2sum(Lk) uses actual-spline samples at physical arclength
+fractions, nested2048/4096/8192. Initial identical-curve comparisons use the SAME
+physical positions, with explicit shape-preservation checks. All retained lifts
+have zero winding, compact extent below one box side, and unlinked26-nearest
+periodic images. Selected geometric H values at8192 are:
+  shared initial                 -1.858250365
+  physical original common       -1.858177804
+  physical inserted common       -1.859103791
+  native original common         -1.858042845
+  native inserted common         -1.859110759
+Finest sampling changes are3.53e-5 to4.56e-5. These finite-sampling estimates are
+well below0.002 but are not rigorous bounds. Native-geometric agreement alone
+does not validate dynamics. Plot files include operator_and_scales,
+common_histories, event_guard, native_geometric and common_splines (PNG/PDF).
+
+Paper and next justified experiment
+The retained published paper/paper.txt and digitization were read, alongside
+Stage08 analysis/paper_inputs.txt. Exact ARGLE-prepared Hopf centerlines, R/xi,
+circulation and physical clock conversion remain unknown. Local GPE inputs are
+not the paper's inputs. The paper's overlap trough near1.522 at tau1.392 and its
+later recovery/plateau are separate targets. This prescribed-cut experiment
+predicts no new reconnection time and covers neither target. No fitted clocks,
+amplitude offsets, per-run normalization, smoothing or spike deletion was used.
+Display plots use only fixed handedness reversal. Native t, elapsed time from the
+prescribed state, and Gamma*t are retained separately; no paper ranking is made.
+
+The next numerical experiment should first resolve cusp advection/interpolation
+on this SAME physical spline: compare locally refined representations using an
+equally reduced physical floor (for example0.008), fixed h and core, and direct
+field evaluation at common physical locations, with continuous close-minimum
+checks before any continuation. This can distinguish underresolved spline/refine
+dynamics from genuine recurrent close encounters; it is not executed here.
+Physical accuracy additionally needs a derived higher-order local or finite-core
+treatment preserving the same a/Delta and velocity-streamfunction relationship,
+then a frozen-cusp h-convergence comparison with independent near-core reference
+data. The marginal scale ratio alone does not prove every VFM incapable of
+matching the paper. A new reconnection prescription remains a separate model
+choice requiring independent same-curve acceptance/construction validation.
+
+Resource summary and preservation verification are appended at finalization.
+
+FINAL RESOURCE AND PRESERVATION AUDIT
+Campaign completed in31.18 minutes including assigned
+reading, implementation, checks and reporting. Last monitored computation ended
+at minute30.77, before50. Summed monitored wall time
+7.34 minutes; longest invocation143.90s; peak sampled
+RSS0.925GiB; host available never below25.17GiB; disk free never
+below19.13GiB. Output before final index26.44MiB, far below2GiB.
+One numerical process at a time; every executed trajectory retained an exact
+final checkpoint. Resource guards are sampled/cooperative, not kernel limits.
+All5397 hashed prior inputs/project/reference/installed files remain unchanged.
+No prior clocks or runs were reset; no follow-up campaign was allocated.

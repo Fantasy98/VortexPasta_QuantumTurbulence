@@ -1,0 +1,93 @@
+{
+  "fine256_minus_old_fine128": {
+    "native_common_end": 1.2,
+    "native_max_abs": 0.18609753044260513,
+    "native_endpoint_difference": -0.1484974891853601,
+    "native_rms": 0.10055964537130302,
+    "event_aligned_tau_end": 1.7999494634015916,
+    "event_shift": 0.009992158919722272,
+    "event_aligned_max_abs": 0.1873605197376942,
+    "event_aligned_rms": 0.10240201685908822,
+    "before_event_aligned_max_abs": 0.007685978001789495,
+    "cut_event_aligned_max_abs": 0.12709905958948053,
+    "later_event_aligned_max_abs": 0.1873605197376942
+  },
+  "old_halfdt128_minus_old_fine128": {
+    "native_common_end": 1.2,
+    "native_max_abs": 0.03655524839539792,
+    "native_endpoint_difference": 0.00041142669738114535,
+    "native_rms": 0.0012057291593236441,
+    "event_aligned_tau_end": 1.7999169561444548,
+    "event_shift": 4.10058413901071e-05,
+    "event_aligned_max_abs": 0.024678341518274527,
+    "event_aligned_rms": 0.001097957021570622,
+    "before_event_aligned_max_abs": 5.751177586188483e-05,
+    "cut_event_aligned_max_abs": 0.024678341518274527,
+    "later_event_aligned_max_abs": 0.00567744472312004
+  },
+  "drec06_128_minus_old_fine128": {
+    "native_common_end": 1.2,
+    "native_max_abs": 0.05158787361465178,
+    "native_endpoint_difference": -0.0006387937441370006,
+    "native_rms": 0.0024445511236576988,
+    "event_aligned_tau_end": 1.7998753923532358,
+    "event_shift": 0.0006895227750660649,
+    "event_aligned_max_abs": 0.008631024766436513,
+    "event_aligned_rms": 0.0015600458482468852,
+    "before_event_aligned_max_abs": 0.0004689572151386212,
+    "cut_event_aligned_max_abs": 0.008631024766436513,
+    "later_event_aligned_max_abs": 0.006614155844652858
+  },
+  "curvature128_minus_drec06_128": {
+    "native_common_end": 1.2,
+    "native_max_abs": 0.029336257579723135,
+    "native_endpoint_difference": -0.005006384596758284,
+    "native_rms": 0.006861924615903536,
+    "event_aligned_tau_end": 1.7999700199735384,
+    "event_shift": 3.042011087472929e-14,
+    "event_aligned_max_abs": 0.029336257579585023,
+    "event_aligned_rms": 0.006813591647110231,
+    "before_event_aligned_max_abs": 8.903988657493755e-14,
+    "cut_event_aligned_max_abs": 0.026964238733021784,
+    "later_event_aligned_max_abs": 0.029336257579585023
+  },
+  "curvature_floor128_minus_drec06_128": {
+    "native_common_end": 1.2,
+    "native_max_abs": 0.03478686033738132,
+    "native_endpoint_difference": -0.009929710774272404,
+    "native_rms": 0.009132697914098722,
+    "event_aligned_tau_end": 1.799964175774363,
+    "event_shift": 1.0091927293842673e-13,
+    "event_aligned_max_abs": 0.0347868603377286,
+    "event_aligned_rms": 0.00923819105288602,
+    "before_event_aligned_max_abs": 1.1524114995609125e-13,
+    "cut_event_aligned_max_abs": 0.02765900581099956,
+    "later_event_aligned_max_abs": 0.0347868603377286
+  },
+  "curvature_floor128_minus_curvature128": {
+    "native_common_end": 1.2,
+    "native_max_abs": 0.04817367377703752,
+    "native_endpoint_difference": -0.00492332617751412,
+    "native_rms": 0.013745075194212145,
+    "event_aligned_tau_end": 1.7999700199735384,
+    "event_shift": 7.049916206369744e-14,
+    "event_aligned_max_abs": 0.04817367377725246,
+    "event_aligned_rms": 0.01386095843688762,
+    "before_event_aligned_max_abs": 7.971401316808624e-14,
+    "cut_event_aligned_max_abs": 0.029798126405938596,
+    "later_event_aligned_max_abs": 0.04817367377725246
+  },
+  "curvature_validate_minus_curvature_floor128": {
+    "native_common_end": 0.8724132432438944,
+    "native_max_abs": 0.20920406478665843,
+    "native_endpoint_difference": -0.18543068507920912,
+    "native_rms": 0.08615410459876358,
+    "event_aligned_tau_end": 1.386777679699912,
+    "event_shift": 0.006611832756219127,
+    "event_aligned_max_abs": 0.2184549416679813,
+    "event_aligned_rms": 0.09063028419017208,
+    "before_event_aligned_max_abs": 0.004941041380656541,
+    "cut_event_aligned_max_abs": 0.09723937744888689,
+    "later_event_aligned_max_abs": 0.2184549416679813
+  }
+}

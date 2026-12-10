@@ -1,0 +1,516 @@
+[
+  {
+    "label": "frozen",
+    "started_epoch": 1793822717.8373108,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "frozen.jl"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793823297.8373108"
+    }
+  },
+  {
+    "label": "frozen_v2",
+    "started_epoch": 1793822743.552962,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "frozen.jl"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793823323.552962"
+    }
+  },
+  {
+    "label": "frozen_v3",
+    "started_epoch": 1793822779.5686553,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "frozen.jl"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793823359.5686553"
+    }
+  },
+  {
+    "label": "velocity_refinement",
+    "started_epoch": 1793822911.3647754,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "refine_velocity.jl"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793823491.3647754"
+    }
+  },
+  {
+    "label": "velocity_refinement_v2",
+    "started_epoch": 1793822945.3473716,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "refine_velocity.jl"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793823525.3473716"
+    }
+  },
+  {
+    "label": "frozen_geometry",
+    "started_epoch": 1793822973.639582,
+    "command": [
+      "python3",
+      "analyze_frozen.py"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793824153.639582"
+    }
+  },
+  {
+    "label": "initial_event_audit",
+    "started_epoch": 1793823182.3190076,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "event_audit.jl",
+      "source",
+      "resolved_a",
+      "resolved_b",
+      "resolved_a_zero_native",
+      "resolved_b_zero_native"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793823762.3190076"
+    }
+  },
+  {
+    "label": "continuous_shape_peaks",
+    "started_epoch": 1793823221.1453605,
+    "command": [
+      "python3",
+      "shape_peaks.py"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793823501.1453605"
+    }
+  },
+  {
+    "label": "resolved_a_native_one",
+    "started_epoch": 1793823248.4115767,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "evolve.jl",
+      "cases/resolved_a_native_one.toml"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793823528.4115767"
+    }
+  },
+  {
+    "label": "one_step_comparison",
+    "started_epoch": 1793823282.384391,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "evolve.jl",
+      "cases/resolved_a_native_half.toml",
+      "cases/resolved_b_native_one.toml",
+      "cases/resolved_b_native_half.toml",
+      "cases/resolved_a_fixed_one.toml",
+      "cases/resolved_a_fixed_half.toml",
+      "cases/resolved_b_fixed_one.toml",
+      "cases/resolved_b_fixed_half.toml"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793823862.384391"
+    }
+  },
+  {
+    "label": "one_step_geometry",
+    "started_epoch": 1793823347.774141,
+    "command": [
+      "python3",
+      "analyze_runs.py",
+      "one"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793823927.774141"
+    }
+  },
+  {
+    "label": "fixed_short",
+    "started_epoch": 1793823547.6394749,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "evolve.jl",
+      "cases/resolved_a_fixed_short.toml",
+      "cases/resolved_b_fixed_short.toml"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793824127.6394749"
+    }
+  },
+  {
+    "label": "short_geometry",
+    "started_epoch": 1793823584.313892,
+    "command": [
+      "python3",
+      "analyze_runs.py",
+      "short"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793824164.313892"
+    }
+  },
+  {
+    "label": "endpoint_fields",
+    "started_epoch": 1793823676.8395426,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "endpoint_fields.jl",
+      "resolved_a_native_one",
+      "resolved_a_native_half",
+      "resolved_b_native_one",
+      "resolved_b_native_half",
+      "resolved_a_fixed_one",
+      "resolved_a_fixed_half",
+      "resolved_b_fixed_one",
+      "resolved_b_fixed_half",
+      "resolved_a_fixed_short",
+      "resolved_b_fixed_short"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793824256.8395426"
+    }
+  },
+  {
+    "label": "requested_a",
+    "started_epoch": 1793823718.4424508,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "evolve.jl",
+      "cases/resolved_a_fixed_requested.toml"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793824898.4424508"
+    }
+  },
+  {
+    "label": "requested_b",
+    "started_epoch": 1793823736.5878322,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "evolve.jl",
+      "cases/resolved_b_fixed_requested.toml"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793824916.5878322"
+    }
+  },
+  {
+    "label": "requested_geometry",
+    "started_epoch": 1793823754.7345695,
+    "command": [
+      "python3",
+      "analyze_runs.py",
+      "requested"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793824334.7345695"
+    }
+  },
+  {
+    "label": "requested_endpoint_fields",
+    "started_epoch": 1793823804.1100025,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "endpoint_fields.jl",
+      "resolved_a_fixed_requested",
+      "resolved_b_fixed_requested"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793824084.1100025"
+    }
+  },
+  {
+    "label": "endpoint_event_audit",
+    "started_epoch": 1793823813.1981723,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "event_audit.jl",
+      "resolved_a_fixed_requested",
+      "resolved_b_fixed_requested"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793824393.1981723",
+      "EVENT_AUDIT_FILE": "installed_endpoint_event_audit.toml"
+    }
+  },
+  {
+    "label": "encounter_halfdt",
+    "started_epoch": 1793823899.6433334,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "evolve.jl",
+      "cases/resolved_a_fixed_requested_halfdt.toml"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793824479.6433334"
+    }
+  },
+  {
+    "label": "history_export",
+    "started_epoch": 1793823947.943355,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "history_geometry.jl"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793824227.943355"
+    }
+  },
+  {
+    "label": "common_history_geometry",
+    "started_epoch": 1793823976.1421022,
+    "command": [
+      "python3",
+      "history_geometry.py"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793824856.1421022"
+    }
+  },
+  {
+    "label": "timestep_control",
+    "started_epoch": 1793824271.7847028,
+    "command": [
+      "python3",
+      "timestep_control.py"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793824551.7847028"
+    }
+  },
+  {
+    "label": "halfdt_endpoint_fields",
+    "started_epoch": 1793824345.3919659,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "endpoint_fields.jl",
+      "resolved_a_fixed_requested_halfdt"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793824625.3919659"
+    }
+  },
+  {
+    "label": "instrumentation_check",
+    "started_epoch": 1793824396.3530688,
+    "command": [
+      "julia",
+      "--startup-file=no",
+      "--threads=4",
+      "--heap-size-hint=6G",
+      "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+      "instrumentation_check.jl"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793824556.3530688"
+    }
+  },
+  {
+    "label": "plots_tables",
+    "started_epoch": 1793824490.6069868,
+    "command": [
+      "python3",
+      "plots_tables.py"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793824650.6069868"
+    }
+  },
+  {
+    "label": "final_plot_labels",
+    "started_epoch": 1793824587.6859138,
+    "command": [
+      "python3",
+      "plots_tables.py"
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "JULIA_NUM_THREADS": "4",
+      "STUDY_DEADLINE": "1793824747.6859138"
+    }
+  }
+]

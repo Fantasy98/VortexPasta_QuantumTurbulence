@@ -1,0 +1,151 @@
+[floor0p008_a]
+insertions_per_pass = [10, 8, 0]
+same_parameter_shape_errors = [2.8435583831733384e-15, 4.231445203151947e-14, 3.024787290363035e-12]
+field_wall_seconds = 0.026091423
+
+    [floor0p008_a.half]
+    normal_max_over_peak = 0.031664209028544735
+    tangent_relative_total = 0.004187936911981817
+    normal_relative_L2 = 0.0321212803152695
+    normal_max_absolute = 0.8690663164972914
+    tangent_relative_L2 = 0.06422071220340458
+    targets = 128
+    tangent_max_absolute = 0.1597045293643165
+
+    [floor0p008_a.full]
+    normal_max_over_peak = 0.03198516749768371
+    tangent_relative_total = 0.004203374532735949
+    normal_relative_L2 = 0.032108567658946506
+    normal_max_absolute = 0.8778754484188173
+    tangent_relative_L2 = 0.06432662356737973
+    targets = 256
+    tangent_max_absolute = 0.1597045293643165
+
+    [floor0p008_a.mesh]
+    arc_min = 0.013200132790602878
+    below_floor = 0
+    ds_min = 0.013010024282276772
+    nodes = 296
+    kappa_arclength_max = 0.6727479730866786
+    kappa_max = 47.833826510111855
+    target_violations = 6
+    ds_max = 0.06789159323068539
+
+    [floor0p008_a.diagnostics]
+    H = -1.8593165646270493
+    L = 13.36695831720745
+    E = 0.1283917979254654
+
+[floor0p004_a]
+insertions_per_pass = [10, 8, 6, 0]
+same_parameter_shape_errors = [2.8435583831733384e-15, 5.555742824191161e-14, 1.0142127069661624e-11]
+field_wall_seconds = 0.009111048
+
+    [floor0p004_a.half]
+    normal_max_over_peak = 0.02674509656886735
+    tangent_relative_total = 0.0040156192642901035
+    normal_relative_L2 = 0.02733549468580793
+    normal_max_absolute = 0.7340547347485136
+    tangent_relative_L2 = 0.06157827458016478
+    targets = 128
+    tangent_max_absolute = 0.16170286651569343
+
+    [floor0p004_a.full]
+    normal_max_over_peak = 0.02710466471428587
+    tangent_relative_total = 0.004032881636323111
+    normal_relative_L2 = 0.027333519350054375
+    normal_max_absolute = 0.7439235605697092
+    tangent_relative_L2 = 0.061717474113043395
+    targets = 256
+    tangent_max_absolute = 0.16170286651569343
+
+    [floor0p004_a.mesh]
+    arc_min = 0.00651676084294105
+    below_floor = 0
+    ds_min = 0.006490807224747599
+    nodes = 302
+    kappa_arclength_max = 0.48236427773437934
+    kappa_max = 47.83382651011595
+    target_violations = 0
+    ds_max = 0.06789159323068539
+
+    [floor0p004_a.diagnostics]
+    H = -1.8596270946537368
+    L = 13.366958317207452
+    E = 0.1283921013556449
+
+[floor0p004_b]
+insertions_per_pass = [10, 2, 0]
+same_parameter_shape_errors = [2.220446049250313e-15, 5.839498713360818e-14, 1.1800880630870757e-11]
+field_wall_seconds = 0.04148495
+
+    [floor0p004_b.half]
+    normal_max_over_peak = 0.014957607553531904
+    tangent_relative_total = 0.0006617508268556486
+    normal_relative_L2 = 0.01135593368068669
+    normal_max_absolute = 0.4105314264582301
+    tangent_relative_L2 = 0.010147743458186904
+    targets = 128
+    tangent_max_absolute = 0.020601952774566938
+
+    [floor0p004_b.full]
+    normal_max_over_peak = 0.015410169509011895
+    tangent_relative_total = 0.000658111858096969
+    normal_relative_L2 = 0.011312350604850509
+    normal_max_absolute = 0.4229525910381268
+    tangent_relative_L2 = 0.010071458879368255
+    targets = 256
+    tangent_max_absolute = 0.02090873632607002
+
+    [floor0p004_b.mesh]
+    arc_min = 0.006516760842941174
+    below_floor = 0
+    ds_min = 0.00649080722474795
+    nodes = 314
+    kappa_arclength_max = 0.4823642777344129
+    kappa_max = 47.833826510111415
+    target_violations = 0
+    ds_max = 0.06789159323068539
+
+    [floor0p004_b.diagnostics]
+    H = -1.8578600454523468
+    L = 13.366958317207455
+    E = 0.1283945382037957
+
+[floor0p008_b]
+insertions_per_pass = [6, 0]
+same_parameter_shape_errors = [2.220446049250313e-15, 4.077347965085774e-14, 4.114761962299971e-12]
+field_wall_seconds = 0.011147768
+
+    [floor0p008_b.half]
+    normal_max_over_peak = 0.015573566200734381
+    tangent_relative_total = 0.0007215061857976909
+    normal_relative_L2 = 0.012810251426198412
+    normal_max_absolute = 0.4274372304894104
+    tangent_relative_L2 = 0.011064073333703588
+    targets = 128
+    tangent_max_absolute = 0.02263344350878134
+
+    [floor0p008_b.full]
+    normal_max_over_peak = 0.01603420106377681
+    tangent_relative_total = 0.000717808220234574
+    normal_relative_L2 = 0.012758381346120323
+    normal_max_absolute = 0.44007996675083527
+    tangent_relative_L2 = 0.010985026153866683
+    targets = 256
+    tangent_max_absolute = 0.02263344350878134
+
+    [floor0p008_b.mesh]
+    arc_min = 0.013200132790602746
+    below_floor = 0
+    ds_min = 0.013010024282277011
+    nodes = 308
+    kappa_arclength_max = 0.6727479730866653
+    kappa_max = 47.83382651011128
+    target_violations = 6
+    ds_max = 0.06789159323068539
+
+    [floor0p008_b.diagnostics]
+    H = -1.8577846350270284
+    L = 13.366958317207454
+    E = 0.12839463903957482

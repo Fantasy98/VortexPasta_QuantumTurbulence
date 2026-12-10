@@ -1,0 +1,65 @@
+# Provisional numerical candidate; not a paper reproduction.
+# Explicit campaign case. Fixed physical inputs; native negative handedness.
+name = "distance_shared"
+nodes_per_ring = 128
+requested_end_time = 0.8
+drec = 0.06
+dtfactor = 1.0
+refinement_policy = "curvature_floor"
+hmin_ratio = 0.65
+hmax_ratio = 1.4
+mesh = 32
+rtol = 1e-8
+radius = 1.0
+Gamma = 2.0826013772617338
+a = 0.001
+Delta = 0.615
+box_side = 6.283185307179586
+geometry = "two perpendicular linked circles: centers (pi-0.5,pi,pi), (pi+0.5,pi,pi); orientation +1"
+splitting = "KaiserBesselSplitting"
+beta = 17.960163725353556
+rcut = 1.197344248356904
+backend_short = "CellListsBackend(CPU(),2)"
+backend_long = "NonuniformFFTsBackend(CPU();sigma=1.5,m=HalfSupport(6))"
+quadrature = 10
+near_singularity_quadrature = 10
+diagnostic_quadrature = 10
+lia_segment_fraction = 0.2
+julia_threads = 4
+fftw_threads = 4
+blas_threads = 1
+omp_threads = 1
+mkl_threads = 1
+scheme = "RK4"
+spline = "QuinticSplineMethod"
+dt_max_base = 0.001
+kelvin_period_factor_base = 0.25
+displacement_factor = 0.15
+cos_max = 0.97
+reconnection_threads = 4
+reconnection_passes = 1
+reconnection_velocity_test = true
+decrease_length = true
+fold_periodic = false
+diagnostics_every_step = true
+snapshot_interval = 0.05
+checkpoint_interval = 0.1
+node_guard = 1024
+rss_stop_gib = 7.7
+host_available_min_gib = 8.0
+disk_free_min_gib = 10.0
+output_stop_gib = 1.9
+invocation_limit_seconds = 1200
+campaign_limit_seconds = 3600
+compute_limit_seconds = 3000
+pilot_reserve_seconds = 0.0
+
+curvature_target = 0.5
+curvature_hysteresis = 0.2
+curvature_spacing_floor = 0.016
+curvature_passes = 6
+
+reconnection_method = "distance"
+restart_mode = "intervention"
+branch_source = "/home/yuninw/codes/simulations/vortexPasta/06_hopf_pra_target_local/runs/curvature_floor128/checkpoint_00002833.jls"
+insert_midpoints = false

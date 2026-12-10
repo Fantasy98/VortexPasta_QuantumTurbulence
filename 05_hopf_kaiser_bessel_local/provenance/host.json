@@ -1,0 +1,9 @@
+{
+  "platform": "Linux-6.8.0-124-generic-x86_64-with-glibc2.35",
+  "cpu_count": 14,
+  "meminfo": "MemTotal:       32300228 kB\nMemFree:         4711624 kB\nMemAvailable:   24745724 kB\nBuffers:          962212 kB\nCached:         16515104 kB\nSwapCached:        33308 kB\nActive:          6968664 kB\nInactive:       15879628 kB\nActive(anon):    4507628 kB\nInactive(anon):  1084640 kB\nActive(file):    2461036 kB\nInactive(file): 14794988 kB\nUnevictable:      206484 kB\nMlocked:           52728 kB\nSwapTotal:       8388604 kB\nSwapFree:        1747456 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:                48 kB\nWriteback:             0 kB\nAnonPages:       5544596 kB\nMapped:          1724316 kB\nShmem:            208228 kB\nKReclaimable:    3247296 kB\nSlab:            3823580 kB\nSReclaimable:    3247296 kB\nSUnreclaim:       576284 kB\nKernelStack:       25696 kB\nPageTables:        91180 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:    24538716 kB\nCommitted_AS:   23464704 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:      237860 kB\nVmallocChunk:          0 kB\nPercpu:            31616 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:    77824 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nUnaccepted:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:     1666180 kB\nDirectMap2M:    26075136 kB\nDirectMap1G:     5242880 kB\n",
+  "cgroup": "0::/user.slice/user-542398171.slice/session-25395.scope\n",
+  "cgroup_mount_visible": false,
+  "disk_free": 21611380736,
+  "pid_namespace": "sandbox sees own processes only; no global process list"
+}

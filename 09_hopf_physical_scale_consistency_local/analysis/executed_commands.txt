@@ -1,0 +1,62 @@
+1793818844.084433 frozen_local_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases validate_local.jl
+1793818917.996356 frozen_local_v2_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases validate_local.jl
+1793819023.453648 physical_original_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/physical_original.toml
+1793819104.826440 event_stationarity_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases event_audit.jl
+1793819166.793810 event_stationarity_fixed_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases event_audit.jl
+1793819231.100289 event_candidates_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases event_audit.jl
+1793819279.466044 event_direct_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases event_direct.jl
+1793819296.832185 event_direct_fixed_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases event_direct.jl
+1793819320.957688 operator_controls_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases operator_controls.jl
+1793819350.664593 physical_original_safe_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/physical_original_safe.toml
+1793819385.336981 physical_inserted_safe_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/physical_inserted_safe.toml
+1793819400.416447 baseline_original_safe_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/baseline_original_safe.toml
+1793819415.499046 baseline_inserted_safe_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/baseline_inserted_safe.toml
+1793819430.581929 physical_original_halfdt_safe_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/physical_original_halfdt_safe.toml
+1793819477.075080 physical_original_common_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/physical_original_common.toml
+1793819492.164896 physical_inserted_common_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/physical_inserted_common.toml
+1793819507.256351 baseline_original_common_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/baseline_original_common.toml
+1793819521.352863 baseline_inserted_common_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/baseline_inserted_common.toml
+1793819536.451916 physical_original_halfdt_common_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/physical_original_halfdt_common.toml
+1793819561.375759 postprocess_fields_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases postprocess_fields.jl
+1793819621.233392 geometric_analysis_launch
+  python3 analyze_geometry.py
+1793819799.092357 final_velocity_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases final_velocity_check.jl
+1793819808.179015 final_events_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases final_event_check.jl
+1793819900.543656 final_events_candidates_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases final_event_check.jl
+1793819908.624523 inserted_event_direct_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases event_direct.jl physical_inserted_common
+1793819987.871425 continuous_scales_launch
+  python3 continuous_scales.py
+1793819988.906697 final_analysis_launch
+  python3 analyze.py
+1793820091.450969 streamfunction_launch
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases streamfunction_check.jl
+1793820099.536876 final_analysis_reviewed_launch
+  python3 analyze.py
+1793820291.026114 final_plots_launch
+  python3 analyze.py
+1793820403.091243 final_figure_labels_launch
+  python3 analyze.py

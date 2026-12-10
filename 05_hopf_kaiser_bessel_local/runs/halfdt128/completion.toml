@@ -1,0 +1,12 @@
+steps = 12853
+init_compile_seconds = 5.797693512
+init_seconds = 4.309743913
+first_step_seconds = 2.692868154
+nodes = 296
+final_time = 1.2
+reason = "reached requested t=1.2"
+reconnections = 1
+dynamics_seconds = 347.80472898483276
+requested_final_time = 1.2
+status = "complete"
+median_warm_step_seconds = 0.0255612045

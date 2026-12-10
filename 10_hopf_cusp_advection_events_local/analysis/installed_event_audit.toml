@@ -1,0 +1,326 @@
+
+[resolved_b.rules]
+fast_checked_pairs = 52326
+distance_actual_candidate_count = 0
+
+    [resolved_b.rules.fast_actual_operation]
+    loops_after = 1
+    input_unchanged = true
+    nodes_after = 324
+    callback_threads = []
+
+        [resolved_b.rules.fast_actual_operation.stats]
+        reconnection_length_loss = 0.0
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 0
+        npasses = 1
+
+    [resolved_b.rules.distance_near_counts]
+    curved_distance = 359
+    length = 41
+
+    [resolved_b.rules.fast_all_pair_counts]
+    approach = 64
+    neighbour = 648
+    node_distance = 51534
+    closer_endpoint = 80
+
+    [resolved_b.rules.distance_actual_operation]
+    loops_after = 1
+    input_unchanged = true
+    nodes_after = 324
+    callback_threads = []
+
+        [resolved_b.rules.distance_actual_operation.stats]
+        reconnection_length_loss = 0.0
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 0
+        npasses = 1
+
+    [resolved_b.rules.fast_actual_cell_counts]
+    approach = 64
+    neighbour = 450
+    node_distance = 316
+    closer_endpoint = 80
+
+[[resolved_b.events.minima]]
+distance_core_radii = 40.41433697062848
+hessian_min_eigenvalue = 0.9463178391487046
+stationarity_residual = 7.76223703369272e-15
+parameter_b = 12.358783334483181
+parameter_a = 5.687053977640266
+direct_approach_dot = 0.11597476702128154
+distance = 0.04041433697062848
+target_insertion_shape_error = 2.737549743767154e-15
+tangent_cosine = -0.9938659597723151
+guard = false
+interpolated_approach_dot = 0.11592590004084671
+direct_distance_rate = 2.8696441835868134
+
+[resolved_b.events.screen]
+distance = 0.04041743427906504
+approachmin = 0.03544408666755074
+near = 2072
+relevant = 0
+
+[source.rules]
+fast_checked_pairs = 38503
+distance_actual_candidate_count = 0
+
+    [source.rules.fast_actual_operation]
+    loops_after = 1
+    input_unchanged = true
+    nodes_after = 278
+    callback_threads = []
+
+        [source.rules.fast_actual_operation.stats]
+        reconnection_length_loss = 0.0
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 0
+        npasses = 1
+
+    [source.rules.distance_near_counts]
+    curved_distance = 36
+    length = 3
+
+    [source.rules.fast_all_pair_counts]
+    neighbour = 556
+    node_distance = 37947
+
+    [source.rules.distance_actual_operation]
+    loops_after = 1
+    input_unchanged = true
+    nodes_after = 278
+    callback_threads = []
+
+        [source.rules.distance_actual_operation.stats]
+        reconnection_length_loss = 0.0
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 0
+        npasses = 1
+
+    [source.rules.fast_actual_cell_counts]
+    neighbour = 344
+    node_distance = 14
+
+[[source.events.minima]]
+distance_core_radii = 40.414336970629016
+hessian_min_eigenvalue = 0.9463178391487276
+stationarity_residual = 6.135933774964464e-15
+parameter_b = 12.358783334483181
+parameter_a = 5.687053977640266
+direct_approach_dot = 0.11597476702028155
+distance = 0.04041433697062902
+target_insertion_shape_error = 2.6645352591003757e-15
+tangent_cosine = -0.9938659597723178
+guard = false
+interpolated_approach_dot = 0.23652253701850107
+direct_distance_rate = 2.869644183562032
+
+[source.events.screen]
+distance = 0.04061912815254497
+approachmin = 0.1192311470997983
+near = 79
+relevant = 0
+
+[resolved_b_zero_native.rules]
+fast_checked_pairs = 52326
+distance_actual_candidate_count = 0
+
+    [resolved_b_zero_native.rules.fast_actual_operation]
+    loops_after = 1
+    input_unchanged = true
+    nodes_after = 324
+    callback_threads = []
+
+        [resolved_b_zero_native.rules.fast_actual_operation.stats]
+        reconnection_length_loss = 0.0
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 0
+        npasses = 1
+
+    [resolved_b_zero_native.rules.distance_near_counts]
+    curved_distance = 355
+    length = 45
+
+    [resolved_b_zero_native.rules.fast_all_pair_counts]
+    approach = 64
+    neighbour = 648
+    node_distance = 51534
+    closer_endpoint = 80
+
+    [resolved_b_zero_native.rules.distance_actual_operation]
+    loops_after = 1
+    input_unchanged = true
+    nodes_after = 324
+    callback_threads = []
+
+        [resolved_b_zero_native.rules.distance_actual_operation.stats]
+        reconnection_length_loss = 0.0
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 0
+        npasses = 1
+
+    [resolved_b_zero_native.rules.fast_actual_cell_counts]
+    approach = 64
+    neighbour = 450
+    node_distance = 316
+    closer_endpoint = 80
+
+[[resolved_b_zero_native.events.minima]]
+distance_core_radii = 40.41495481936882
+hessian_min_eigenvalue = 0.7019088281006094
+stationarity_residual = 5.663872149064275e-16
+parameter_b = 12.372680839437535
+parameter_a = 5.690418990605153
+direct_approach_dot = 0.11600526963806013
+distance = 0.040414954819368826
+target_insertion_shape_error = 2.6645352591003757e-15
+tangent_cosine = -0.9938667023169336
+guard = false
+interpolated_approach_dot = 0.11602238834982279
+direct_distance_rate = 2.870355049425039
+
+[resolved_b_zero_native.events.screen]
+distance = 0.04041588521100683
+approachmin = 0.03574996852685795
+near = 2076
+relevant = 0
+
+[resolved_a.rules]
+fast_checked_pairs = 53628
+distance_actual_candidate_count = 0
+
+    [resolved_a.rules.fast_actual_operation]
+    loops_after = 1
+    input_unchanged = true
+    nodes_after = 328
+    callback_threads = []
+
+        [resolved_a.rules.fast_actual_operation.stats]
+        reconnection_length_loss = 0.0
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 0
+        npasses = 1
+
+    [resolved_a.rules.distance_near_counts]
+    curved_distance = 403
+    length = 41
+
+    [resolved_a.rules.fast_all_pair_counts]
+    approach = 84
+    neighbour = 656
+    node_distance = 52800
+    closer_endpoint = 88
+
+    [resolved_a.rules.distance_actual_operation]
+    loops_after = 1
+    input_unchanged = true
+    nodes_after = 328
+    callback_threads = []
+
+        [resolved_a.rules.distance_actual_operation.stats]
+        reconnection_length_loss = 0.0
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 0
+        npasses = 1
+
+    [resolved_a.rules.fast_actual_cell_counts]
+    approach = 84
+    neighbour = 458
+    node_distance = 362
+    closer_endpoint = 88
+
+[[resolved_a.events.minima]]
+distance_core_radii = 40.4143369706299
+hessian_min_eigenvalue = 0.9463178391486522
+stationarity_residual = 6.675649616427748e-15
+parameter_b = 12.358783334483181
+parameter_a = 5.687053977640266
+direct_approach_dot = 0.11597476702066899
+distance = 0.0404143369706299
+target_insertion_shape_error = 2.6645352591003757e-15
+tangent_cosine = -0.9938659597723192
+guard = false
+interpolated_approach_dot = 0.11592448887370738
+direct_distance_rate = 2.869644183571556
+
+[resolved_a.events.screen]
+distance = 0.0404174342790662
+approachmin = 0.03544441018656178
+near = 2072
+relevant = 0
+
+[resolved_a_zero_native.rules]
+fast_checked_pairs = 53628
+distance_actual_candidate_count = 0
+
+    [resolved_a_zero_native.rules.fast_actual_operation]
+    loops_after = 1
+    input_unchanged = true
+    nodes_after = 328
+    callback_threads = []
+
+        [resolved_a_zero_native.rules.fast_actual_operation.stats]
+        reconnection_length_loss = 0.0
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 0
+        npasses = 1
+
+    [resolved_a_zero_native.rules.distance_near_counts]
+    curved_distance = 399
+    length = 45
+
+    [resolved_a_zero_native.rules.fast_all_pair_counts]
+    approach = 84
+    neighbour = 656
+    node_distance = 52800
+    closer_endpoint = 88
+
+    [resolved_a_zero_native.rules.distance_actual_operation]
+    loops_after = 1
+    input_unchanged = true
+    nodes_after = 328
+    callback_threads = []
+
+        [resolved_a_zero_native.rules.distance_actual_operation.stats]
+        reconnection_length_loss = 0.0
+        filaments_removed_count = 0
+        filaments_removed_length = 0.0
+        reconnection_count = 0
+        npasses = 1
+
+    [resolved_a_zero_native.rules.fast_actual_cell_counts]
+    approach = 84
+    neighbour = 458
+    node_distance = 362
+    closer_endpoint = 88
+
+[[resolved_a_zero_native.events.minima]]
+distance_core_radii = 40.41490187070049
+hessian_min_eigenvalue = 0.702013099821647
+stationarity_residual = 7.17958678619901e-16
+parameter_b = 12.372865133095116
+parameter_a = 5.690465679685854
+direct_approach_dot = 0.11601344962160748
+distance = 0.040414901870700494
+target_insertion_shape_error = 2.7012892057857038e-15
+tangent_cosine = -0.9938662977388637
+guard = false
+interpolated_approach_dot = 0.11602063146592714
+direct_distance_rate = 2.870561210139013
+
+[resolved_a_zero_native.events.screen]
+distance = 0.04041583007134881
+approachmin = 0.035750176605319754
+near = 2076
+relevant = 0

@@ -1,0 +1,206 @@
+{
+  "approach": {
+    "file": "analysis/approach_original_common.csv",
+    "values": [
+      {
+        "nodes_per_loop": [
+          414,
+          414
+        ],
+        "writhe": 0.05030146873334111,
+        "linking": -0.9999999999999999,
+        "H_centerline": -1.9496985312666586
+      },
+      {
+        "nodes_per_loop": [
+          828,
+          828
+        ],
+        "writhe": 0.05032540158118087,
+        "linking": -1.0000000000000002,
+        "H_centerline": -1.9496745984188195
+      },
+      {
+        "nodes_per_loop": [
+          1656,
+          1656
+        ],
+        "writhe": 0.05033138952512812,
+        "linking": -1.0000000000000004,
+        "H_centerline": -1.9496686104748728
+      }
+    ],
+    "finest_change": 5.9879439466836715e-06,
+    "max_nearest_image_link": 5.3727078212916695e-16,
+    "winding": [
+      [
+        2.8271597168564594e-16,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "extent": [
+      2.940163872995738,
+      2.011813402890675,
+      2.0118134028907155
+    ],
+    "compact_lift_checks_pass": true,
+    "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained.",
+    "common_sample_position_difference": 3.66205343881779e-15,
+    "note": "Identical original spline parameter samples for both representations; geometric integral evaluated once, because sample coordinates agree to roundoff."
+  },
+  "precut": {
+    "file": "analysis/precut_original_common.csv",
+    "values": [
+      {
+        "nodes_per_loop": [
+          417,
+          417
+        ],
+        "writhe": 0.08237772855439904,
+        "linking": -1.0,
+        "H_centerline": -1.917622271445601
+      },
+      {
+        "nodes_per_loop": [
+          834,
+          834
+        ],
+        "writhe": 0.08245180797988708,
+        "linking": -1.0000000000000002,
+        "H_centerline": -1.9175481920201134
+      },
+      {
+        "nodes_per_loop": [
+          1668,
+          1668
+        ],
+        "writhe": 0.08247036084197126,
+        "linking": -0.9999999999999997,
+        "H_centerline": -1.917529639158028
+      }
+    ],
+    "finest_change": 1.855286208529705e-05,
+    "max_nearest_image_link": 4.705950915411948e-16,
+    "winding": [
+      [
+        -2.8271597168564594e-16,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "extent": [
+      2.9416156263818567,
+      2.025836763735485,
+      2.0258367637355237
+    ],
+    "compact_lift_checks_pass": true,
+    "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained.",
+    "common_sample_position_difference": 3.580361673049448e-15,
+    "note": "Identical original spline parameter samples for both representations; geometric integral evaluated once, because sample coordinates agree to roundoff."
+  },
+  "postcut": {
+    "file": "analysis/postcut_original_common.csv",
+    "values": [
+      {
+        "nodes_per_loop": [
+          834
+        ],
+        "writhe": -1.8560955833423471,
+        "linking": 0,
+        "H_centerline": -1.8560955833423471
+      },
+      {
+        "nodes_per_loop": [
+          1668
+        ],
+        "writhe": -1.8576967837324587,
+        "linking": 0,
+        "H_centerline": -1.8576967837324587
+      },
+      {
+        "nodes_per_loop": [
+          3336
+        ],
+        "writhe": -1.8580929309098326,
+        "linking": 0,
+        "H_centerline": -1.8580929309098326
+      }
+    ],
+    "finest_change": 0.0003961471773739067,
+    "max_nearest_image_link": 4.900594235761929e-16,
+    "winding": [
+      [
+        -3.1805546814635167e-16,
+        0.0,
+        0.0
+      ]
+    ],
+    "extent": [
+      2.9416156263818567,
+      2.0306205098163117,
+      2.030620509816347
+    ],
+    "compact_lift_checks_pass": true,
+    "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained.",
+    "common_sample_position_difference": 3.607797795906347e-15,
+    "note": "Identical original spline parameter samples for both representations; geometric integral evaluated once, because sample coordinates agree to roundoff."
+  },
+  "evolved": {
+    "file": "analysis/evolved_original_common.csv",
+    "values": [
+      {
+        "nodes_per_loop": [
+          1122
+        ],
+        "writhe": -2.207663224457106,
+        "linking": 0,
+        "H_centerline": -2.207663224457106
+      },
+      {
+        "nodes_per_loop": [
+          2244
+        ],
+        "writhe": -2.211334376028526,
+        "linking": 0,
+        "H_centerline": -2.211334376028526
+      },
+      {
+        "nodes_per_loop": [
+          4488
+        ],
+        "writhe": -2.2122540852331447,
+        "linking": 0,
+        "H_centerline": -2.2122540852331447
+      }
+    ],
+    "finest_change": 0.0009197092046187016,
+    "max_nearest_image_link": 5.457950552012317e-16,
+    "winding": [
+      [
+        -2.473764752249402e-16,
+        0.0,
+        0.0
+      ]
+    ],
+    "extent": [
+      3.0573379491966852,
+      2.1488777487499853,
+      2.1488777487499813
+    ],
+    "compact_lift_checks_pass": true,
+    "assumptions": "Continuous exported lift; zero winding; 26 nearest periodic images unlinked; total extent less than a box side excludes farther linked copies. Finite polygon sampling uncertainty retained.",
+    "common_sample_position_difference": 3.4684476073050936e-15,
+    "note": "Identical original spline parameter samples for both representations; geometric integral evaluated once, because sample coordinates agree to roundoff."
+  }
+}

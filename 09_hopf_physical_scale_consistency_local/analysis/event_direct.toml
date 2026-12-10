@@ -1,0 +1,10 @@
+distance = 0.04095713218912889
+direct_velocity_approach = -0.05544057547963551
+tangent_cosine = -0.915863693649879
+stationarity_residual = 1.9211879537326532e-14
+time = 0.6227130101938924
+polyline_interpolated_approach = -0.06919494121043267
+shape_error = 2.220446049250313e-15
+field_nodes = 296
+parameter_b = 12.369134295355256
+parameter_a = 5.688199059292843

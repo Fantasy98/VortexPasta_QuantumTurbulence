@@ -1,0 +1,10 @@
+reason = "declared endpoint reached"
+peak_nodes = 560
+load_setup_seconds = 9.806886196136475
+status = "complete"
+final_time = 0.6220648108727406
+steps = 2
+median_step_seconds = 1.7628091160000001
+requested_end_time = 0.6220648108727406
+init_seconds = 4.296975334
+dynamics_seconds = 4.416216850280762

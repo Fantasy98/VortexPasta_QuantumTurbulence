@@ -1,0 +1,22 @@
+{
+  "/home/yuninw/codes/simulations/vortexPasta/docs/261028-prompt01-Hopf-Helicity-KaiserBessel-Local.md": "0208a3168c3a876470c822c987b7694d2c475ed70a3b616be354438a5d67caa8",
+  "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/Project.toml": "347aa571e70991be6733e7ade15adb16c02e56234d84e75e72f6de7fc5677043",
+  "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/Manifest.toml": "5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d",
+  "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/hopf_link.jl": "6cbde6c64d50faffa3a07610566e5f2da128ecc181734de5101eed314e453aaf",
+  "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/simulation_common.jl": "e77df80c86347fbf9ae24fe37c22543f1d693132b3ae327843940f10fad6ccd5",
+  "/home/yuninw/codes/simulations/vortexPasta/inbox/run_eps800_d8.jl": "9b0fef83db911261076c19f94b332b933d6a87d6312fd56473f98ee20b2597eb",
+  "/home/yuninw/codes/simulations/vortexPasta/03_topology_validation_20261014/REPORT.txt": "18b19c608a116ffea42411a3b9f608cba8378acf67ad0509b9bbb53946a9c440",
+  "/home/yuninw/codes/simulations/vortexPasta/03_topology_validation_20261014/analysis/convergence.json": "abeefe40187adcf7a53e74949825008fc015434bde874e40f467bb037c04b78e",
+  "/home/yuninw/codes/simulations/vortexPasta/03_topology_validation_20261014/analysis/evolved_accuracy.csv": "bee26681f8984492b1417959fc79be8a86fd833b4a659de33b2270c743cf7f4b",
+  "/home/yuninw/codes/simulations/vortexPasta/03_topology_validation_20261014/analysis/operation_budgets.json": "51e1a87165f59cdd6380a3d42fc1bca729b09590af91392a60d39bda21192bc7",
+  "/home/yuninw/codes/simulations/vortexPasta/03_topology_validation_20261014/analysis/writhe_crosscheck.json": "ffcdabaeb3ba0d070d0853049b930bf200701fbd7a5150cdd2618a40fbbb8beb",
+  "/home/yuninw/codes/simulations/vortexPasta/03_topology_validation_20261014/instrument_reconnections.jl": "8eb85f98d4d8005a0ef5a0d3b148a2e2a0525de540baf177f0e9851ce5db806e",
+  "/home/yuninw/codes/simulations/vortexPasta/03_topology_validation_20261014/instrument_operations.jl": "885b208912f3f4af890734d8bda79e0f11637436ad371e9f4e72cb1de6842e11",
+  "/home/yuninw/codes/simulations/vortexPasta/03_topology_validation_20261014/polygon_gauss.py": "798e13d782d56fb5971591a1abed33e88a85f638a58403bd4f19b08c5c250f66",
+  "/home/yuninw/codes/post_process/quantum_vortex_comparison/reports/comparison.md": "f0da98d49bc3f2ed278c7b22f98068abc86c24f58c71b75fee57e029e7a10596",
+  "/home/yuninw/codes/post_process/quantum_vortex_comparison/reports/parameters.md": "5f8f37939dba6b8a7afe83538222059568dabbe507c929ed1db306ce32064dfc",
+  "/home/yuninw/codes/post_process/quantum_vortex_comparison/references/pra_2016/paper.pdf": "8801b781e47b510c1027314caf37c17d9a91165b29c3e72ce69bc5882da23e3e",
+  "/home/yuninw/codes/post_process/quantum_vortex_comparison/references/pra_2016/paper.txt": "c154fbd6b7a37e8ebdb45f5efd9abbf4ffe50a5217dc1fa346a1926d0e24d394",
+  "/home/yuninw/codes/post_process/quantum_vortex_comparison/references/pra_2016/linked_rings_digitized.csv": "be895e52b84cd81f0964583ed86af6f614b14cdcce55757d2914895b0ef3cb1e",
+  "/home/yuninw/codes/post_process/quantum_vortex_comparison/references/pra_2016/calibration.json": "befefca884eae1bea7321736e794988491d83aa03c12d24bcd3af4082be68262"
+}

@@ -1,0 +1,16 @@
+{
+  "declared_utc": "2026-11-04T20:13:34.537387+00:00",
+  "one_step_elapsed": 1e-05,
+  "two_half_steps": 5e-06,
+  "shared_displacement_cap": 0.0006,
+  "maxdt": 0.001,
+  "kelvin_factor": 0.25,
+  "step_policy": "Each actual accepted step <= both retained adaptivity and actual-chord Kelvin restriction; any restriction/rejection is reported. Exact common step cap is verified from initial bounds before accepting fixed-step labeling.",
+  "fixed_knots_reason": "Pre-evolution audit shows zero-node-motion native shape changes of about 1.27e-5 and 1.72e-5 on resolved representations, exceeding declared 1e-5 shape tolerance; fixed knots is a short diagnostic alternative only.",
+  "no_refinement": true,
+  "no_coarsening": true,
+  "full_interval_targets": [
+    0.0001,
+    0.02
+  ]
+}

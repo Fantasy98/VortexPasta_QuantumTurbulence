@@ -1,0 +1,3 @@
+mesh = 32
+threads = 4
+rtol = 1e-8

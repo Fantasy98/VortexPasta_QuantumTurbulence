@@ -1,0 +1,19 @@
+[a_00_saved]
+fast_checked_pairs = 53628
+distance_actual_candidate_count = 0
+
+    [a_00_saved.distance_near_counts]
+    curved_distance = 403
+    length = 41
+
+    [a_00_saved.fast_all_pair_counts]
+    approach = 84
+    neighbour = 656
+    node_distance = 52800
+    closer_endpoint = 88
+
+    [a_00_saved.fast_actual_cell_counts]
+    approach = 84
+    neighbour = 458
+    node_distance = 362
+    closer_endpoint = 88

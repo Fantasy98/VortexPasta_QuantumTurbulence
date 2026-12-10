@@ -1,0 +1,38 @@
+{
+  "command": [
+    "python3",
+    "analyze_runs.py",
+    "requested"
+  ],
+  "env": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "JULIA_NUM_THREADS": "4",
+    "STUDY_DEADLINE": "1793824334.7345695"
+  },
+  "started_epoch": 1793823754.7345695,
+  "source_sha256": {
+    "frozen.jl": "ebf664f5dba3d6d8606ed7bafb688ad1226be92b610474a05335686d97b5cee3",
+    "event_screen.jl": "e7f57fabca1c8d9b6cfb0baf8fd2e4e19a24d15eece973187c36fc1f625d3a83",
+    "evolve.jl": "24367bc2481c6260decbcc94bd384edb2fd0fbdcf0742db6f8b41b0800b488d7",
+    "endpoint_fields.jl": "1fa90495cef5165e04b4e8668a65c6221f9e72fbf06c1902f5d07114f8182844",
+    "event_helpers.jl": "9a5e065bcf68d7d96d4b357d2f9451a909442b5653d2502da0b5fdfca1199339",
+    "refine_velocity.jl": "2d47fd281b8cae2385d125eac4aa9a32db984782a6a95608674883fd705373d0",
+    "study_helpers.jl": "a54be7000a5d8436cd92eb5be0f6d3a56faa7994309efd739f8c96816bbb1d77",
+    "audit_helpers.jl": "92274748cadbaeac7e72b06aa87decafd953d247b4106765b109de199115d528",
+    "physical_local.jl": "7f127b8877d606f4f7ddcbf2d242bf85711df12a281635de732d760def39458c",
+    "event_audit.jl": "1ae3074a80fc94164abbd838caef5f9bf94952752b8ef7e031dc6be43e58a553",
+    "common.jl": "a52cbfb7a502babbafa7da29e2ef1f46dbecc9b9ffcdc07f001f4e2e3da9db3b",
+    "fast_gate_copy.jl": "abba7aa1fc40b3f0c4854e12a4b269df6363eff3a65ed8824569f4f710231688",
+    "analyze_frozen.py": "765fb5ebd78477e2489da1d3ba7f7821340cae6f6f0b0031783900b7c95ed3de",
+    "prepare_reproduction.py": "e6ac87e81cc7d58329468a6a96c8a059b8789f0cfba2031b260ea34611d98c7d",
+    "validate_selection.py": "9ffe4b4b903fde06b1e2ad06ba864021fc2e15416f38d5099f279434594a9f1a",
+    "monitor.py": "e70364c7233a76cc360d84d5ca60f5bf6f4514bf59039164fd9d26ab83ae825b",
+    "shape_peaks.py": "f8965505cb71854a100adf00b487dd8666507f5814abf70c313e332c5e8b5e93",
+    "geometric.py": "3bb4177e4e55e806745c568de2d8c140b93f0a890d05716f35057a1680bc754f",
+    "analyze_runs.py": "ef98b8430812a620a3b584a993db7ddf95f52336f25d2b40b6532bef6467f063",
+    "geometry_checks.py": "4b497f2dd1974e39e44373f43bae09f144516fce8b035be5bf63ace78062afff",
+    "plots_tables.py": "01cf21e1662611f294fe3ef04d94ab39c7d1e6568c7df3c9a1ba597edfb9eb8f"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "declared_epoch": 1793812076.8200047,
+  "validation_case": "cases/distance_inserted.toml",
+  "requested_endpoint": 0.8,
+  "source_checkpoint": "/home/yuninw/codes/simulations/vortexPasta/06_hopf_pra_target_local/runs/curvature_floor128/checkpoint_00002833.jls",
+  "reason": "Saved identical-curve gate audit shows endpoint-length rejection after insertion for both rules; distance method is the requested curved-distance alternative and needs a representation test. First-pair full-history and endpoint differences are retained, not used as a convergence guarantee.",
+  "initial_pair_max_native_H_difference": 0.07326704183787958,
+  "initial_pair_endpoint_difference": 0.0024636020844162054,
+  "fixed_physical_settings": true,
+  "case_sha256": "924c11c6c0d48ec5d753e4cc2ee2ef36aba84f77702489cfa5b9f389f7c5b86c"
+}

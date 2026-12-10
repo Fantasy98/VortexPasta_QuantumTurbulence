@@ -1,0 +1,44 @@
+{
+  "command": [
+    "julia",
+    "--startup-file=no",
+    "--threads=4",
+    "--heap-size-hint=6G",
+    "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+    "supplement.jl"
+  ],
+  "env": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "JULIA_NUM_THREADS": "4",
+    "STUDY_DEADLINE": "1793906842.2493312"
+  },
+  "started_epoch": 1793906562.2493312,
+  "source_sha256": {
+    "supplement.jl": "640f39e56f195e2e0be018ef0a8831650b7d88d65f87c8f317120e1ffed5a36f",
+    "frozen.jl": "85ecc9d3baa14abc212829bff7c276740dea6ccaa801ce055471c43178d6e11f",
+    "event_screen.jl": "e7f57fabca1c8d9b6cfb0baf8fd2e4e19a24d15eece973187c36fc1f625d3a83",
+    "event_helpers.jl": "9a5e065bcf68d7d96d4b357d2f9451a909442b5653d2502da0b5fdfca1199339",
+    "study_helpers.jl": "a54be7000a5d8436cd92eb5be0f6d3a56faa7994309efd739f8c96816bbb1d77",
+    "audit_helpers.jl": "92274748cadbaeac7e72b06aa87decafd953d247b4106765b109de199115d528",
+    "physical_local.jl": "7f127b8877d606f4f7ddcbf2d242bf85711df12a281635de732d760def39458c",
+    "gate_helpers.jl": "44a5da098ec16a55c9909ef7e6b0011a0f49c07fcc0a38d22468002529b3301a",
+    "common.jl": "a52cbfb7a502babbafa7da29e2ef1f46dbecc9b9ffcdc07f001f4e2e3da9db3b",
+    "fast_gate_copy.jl": "abba7aa1fc40b3f0c4854e12a4b269df6363eff3a65ed8824569f4f710231688",
+    "monitor.py": "34234c63271e40c1bc98f21cf188e2e0b30f856af11e0798492f2edcce926c5e",
+    "geometry_analysis.py": "520930aca7405b0a59c80b8f4b5e202798a66e5654c5a6cbafe2bb964570ef1f",
+    "analyze_results.py": "9f3d00318a3b63125cad6f7a29a3e55e611afaa4f9697b4366a6f6de1ceaeacb",
+    "geometric.py": "3bb4177e4e55e806745c568de2d8c140b93f0a890d05716f35057a1680bc754f",
+    "continuous_geometry.py": "765fb5ebd78477e2489da1d3ba7f7821340cae6f6f0b0031783900b7c95ed3de"
+  },
+  "returncode": 0,
+  "elapsed_seconds": 12.048402309417725,
+  "peak_rss_bytes": 919998464,
+  "sampled_peak_rss_bytes": 919343104,
+  "child_rusage_peak_rss_bytes": 919998464,
+  "stop_reason": "",
+  "final_output_bytes": 12964617,
+  "min_host_available_bytes": 26105962496,
+  "min_disk_free_bytes": 19766464512
+}

@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "started_epoch": 1793822460.0,
+  "start_utc": "2026-11-04T20:01:00Z",
+  "start_note": "Conservatively rounded down to include assigned reading/setup; never reset.",
+  "compute_deadline_epoch": 1793825460.0,
+  "report_deadline_epoch": 1793826060.0,
+  "task": "Hopf cusp reconstruction, interpolation, controlled advection and frozen encounter diagnosis",
+  "ended_epoch": 1793824677.1338172,
+  "end_utc": "2026-11-04T20:37:57.133817+00:00",
+  "resources": {
+    "invocations": 27,
+    "monitored_wall_seconds": 885.2267758846283,
+    "longest_invocation_seconds": 187.7663390636444,
+    "peak_rss_gib": 1.1697959899902344,
+    "min_available_gib": 26.05907440185547,
+    "min_disk_free_gib": 19.06076431274414,
+    "last_compute_minute": 35.51191256046295,
+    "maximum_evolving_nodes": 328,
+    "rejected_steps": 0,
+    "output_mib_before_index": 64.52914619445801,
+    "total_campaign_minutes": 36.95223028659821
+  },
+  "completion": "Short cusp advection numerically resolved under fixed-knot diagnostic; approaching encounter persists; requested0.02 isolation incomplete; no new reconnection model or physical accuracy validation."
+}

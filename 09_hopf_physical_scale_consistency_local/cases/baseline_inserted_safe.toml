@@ -1,0 +1,12 @@
+name = "baseline_inserted_safe"
+operator = "native"
+insert_midpoints = true
+initial_time = 0.6219648108727406
+requested_end_time = 0.6221648108727406
+dtfactor = 1.0
+half_length = 0.004
+refinement_policy = "curvature_floor"
+curvature_spacing_floor = 0.016
+curvature_target = 0.5
+curvature_hysteresis = 0.2
+curvature_passes = 6

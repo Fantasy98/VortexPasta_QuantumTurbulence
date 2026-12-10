@@ -1,0 +1,47 @@
+{
+  "h_values": [
+    0.004,
+    0.005,
+    0.006
+  ],
+  "baseline_h": 0.004,
+  "affected_quadratures": [
+    {
+      "q": 10,
+      "panels": 4
+    },
+    {
+      "q": 20,
+      "panels": 8
+    }
+  ],
+  "conditional_further_tightening": {
+    "q": 24,
+    "panels": 16,
+    "trigger": "absolute D difference > 2.6e-5"
+  },
+  "D_absolute_target": 2.6e-05,
+  "endpoint_reference_D": -0.0025922154377691752,
+  "geometry_position_target": 1e-10,
+  "geometry_d1_target": 1e-09,
+  "geometry_d2_target": 1e-07,
+  "geometry_curvature_target": 1e-07,
+  "stationarity_target": 1e-10,
+  "shape_target": 1e-05,
+  "shape_sampling_target": 1e-06,
+  "geometric_H_sampling_target": 0.0002,
+  "neighborhood_half_lengths": [
+    0.004,
+    0.02
+  ],
+  "neighborhood_rationale": "Baseline local half-length and rounded half of saved separation (0.04063/2). No tuning to endpoint length acceptance.",
+  "neighborhood_orientation": "positive filament orientation, branch A lower parameter; exchange A-minus to B-plus and B-minus to A-plus; same loop; minimum periodic arc exclusion 0.2",
+  "h_rationale": "Small fixed-a/Delta local approximation sensitivity; not a core cutoff variation; h*kappa>0.2 is a stress test.",
+  "main_stencil": "A steps 0,10,14,15 and A halfdt step29; B steps0,15 controls plus A halfdt30",
+  "representations": "saved exact curve and local midpoint insertions in +/-0.06 arclength neighborhoods of both continuous minimum branches",
+  "optional_bridge": "Deferred unless physical eligibility and remaining cost justify a declared construction; no evolution of patches",
+  "optional_evolution": "Not planned: frozen sensitivity is the required decision; any launch needs separate predeclaration within this clock",
+  "uncertainty": "Per-h max observed quadrature and identical-curve insertion changes, reported separately and summed conservatively for empirical sign classification; not a rigorous error bound",
+  "normalization": "D is native length squared per native time; D/d is native length per native time. Optional nondimensional rate R/Gamma*(D/d); R=1. No fitted clocks.",
+  "detection": "Inherited continuous periodic stationary/boundary minimum with arc exclusion .2, dedup; independent Bernstein 4/8 endpoint screen. Not certified global or continuous-time collision detection."
+}

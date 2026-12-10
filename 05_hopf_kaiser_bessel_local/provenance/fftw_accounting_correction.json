@@ -1,0 +1,23 @@
+{
+  "source": "/home/yuninw/.julia/packages/NonuniformFFTs/jvfM1/src/plan.jl",
+  "source_sha256": "34c49a50282d8e88e6d1cb236dbdcda4e70f993036ecffdf23088204fa2cc051",
+  "source_lines": "519-530",
+  "finding": "Blocked CPU PlanNUFFT sets FFTW.set_num_threads(Threads.nthreads()) before init_plan_data. VortexPasta uses default blocked CPU backend. Initial metadata captured get_num_threads() before first plan and incorrectly labeled this as the effective count.",
+  "initial_recorded_before_planning": 1,
+  "effective_counts": {
+    "bench4": 4,
+    "bench8": 8,
+    "control64": 4,
+    "fine128": 4,
+    "control64_dense": 4,
+    "halfdt128": 4,
+    "evolved": 4
+  },
+  "resolution": "Retain original run config records for provenance; this correction and corrected_configuration.json are authoritative for effective FFTW threading. common.jl now explicitly adopts backend policy and asserts after planning. Numerical trajectories are unchanged.",
+  "BLAS": 1,
+  "OpenMP_env": 1,
+  "use_atomics_by_default": {
+    "4_threads": false,
+    "8_threads": true
+  }
+}

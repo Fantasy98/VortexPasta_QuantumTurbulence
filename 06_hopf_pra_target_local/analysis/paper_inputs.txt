@@ -1,0 +1,8 @@
+Primary sources checked 2026-10-29:
+https://doi.org/10.1103/PhysRevA.94.043605 (published 2016 article; retained local PDF and text)
+https://arxiv.org/abs/1602.06880 and https://arxiv.org/html/1602.06880 (v1 preprint; published text governs differences).
+APS supplemental URL did not open; article bibliography describes videos, not numerical inputs. No numerical trajectory or full input deck was identified in this bounded check.
+Established: GPE, periodic pseudospectral GHOST, RK4, two-thirds dealiasing, 256^3 knot grid; phase from Biot-Savart, Pade density and ARGLE preparation. Circulation relation Gamma=4*pi*alpha=h/m, alpha=c*xi/sqrt(2). Linked rings reconnect antiparallel, with regularized helicity temporarily dipping during overlap and later near 2 Gamma^2 (paper Fig.2, Sec.IV.A).
+Unestablished for the published Hopf run: exact prepared centerline/ring coordinates and R, numeric core/healing length, circulation and c, and conversion of published t to local t or Gamma*t/R^2. The 2*pi convention in the ABC construction does not supply all Hopf inputs. No matched-input case is claimed.
+Current local comparison reports give R=1, Gamma=2.0826013772617338, local GPE c=2, xi=0.1171875 and prepared loop length 12.19427319315104. Those local 64^3 adaptation parameters do NOT establish the paper's original scales.
+Native sign retained. Paper arrow t=4.193548387096774 in [4.096774193548387,4.290322580645161]. Raster base uncertainties: time 0.06451612903225806; H 0.017316017316017316, with larger per-sample values retained from CSV. No fitting, smoothing or renormalization.

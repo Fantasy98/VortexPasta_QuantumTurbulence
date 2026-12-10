@@ -1,0 +1,12 @@
+{
+  "distance_shared_minus_fast_shared": {
+    "sampled_symmetric_Hausdorff": 0.003679687022407823,
+    "sampled_symmetric_rms_nearest": 0.0016766058530177958,
+    "note": "Dense spline samples at shared t0.8; finite sampling and nearest-point correspondence, not a rigorous continuous shape bound."
+  },
+  "distance_inserted_minus_distance_shared": {
+    "sampled_symmetric_Hausdorff": 0.05136044623599423,
+    "sampled_symmetric_rms_nearest": 0.01922362503278096,
+    "note": "Dense spline samples at shared t0.8; finite sampling and nearest-point correspondence, not a rigorous continuous shape bound."
+  }
+}

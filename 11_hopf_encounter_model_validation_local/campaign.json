@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "start_epoch": 1793905920.0,
+  "start_utc": "2026-11-05T19:12:00Z",
+  "compute_deadline_epoch": 1793908920.0,
+  "report_deadline_epoch": 1793909520.0,
+  "completed_epoch": 1793907032.2159379,
+  "outcome": "Frozen audit completed; no physical eligibility, bridge or trajectory validation"
+}

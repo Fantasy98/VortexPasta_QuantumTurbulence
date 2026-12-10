@@ -1,0 +1,10 @@
+manifest_sha256 = "5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d"
+julia = "1.13.1"
+VortexPasta = "0.34.19"
+fftw_threads = 1
+load_seconds = 2.0177249908447266
+project = "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/Project.toml"
+julia_threads = 8
+blas_threads = 1
+fftw_version = "3.3.11"
+package_source = "/home/yuninw/.julia/packages/VortexPasta/3Josz/src/VortexPasta.jl"

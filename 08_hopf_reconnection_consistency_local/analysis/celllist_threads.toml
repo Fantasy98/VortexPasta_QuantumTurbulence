@@ -1,0 +1,3 @@
+note = "Installed serial fast reconnection calls this internally threaded CellLists iterator. No change to installed code or rule in initial pair; thread-count setting alone does not establish serial ordering."
+configured_reconnection_threads = 1
+callback_counts_by_thread_id = [0, 268, 230, 246, 250, 0, 0, 0]

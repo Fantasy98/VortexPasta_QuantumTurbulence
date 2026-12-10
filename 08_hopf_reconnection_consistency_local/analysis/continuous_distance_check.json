@@ -1,0 +1,53 @@
+{
+  "runs/fast_shared/accepted_segments_00002963.csv": {
+    "distance": 0.0580823851870516,
+    "zeta": [
+      0.43312147908743676,
+      0.433121444115033
+    ],
+    "angle_degrees": 173.60967278677919,
+    "polynomial_reconstruction_max_residual": 1.0658141036401503e-14,
+    "candidate_count": 33,
+    "method": "25 bounded optimizer starts plus four independent boundary optimizations and four corners on reconstructed original quintic segment polynomials",
+    "minimum_method": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "gradient_at_minimum": [
+      -1.1968334575349418e-10,
+      -1.3501557257465397e-10
+    ],
+    "qualification": "Numerical multistart and nested-polygon cross-check; not a formal global polynomial minimum proof. No evolving geometry modified."
+  },
+  "runs/distance_shared/accepted_segments_00002960.csv": {
+    "distance": 0.059762395089367266,
+    "zeta": [
+      0.43089586201353025,
+      0.4308958620162966
+    ],
+    "angle_degrees": 173.33710688917097,
+    "polynomial_reconstruction_max_residual": 8.881784197001252e-15,
+    "candidate_count": 33,
+    "method": "25 bounded optimizer starts plus four independent boundary optimizations and four corners on reconstructed original quintic segment polynomials",
+    "minimum_method": "ABNORMAL: ",
+    "gradient_at_minimum": [
+      -4.69263083252569e-13,
+      -4.6657357068592e-13
+    ],
+    "qualification": "Numerical multistart and nested-polygon cross-check; not a formal global polynomial minimum proof. No evolving geometry modified."
+  },
+  "runs/distance_inserted/accepted_segments_00003233.csv": {
+    "distance": 0.03342195023485903,
+    "zeta": [
+      0.8426896694612468,
+      0.0
+    ],
+    "angle_degrees": 177.32649414225946,
+    "polynomial_reconstruction_max_residual": 8.43769498715119e-15,
+    "candidate_count": 33,
+    "method": "25 bounded optimizer starts plus four independent boundary optimizations and four corners on reconstructed original quintic segment polynomials",
+    "minimum_method": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "gradient_at_minimum": [
+      5.295378935690764e-16,
+      2.0824543723863706e-05
+    ],
+    "qualification": "Numerical multistart and nested-polygon cross-check; not a formal global polynomial minimum proof. No evolving geometry modified."
+  }
+}

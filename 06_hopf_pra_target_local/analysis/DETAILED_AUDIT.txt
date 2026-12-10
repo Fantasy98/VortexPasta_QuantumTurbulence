@@ -1,0 +1,205 @@
+LOCAL HOPF / PRA TARGET — EXECUTED BOUNDED CAMPAIGN, 2026-10-29
+
+A runnable provisional curvature-controlled Hopf case is delivered. Geometry control improves and the coarsening churn is removed, but the tested trajectories do not reproduce the published helicity dip/recovery; spatial/model uncertainty remains.
+
+Runnable case: cases/hopf_pra_candidate.toml. Launcher: ./run.sh. Exact commands: REPRODUCE.txt.
+Selection and frozen case SHA256: analysis/selection.json. The original studies, their clocks and reference material remain read-only.
+
+Environment and scope
+Julia 1.13.1; VortexPasta 0.34.19; pinned project ../04_helicity_64_three_cases.
+Manifest SHA256 5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d. No package changes.
+Four Julia workers and four effective FFTW threads after planning; BLAS/OpenMP/MKL each one. One monitored numerical process at a time.
+R=1, L=2pi, Gamma=2.0826013772617338, a=0.001, Delta=0.615; original perpendicular linked circles and native negative handedness.
+Full periodic Biot-Savart, quintic splines, RK4; no imposed flow, forcing or dissipation. KB mesh 32^3, rtol=1e-8, beta=17.960163725353556, rcut=1.197344248356904; CPU cell subdivision 2; NUFFT sigma=1.5/support6; source/near/diagnostic Gauss-Legendre10; LIA segment fraction0.2.
+
+Physical comparison and predeclared metrics
+The published GPE overlap helicity and VFM line integral are different observables. Exact paper ring/core/circulation/time conversion remains unestablished; no matched-input reproduction is claimed.
+Primary sources: https://doi.org/10.1103/PhysRevA.94.043605 and https://arxiv.org/abs/1602.06880. The retained published PDF governs; methods and parameter gaps are recorded in analysis/paper_inputs.txt.
+The original signed H/Gamma^2 is retained. Figures use one fixed sign reversal only. Native t and t*=Gamma*t/R^2 are explicit. No amplitude normalization, offsets, fitted clocks, smoothing or spike deletion.
+comparison_protocol.json was written before dynamics. Selection native interval [0,1.2]; common tau support [0,1.8], transient [0.8,1.3], late [1.5,1.8]. Event definition: first accepted post-cut step, bracketed by the preceding time. Paper arrow4.1935483871 in [4.0967741935,4.2903225806].
+Trough is the sign-aligned minimum in the transient window. Recovery is late time-weighted mean minus trough; late RMS is relative to2. RMSE uses retained digitized samples only on common actually overlapping support, with reported sample coverage. Incomplete cases are not ranked on shorter windows.
+RMSE uncertainty envelope propagates paper arrow bounds, per-sample horizontal/vertical digitization ranges and VFM event brackets by extrema of the unsmoothed interpolated trace. It is an empirical sensitivity envelope, not a statistical confidence interval or physical reconnection uncertainty.
+
+Completed trajectory comparison (signed native values)
+case                         end t      native Hfinal   event upper   max kappa*ds   status
+old_control64_dense          1.2        -2.09194977    0.61659901    2.20305405     complete (requested 1.2)
+old_fine128                  1.2        -2.28623778    0.621792447   2.89592631     complete (requested 1.2)
+old_halfdt128                1.2        -2.28582636    0.621833452   2.89083394     complete (requested 1.2)
+candidate_continuation       1.4        -2.31384964    n/a           0.497141995    complete (requested 1.4)
+curvature128                 1.2        -2.29188296    0.622481969   1.45170288     complete (requested 1.2)
+curvature_floor128           1.2        -2.29680629    0.622481969   1.45078175     complete (requested 1.2)
+curvature_validate           0.872413243 -2.45966226    0.629093802   2.4034834      checkpointed (requested 1.2)
+drec06_128                   1.2        -2.28687658    0.622481969   2.80801313     complete (requested 1.2)
+fine256                      1.2        -2.43473527    0.631784606   3.54868158     complete (requested 1.2)
+selected_with_continuation   1.4        -2.31384964    0.622481969   1.45078175     complete (requested 1.4)
+
+Common-window shape metrics (display sign −1; original data unchanged)
+case                         trough     trough tau    late mean    late RMS/2   paper RMSE   samples
+old_control64_dense          1.7440603  1.02040304   2.061896     0.0623484768 0.247218902  42/43 (176 total digitized)
+old_fine128                  1.84071434 1.00305502   2.28591334   0.285970207  0.37859493   42/43 (176 total digitized)
+old_halfdt128                1.84053437 1.00320615   2.28573997   0.285808929  0.378491107  42/43 (176 total digitized)
+curvature128                 1.83712204 1.00604561   2.28120414   0.281341663  0.374622332  42/43 (176 total digitized)
+curvature_floor128           1.84548302 1.00073589   2.29833228   0.298378654  0.386552552  42/43 (176 total digitized)
+drec06_128                   1.83930433 1.00301826   2.28690073   0.286971049  0.37898214   42/43 (176 total digitized)
+fine256                      1.78150157 1.00233622   2.45076017   0.451152337  0.475436831  42/43 (176 total digitized)
+selected_with_continuation   1.84548302 1.00073589   2.29833228   0.298378654  0.386552552  42/43 (176 total digitized)
+The curvature-spacing table uses nodal maxima for retained controls, quarter-interval samples for new histories; selected16-sample checks in geometry_scales_*.csv can reveal larger peaks. These are sampled maxima, not mathematical bounds.
+Paper trough and its timing uncertainty: {"initial_sample": 1.9761904761904763, "trough": 1.5216450216450217, "trough_time": 5.838709677419355, "trough_tau": 1.3923076923076925, "trough_H_uncertainty": 0.017316017316017316, "trough_tau_bounds": [1.3458646616541354, 1.4409448818897639], "note": "Paper nadir lies outside predeclared early transient window0.8-1.3; full-common-window trough is also reported. Late selection interval1.5-1.8 still samples paper recovery, not its plateau."}
+Full values, recovery, coverage, uncertainty envelopes and transient/late RMSE: analysis/metrics.json and candidate_comparison.csv. Separate clocks: analysis/separate_clocks.png/.pdf. Event-normalized shape: analysis/event_normalized.png/.pdf.
+
+Empirical numerical uncertainty
+fine256_minus_old_fine128: {"before_event_aligned_max_abs": 0.007685978001789495, "cut_event_aligned_max_abs": 0.12709905958948053, "event_aligned_max_abs": 0.1873605197376942, "event_aligned_rms": 0.10240201685908822, "event_aligned_tau_end": 1.7999494634015916, "event_shift": 0.009992158919722272, "later_event_aligned_max_abs": 0.1873605197376942, "native_common_end": 1.2, "native_endpoint_difference": -0.1484974891853601, "native_max_abs": 0.18609753044260513, "native_rms": 0.10055964537130302}
+old_halfdt128_minus_old_fine128: {"before_event_aligned_max_abs": 5.751177586188483e-05, "cut_event_aligned_max_abs": 0.024678341518274527, "event_aligned_max_abs": 0.024678341518274527, "event_aligned_rms": 0.001097957021570622, "event_aligned_tau_end": 1.7999169561444548, "event_shift": 4.10058413901071e-05, "later_event_aligned_max_abs": 0.00567744472312004, "native_common_end": 1.2, "native_endpoint_difference": 0.00041142669738114535, "native_max_abs": 0.03655524839539792, "native_rms": 0.0012057291593236441}
+drec06_128_minus_old_fine128: {"before_event_aligned_max_abs": 0.0004689572151386212, "cut_event_aligned_max_abs": 0.008631024766436513, "event_aligned_max_abs": 0.008631024766436513, "event_aligned_rms": 0.0015600458482468852, "event_aligned_tau_end": 1.7998753923532358, "event_shift": 0.0006895227750660649, "later_event_aligned_max_abs": 0.006614155844652858, "native_common_end": 1.2, "native_endpoint_difference": -0.0006387937441370006, "native_max_abs": 0.05158787361465178, "native_rms": 0.0024445511236576988}
+curvature128_minus_drec06_128: {"before_event_aligned_max_abs": 8.903988657493755e-14, "cut_event_aligned_max_abs": 0.026964238733021784, "event_aligned_max_abs": 0.029336257579585023, "event_aligned_rms": 0.006813591647110231, "event_aligned_tau_end": 1.7999700199735384, "event_shift": 3.042011087472929e-14, "later_event_aligned_max_abs": 0.029336257579585023, "native_common_end": 1.2, "native_endpoint_difference": -0.005006384596758284, "native_max_abs": 0.029336257579723135, "native_rms": 0.006861924615903536}
+curvature_floor128_minus_drec06_128: {"before_event_aligned_max_abs": 1.1524114995609125e-13, "cut_event_aligned_max_abs": 0.02765900581099956, "event_aligned_max_abs": 0.0347868603377286, "event_aligned_rms": 0.00923819105288602, "event_aligned_tau_end": 1.799964175774363, "event_shift": 1.0091927293842673e-13, "later_event_aligned_max_abs": 0.0347868603377286, "native_common_end": 1.2, "native_endpoint_difference": -0.009929710774272404, "native_max_abs": 0.03478686033738132, "native_rms": 0.009132697914098722}
+curvature_floor128_minus_curvature128: {"before_event_aligned_max_abs": 7.971401316808624e-14, "cut_event_aligned_max_abs": 0.029798126405938596, "event_aligned_max_abs": 0.04817367377725246, "event_aligned_rms": 0.01386095843688762, "event_aligned_tau_end": 1.7999700199735384, "event_shift": 7.049916206369744e-14, "later_event_aligned_max_abs": 0.04817367377725246, "native_common_end": 1.2, "native_endpoint_difference": -0.00492332617751412, "native_max_abs": 0.04817367377703752, "native_rms": 0.013745075194212145}
+curvature_validate_minus_curvature_floor128: {"before_event_aligned_max_abs": 0.004941041380656541, "cut_event_aligned_max_abs": 0.09723937744888689, "event_aligned_max_abs": 0.2184549416679813, "event_aligned_rms": 0.09063028419017208, "event_aligned_tau_end": 1.386777679699912, "event_shift": 0.006611832756219127, "later_event_aligned_max_abs": 0.2184549416679813, "native_common_end": 0.8724132432438944, "native_endpoint_difference": -0.18543068507920912, "native_max_abs": 0.20920406478665843, "native_rms": 0.08615410459876358}
+These are measured differences, not an asymptotic convergence order or rigorous error bound. Retained fine128 has sparse late diagnostic sampling; halfdt128 and all new trajectories have every accepted step. Interpolation near shifted discontinuities can inflate same-time maxima; event-aligned differences are reported separately, never substituted silently.
+
+Reconnection and refinement evidence
+old_control64_dense: actual distance=0.078109908; tangent angle=169.123263 deg; reconnections=1, removed loops=0; signed polygon refinement loss=-0.00717355025; cut polygon loss=0.076079583; relative energy change=-0.00242782317.
+old_fine128: actual distance=0.0610735292; tangent angle=172.055789 deg; reconnections=1, removed loops=0; signed polygon refinement loss=-0.0109922073; cut polygon loss=2.92842611e-05; relative energy change=0.000255446256.
+old_halfdt128: actual distance=0.0609444221; tangent angle=172.077623 deg; reconnections=1, removed loops=0; signed polygon refinement loss=-0.0109894368; cut polygon loss=0.000345157397; relative energy change=0.00023824498.
+curvature128: actual distance=0.0588851276; tangent angle=172.425407 deg; reconnections=1, removed loops=0; signed polygon refinement loss=-0.0144065464; cut polygon loss=0.00540439447; relative energy change=-0.000493013446.
+curvature_floor128: actual distance=0.0588851276; tangent angle=172.425407 deg; reconnections=1, removed loops=0; signed polygon refinement loss=-0.0375774723; cut polygon loss=0.00540439447; relative energy change=-0.000218636262.
+curvature_validate: actual distance=0.0334353132; tangent angle=175.03296 deg; reconnections=1, removed loops=0; signed polygon refinement loss=-0.0495898484; cut polygon loss=0.000522068055; relative energy change=0.000336504626.
+drec06_128: actual distance=0.0588851276; tangent angle=172.425407 deg; reconnections=1, removed loops=0; signed polygon refinement loss=-0.00955711826; cut polygon loss=0.00540439447; relative energy change=4.93334306e-05.
+fine256: actual distance=0.0187788627; tangent angle=175.529559 deg; reconnections=1, removed loops=0; signed polygon refinement loss=0.00538783942; cut polygon loss=0.000189544472; relative energy change=-0.000114043728.
+selected_with_continuation: actual distance=0.0588851276; tangent angle=172.425407 deg; reconnections=1, removed loops=0; signed polygon refinement loss=-0.0422977535; cut polygon loss=0.00540439447; relative energy change=-0.000221980524.
+candidate_continuation operation sums: {"coarsening": {"count": 0, "delta_H": 0, "delta_energy": 0, "delta_spline_length": 0, "max_abs_delta_H": 0.0}, "cut": {"count": 0, "delta_H": 0, "delta_energy": 0, "delta_spline_length": 0, "max_abs_delta_H": 0.0}, "insertion": {"count": 11, "delta_H": 0.001688939960478919, "delta_energy": -5.367019261237616e-07, "delta_spline_length": 1.7763568394002505e-15, "max_abs_delta_H": 0.001598121843626732}}
+fine256 operation sums: {"coarsening": {"count": 0, "delta_H": 0, "delta_energy": 0, "delta_spline_length": 0, "max_abs_delta_H": 0.0}, "cut": {"count": 1, "delta_H": 0.005512048800907499, "delta_energy": -2.0925342027328098e-05, "delta_spline_length": 0.006588108105043844, "max_abs_delta_H": 0.005512048800907499}, "insertion": {"count": 0, "delta_H": 0, "delta_energy": 0, "delta_spline_length": 0, "max_abs_delta_H": 0.0}}
+curvature_validate operation sums: {"coarsening": {"count": 12, "delta_H": -0.006414829112989073, "delta_energy": -9.696398407810225e-07, "delta_spline_length": -0.0004964176844559631, "max_abs_delta_H": 0.005296735506405081}, "cut": {"count": 1, "delta_H": 0.019403833136832027, "delta_energy": -3.083947013268751e-05, "delta_spline_length": 0.011804008279220568, "max_abs_delta_H": 0.019403833136832027}, "insertion": {"count": 280, "delta_H": -0.22315941372334036, "delta_energy": 6.692228973259606e-05, "delta_spline_length": -5.936406921591697e-11, "max_abs_delta_H": 0.035436314756119636}}
+drec06_128 operation sums: {"coarsening": {"count": 0, "delta_H": 0, "delta_energy": 0, "delta_spline_length": 0, "max_abs_delta_H": 0.0}, "cut": {"count": 1, "delta_H": 0.05062403933628312, "delta_energy": -6.930188863829567e-05, "delta_spline_length": 0.0162658874595909, "max_abs_delta_H": 0.05062403933628312}, "insertion": {"count": 0, "delta_H": 0, "delta_energy": 0, "delta_spline_length": 0, "max_abs_delta_H": 0.0}}
+curvature128 operation sums: {"coarsening": {"count": 1203, "delta_H": 0.1875926174182836, "delta_energy": -0.0004565311812232964, "delta_spline_length": -0.005071863331032489, "max_abs_delta_H": 0.020660080160739946}, "cut": {"count": 1, "delta_H": 0.05062403933617854, "delta_energy": -6.930188863973896e-05, "delta_spline_length": 0.01626588745931734, "max_abs_delta_H": 0.05062403933617854}, "insertion": {"count": 1198, "delta_H": -0.1361346787351656, "delta_energy": 0.0004646850257822577, "delta_spline_length": -4.1598724465075065e-11, "max_abs_delta_H": 0.020396554132269262}}
+curvature_floor128 operation sums: {"coarsening": {"count": 1, "delta_H": -0.0009107827062702079, "delta_energy": 8.954195354626826e-08, "delta_spline_length": -8.65575779585015e-06, "max_abs_delta_H": 0.0009107827062702079}, "cut": {"count": 1, "delta_H": 0.050624039336602644, "delta_energy": -6.930188864201492e-05, "delta_spline_length": 0.016265887458795092, "max_abs_delta_H": 0.050624039336602644}, "insertion": {"count": 73, "delta_H": -0.042082652750801364, "delta_energy": 5.34696782697186e-05, "delta_spline_length": -4.270184206234262e-11, "max_abs_delta_H": 0.011745949906757591}}
+All actual cut hooks preserve ReconnectFast velocity/decreasing-length tests, serial ordering and two passes. A negative tangent dot bypasses cos_max; no angle-rule change was made. drec is a model sensitivity, not a physical core overlap scale. The128-node displacement cap stays0.004785539562 when changing drec from0.08 to0.06 because hmin is smaller than either threshold.
+operations.csv recomputes independent fresh fields before cut, after cut and after refinement. Curvature runs also audit coarsening and insertion separately, with counts and polygon changes in refinement_actions.csv. The reconnection counter on the retrospectively copied pre-cut geometry is the post-cut counter; stage labels define the operation boundary.
+Original curvature target0.5/hysteresis0.2, child-chord floor0.016, finite ceiling tied to initial spacing, up to6 insertion passes. Installed curvature spacing limits only gate actions; local code adds ceiling insertion, midpoint child-floor checks and quarter-interval curvature sampling. The floor and finite pass/node limits can leave violations. This does not enforce constant helicity or smooth highly curved nodes.
+The final curvature_floor policy limits eligible coarsening to below-floor segments with a resolved merged chord (sampled kappa*merged length <=0.8*target). The original low-curvature coarsening policy is retained as a rejected churn experiment. Source node-action selection can relocate removals to neighboring nodes; spacing/curvature bounds are measured, not claimed mathematically strict.
+Repeated-insertion shape check: analysis/insertion_shape_check.toml; generic spline insertion preserves the stored curve to measured precision when no coarsening occurs. Coarsening is separately measured and can change the geometry. Nodal and between-node kappa*ds, a*kappa, actual Gauss-integrated local/core scales and Kelvin periods are retained; positive Kelvin periods alone do not establish thin-core validity.
+
+Field and geometric diagnostic checks
+field_continuation.csv:32^3 max relative velocity=4.414e-09; max abs H=9.994e-10; max relative E=1.988e-09; all pass=True; reference max H sensitivity=1.42e-11.
+field_fine256.csv:32^3 max relative velocity=3.14e-08; max abs H=1.477e-08; max relative E=1.952e-09; all pass=True; reference max H sensitivity=6.779e-11.
+field_selected.csv:32^3 max relative velocity=6.847e-09; max abs H=2.133e-08; max relative E=1.963e-09; all pass=True; reference max H sensitivity=1.576e-10.
+runs/curvature_floor128/operation_00002963_advected_dense.csv: Hgeo=-1.91754819, last sampling change=7.408e-05; periodic checks=True; native minus geometric=1.2306443279763712e-05; nonlocal separation=[0.058244206388514914, 0.05815886251356425].
+runs/curvature_floor128/operation_00002963_refined_dense.csv: Hgeo=-1.85811969, last sampling change=0.0003062; periodic checks=True; native minus geometric=-0.0002015517238207476; nonlocal separation=[0.04236352795601757, 0.041908429384330745].
+runs/curvature_floor128/curve_00010407_dense.csv: Hgeo=-2.29829481, last sampling change=0.002226; periodic checks=True; native minus geometric=0.0014885228378549442; nonlocal separation=[0.6010327379713954, 0.6009132697097453].
+runs/curvature_validate/curve_00007485_dense.csv: Hgeo=-2.45852049, last sampling change=0.004861; periodic checks=True; native minus geometric=-0.0011417678679772614; nonlocal separation=[0.489006331664334, 0.4889276926052605].
+runs/fine256/curve_00015751_dense.csv: Hgeo=-2.43269582, last sampling change=0.004221; periodic checks=True; native minus geometric=-0.0020394542512049973; nonlocal separation=[0.5850344603939522, 0.5818037569637503].
+runs/candidate_continuation/curve_00012974_dense.csv: Hgeo=-2.31448963, last sampling change=0.002896; periodic checks=True; native minus geometric=0.0006399912971550847; nonlocal separation=[0.626055299743695, 0.6259814231365624].
+References are periodic KB64^3 rtol1e-10/q12, checked against rtol1e-12/q16/support8 with identical diagnostic integration.32^3/48^3 comparisons use the same frozen spline. No full retuning sweep. Every trajectory retains its fixed32^3 field settings.
+field_*.csv separately reports diagnostic q10/q16 sensitivity and LIA-only nodal/interpolated contributions. No LIA subtraction is applied. Geometric helicity is sum(Wr)+2sum(Lk) on original stored spline samples, with nested exact polygon solid-angle integrals, winding/lift and26-neighbor image linking checks. This is centerline helicity without an independently evolved ribbon twist.
+Periodic strand distances minimize the constrained finite-segment problem over27 neighboring images, using a fixed physical arclength exclusion pi/3 on each loop. Parallel, endpoint, crossing, skew, symmetry and periodic-boundary controls are checked. Nested polygon sampling error is retained; these are not exact continuous spline minima.
+
+Selection, validation and continuation
+{
+  "status": "provisional",
+  "selected_run": "curvature_floor128",
+  "case": "cases/hopf_pra_candidate.toml",
+  "frozen_epoch": 1793298818.0497892,
+  "case_sha256": "47a050247c02b709ad8b902122af1299d01ec5c137aff2cc7a68d41b0a4bd795",
+  "selected_checkpoint": "runs/curvature_floor128/final.jls",
+  "checkpoint_sha256": "1b1eb757943d7b87bf269bee2ca670691156cc7e1a01a62002ab2b4aca899d4c",
+  "selection_interval": [
+    0,
+    1.2
+  ],
+  "paper_informed_calibration": false,
+  "selection_basis": "Select corrected curvature control for lower sampled unresolved curvature, unchanged actual cut and avoidance of repeated low-curvature remove/reinsert cycles. Paper RMSE is reported but did not choose drec or policy; no new candidate demonstrates a robust paper match.",
+  "conclusion": "A runnable provisional curvature-controlled Hopf case is delivered. Geometry control improves and the coarsening churn is removed, but the tested trajectories do not reproduce the published helicity dip/recovery; spatial/model uncertainty remains.",
+  "frozen_parameters": {
+    "nodes_per_ring": 128,
+    "drec": 0.06,
+    "refinement_policy": "curvature_floor",
+    "target": 0.5,
+    "hysteresis": 0.2,
+    "spacing_floor": 0.016,
+    "hmax_ratio": 1.4,
+    "dtfactor": 1,
+    "mesh": 32
+  },
+  "validation": {
+    "case": "cases/curvature_validate.toml",
+    "change": "maximum segment ceiling1.4h0 ->1.2h0; same floor,target,timestep controls and physical inputs",
+    "requested_endpoint": 1.2,
+    "status": "incomplete: checkpointed by budget",
+    "post_event_forecast": {
+      "at_time": 0.773458,
+      "nodes": 573.0,
+      "recent_seconds_per_native_time": 835.9645166140452,
+      "recent_seconds_per_step": 0.055600000000000024,
+      "remaining_to_1p2_margin1p5": 534.8609652683821,
+      "continuation_1p2_to_3_margin1p5": 2257.1041948579223,
+      "heavy_seconds_remaining": 407.3941993713379,
+      "note": "Measured cycles include diagnostics/output/audits, using latest500-step log interval. Future stiffness is unknown."
+    },
+    "limitation": "Partial second-setting check; no full-window validation or paper ranking of this shorter run.",
+    "actual_endpoint": 0.8724132432438944,
+    "reason": "Post-cut cost forecast binds aggregate campaign reserve; full-window validation incomplete.",
+    "measured_uncertainty": {
+      "native_common_end": 0.8724132432438944,
+      "native_max_abs": 0.20920406478665843,
+      "native_endpoint_difference": -0.18543068507920912,
+      "native_rms": 0.08615410459876358,
+      "event_aligned_tau_end": 1.386777679699912,
+      "event_shift": 0.006611832756219127,
+      "event_aligned_max_abs": 0.2184549416679813,
+      "event_aligned_rms": 0.09063028419017208,
+      "before_event_aligned_max_abs": 0.004941041380656541,
+      "cut_event_aligned_max_abs": 0.09723937744888689,
+      "later_event_aligned_max_abs": 0.2184549416679813
+    },
+    "checkpoint": "runs/curvature_validate/final.jls"
+  },
+  "continuation": {
+    "original_budget_gated_target": 3.0,
+    "status": "complete at declared budget-gated endpoint",
+    "declared_endpoint": 1.4,
+    "start": 1.2,
+    "declared_epoch": 1793299271.8835719,
+    "reason": "Recent selected cost roughly500s/native-time unit plus startup/output; preserve field/geometric audit and minute50 stop. Native3 is unaffordable.",
+    "parameters_frozen": true,
+    "actual_endpoint": 1.4,
+    "final_signed_H": -2.3138496404319984,
+    "checkpoint": "runs/candidate_continuation/final.jls",
+    "checkpoint_sha256": "032cbd0de3815f0841446525d61d818a32a80fd53b4e0f42382df1100a39b634",
+    "result": "No recovery toward2 on the tested1.2-1.4 native interval; full tau1.8-4 holdout not covered."
+  },
+  "limitations": [
+    "Curvature target remains violated immediately after cut because of fixed spacing floor; no floor convergence demonstrated.",
+    "Core separation near cusp is only about3 integrated local core radii; thin-core error not bounded.",
+    "Published physical geometry/core/circulation/time conversion unestablished.",
+    "Second setting tests global spacing ceiling, not cusp-floor convergence."
+  ],
+  "field_accuracy": "All new difficult-state32^3 comparisons pass the predeclared velocity/helicity/energy targets.",
+  "empirical_numerical_uncertainty": "Up to0.2092 at equal native time,0.2185 event-aligned over partial second-setting support through t0.8724 (tau<=1.3868); no uniform bound at t1.2 or1.4.",
+  "calibration_note": "Selection used geometry/control/operation budgets, not paper closeness. The best numerical paper RMSE is the retained64-node curve, which was deliberately not selected."
+}
+Continuation outcome: {"declared_tau_window": [1.8, 4.0], "declared_window_completed": false, "native_interval": [1.2, 1.4], "note": "Frozen-config continuation, not used for selection. Paper RMSE only over actual overlap; partial interval is not compared against a longer run.", "paper_rmse": 0.5030449135728648, "paper_samples": 9, "paper_total_samples": 176, "rms_from_2": 0.3044531161164515, "sign_aligned_max": 2.3185895918561403, "sign_aligned_mean": 2.304402643526886, "sign_aligned_min": 2.2925227605337275, "signed_endpoint": -2.3138496404319984, "tau_interval": [1.9277666808403902, 2.249061127647122], "uncertainty_supported_rmse": 0.5055703176800632, "uncertainty_supported_rmse_envelope": [0.4802971760309853, 0.5307888290965603], "uncertainty_supported_samples": 5}
+The frozen candidate is never retuned during continuation. A paper-informed model choice is labeled calibrated in the selection record. Initial restart diagnostic and spline checks are in runs/*/resume_checks.toml; sequential checkpoint-vs-uninterrupted continuation check is in analysis/exact_restart_test.toml.
+
+Resources and limits
+Campaign wall through this report: 56.79min; summed monitored process wall=39.69min; sampled peak native RSS=1.266GiB; min host available=22.57GiB; min disk free=20.02GiB; output=51.90MiB.
+The clock starts with implementation/preflight. Heavy work is capped at minute50; the last10minutes are reserved for reporting/checks. Individual invocations are capped at20minutes. RSS/native allocations, available RAM, disk and output are sampled; this is a cooperative guard, not a kernel memory limit. /tmp is memory-backed. Unexposed host/container limits and unrelated host processes cannot be certified from the sandbox.
+Invocation records (includes compile/startup failures and all output overhead):
+candidate_continuation: 128.441s, peak RSS=1.142GiB, returncode=0, stop=''.
+continuation_field: 17.066s, peak RSS=0.938GiB, returncode=0, stop=''.
+continuation_geometry: 3.013s, peak RSS=0.155GiB, returncode=0, stop=''.
+curvature128: 336.778s, peak RSS=1.266GiB, returncode=0, stop=''.
+curvature_floor128: 420.198s, peak RSS=1.132GiB, returncode=0, stop=''.
+curvature_validate: 363.091s, peak RSS=1.207GiB, returncode=0, stop='Post-cut cost forecast exceeds remaining compute budget with diagnostic/report deliverables reserved; preserve requested endpoint1.2 as incomplete.'.
+drec06_128: 231.429s, peak RSS=1.127GiB, returncode=0, stop=''.
+field256: 18.032s, peak RSS=0.957GiB, returncode=0, stop=''.
+fine256: 4.006s, peak RSS=0.620GiB, returncode=1, stop=''.
+fine256_run: 795.036s, peak RSS=1.021GiB, returncode=0, stop=''.
+geometric_final: 14.058s, peak RSS=0.162GiB, returncode=0, stop=''.
+refinement_check: 4.007s, peak RSS=0.593GiB, returncode=0, stop=''.
+restart_check: 14.025s, peak RSS=0.996GiB, returncode=1, stop=''.
+restart_check_roundoff: 14.035s, peak RSS=0.907GiB, returncode=0, stop=''.
+selected_fields: 18.071s, peak RSS=0.930GiB, returncode=0, stop=''.
+
+The optional drec0.04 experiment, custom reconnection-rule development and t=10 production were not run. All requested/completed endpoints and any cost/resource stops are explicit in completion.toml. No numerical loss is identified as sound radiation and no Kelvin-wave cascade is inferred from visible oscillations.
+
+Preservation: provenance/input_hashes.json and installed_hashes.json record the read-only inputs; analysis/preservation_check.json records final verification. Historical source copies in each run and invocation SHA256 logs distinguish early infrastructure versions from later checked continuation/auditing helpers.

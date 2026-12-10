@@ -1,0 +1,32 @@
+{
+  "physical": {
+    "interval": [
+      0.6219648108727406,
+      0.6220648108727406
+    ],
+    "max_abs": 0.011335112745307407,
+    "endpoint_difference": 0.0067830731183686765,
+    "sample_count": 3,
+    "method": "union of accepted-step times; linear interpolation only for comparison, no smoothing or jump subtraction"
+  },
+  "baseline": {
+    "interval": [
+      0.6219648108727406,
+      0.6220648108727406
+    ],
+    "max_abs": 0.011077734580754894,
+    "endpoint_difference": 0.006639794311979363,
+    "sample_count": 3,
+    "method": "union of accepted-step times; linear interpolation only for comparison, no smoothing or jump subtraction"
+  },
+  "timestep": {
+    "interval": [
+      0.6219648108727406,
+      0.6220648108727406
+    ],
+    "max_abs": 0.0031223792903489755,
+    "endpoint_difference": 0.0011410911487628184,
+    "sample_count": 3,
+    "method": "union of accepted-step times; linear interpolation only for comparison, no smoothing or jump subtraction"
+  }
+}

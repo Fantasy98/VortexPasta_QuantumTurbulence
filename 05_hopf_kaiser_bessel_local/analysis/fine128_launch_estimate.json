@@ -1,0 +1,7 @@
+{
+  "basis": "measured complete 64-node trajectory; factor 4 steps and factor 2 per-step cost",
+  "coarse_dynamics_seconds": 47.68881011009216,
+  "estimated_fine_seconds": 381.5104808807373,
+  "invocation_limit_seconds": 1100,
+  "decision": "launch 128; re-estimate after 101 and 501 accepted steps"
+}

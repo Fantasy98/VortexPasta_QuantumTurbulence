@@ -1,0 +1,63 @@
+{
+  "manifest_julia_version": "1.13.1",
+  "manifest_project_hash": "3e6b230c371bf6f8ce1a3d12b6ed971c39ecae27",
+  "manifest_sha256": "5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d",
+  "packages": {
+    "VortexPasta": [
+      {
+        "git-tree-sha1": "fdaabdb846057942bbd0469eb5e48f52d86a6d87",
+        "uuid": "3d0f1e53-df37-477e-a492-0d33e6039c24",
+        "version": "0.34.19"
+      }
+    ],
+    "FFTW": [
+      {
+        "git-tree-sha1": "97f08406df914023af55ade2f843c39e99c5d969",
+        "uuid": "7a1cc6ca-52ef-59f5-83cd-3a7055c09341",
+        "version": "1.10.0"
+      }
+    ],
+    "FFTW_jll": [
+      {
+        "git-tree-sha1": "6866aec60ef98e3164cd8d6855225684207e9dff",
+        "uuid": "f5851436-0d7a-5f13-b9de-f02708fd171a",
+        "version": "3.3.12+0"
+      }
+    ],
+    "NonuniformFFTs": [
+      {
+        "git-tree-sha1": "7e75f7a99db2f21b0eb45f2621b1eef5d4c5eb8f",
+        "uuid": "cd96f58b-6017-4a02-bb9e-f4d81626177f",
+        "version": "0.9.7"
+      }
+    ],
+    "KernelAbstractions": [
+      {
+        "git-tree-sha1": "0d0172d662154a2d8e0150c265e75579029f8baf",
+        "uuid": "63c18a36-062a-441e-b654-da1e3ab1ce7c",
+        "version": "0.9.44"
+      }
+    ],
+    "HDF5": [
+      {
+        "git-tree-sha1": "26e37af34e8ccb7a8358bd8de1619c7bcb526738",
+        "uuid": "f67ccb44-e63f-5c2f-98bd-6dc0ccc4ba2f",
+        "version": "0.17.4"
+      }
+    ],
+    "StaticArrays": [
+      {
+        "git-tree-sha1": "39e70e0ab5d7f89833a62ab7c79df15d4fc417c1",
+        "uuid": "90137ffa-7385-5640-81b9-e52037218182",
+        "version": "1.9.22"
+      }
+    ],
+    "TimerOutputs": [
+      {
+        "git-tree-sha1": "2244393f04554e24b54896b430b2ab3850a2232d",
+        "uuid": "a759f4b9-e2f1-59dc-863e-4aeb61b1ea8f",
+        "version": "1.2.2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+[resolved_b_fixed_requested_checkpoint_000014]
+samples = 4096
+step = 14
+nodes = 324
+time = 0.6221048108727399
+run = "resolved_b_fixed_requested"
+
+[resolved_b_fixed_requested_checkpoint_000008]
+samples = 4096
+step = 8
+nodes = 324
+time = 0.6220448108727402
+run = "resolved_b_fixed_requested"
+
+[resolved_a_fixed_requested_checkpoint_000010]
+samples = 4096
+step = 10
+nodes = 328
+time = 0.6220648108727401
+run = "resolved_a_fixed_requested"
+
+[resolved_b_fixed_requested_checkpoint_000012]
+samples = 4096
+step = 12
+nodes = 324
+time = 0.62208481087274
+run = "resolved_b_fixed_requested"
+
+[resolved_a_fixed_requested_checkpoint_000000]
+samples = 4096
+step = 0
+nodes = 328
+time = 0.6219648108727406
+run = "resolved_a_fixed_requested"
+
+[resolved_a_fixed_requested_checkpoint_000001]
+samples = 4096
+step = 1
+nodes = 328
+time = 0.6219748108727405
+run = "resolved_a_fixed_requested"
+
+[resolved_a_fixed_requested_checkpoint_000006]
+samples = 4096
+step = 6
+nodes = 328
+time = 0.6220248108727403
+run = "resolved_a_fixed_requested"
+
+[resolved_b_fixed_requested_checkpoint_000007]
+samples = 4096
+step = 7
+nodes = 324
+time = 0.6220348108727403
+run = "resolved_b_fixed_requested"
+
+[resolved_a_fixed_requested_checkpoint_000014]
+samples = 4096
+step = 14
+nodes = 328
+time = 0.6221048108727399
+run = "resolved_a_fixed_requested"
+
+[resolved_a_fixed_requested_checkpoint_000007]
+samples = 4096
+step = 7
+nodes = 328
+time = 0.6220348108727403
+run = "resolved_a_fixed_requested"
+
+[resolved_b_fixed_requested_checkpoint_000000]
+samples = 4096
+step = 0
+nodes = 324
+time = 0.6219648108727406
+run = "resolved_b_fixed_requested"
+
+[resolved_a_fixed_requested_checkpoint_000005]
+samples = 4096
+step = 5
+nodes = 328
+time = 0.6220148108727404
+run = "resolved_a_fixed_requested"
+
+[resolved_a_fixed_requested_checkpoint_000008]
+samples = 4096
+step = 8
+nodes = 328
+time = 0.6220448108727402
+run = "resolved_a_fixed_requested"
+
+[resolved_b_fixed_requested_checkpoint_000013]
+samples = 4096
+step = 13
+nodes = 324
+time = 0.62209481087274
+run = "resolved_b_fixed_requested"
+
+[resolved_b_fixed_requested_checkpoint_000002]
+samples = 4096
+step = 2
+nodes = 324
+time = 0.6219848108727405
+run = "resolved_b_fixed_requested"
+
+[resolved_b_fixed_requested_checkpoint_000004]
+samples = 4096
+step = 4
+nodes = 324
+time = 0.6220048108727404
+run = "resolved_b_fixed_requested"
+
+[resolved_a_fixed_requested_checkpoint_000011]
+samples = 4096
+step = 11
+nodes = 328
+time = 0.6220748108727401
+run = "resolved_a_fixed_requested"
+
+[resolved_b_fixed_requested_checkpoint_000001]
+samples = 4096
+step = 1
+nodes = 324
+time = 0.6219748108727405
+run = "resolved_b_fixed_requested"
+
+[resolved_b_fixed_requested_checkpoint_000003]
+samples = 4096
+step = 3
+nodes = 324
+time = 0.6219948108727404
+run = "resolved_b_fixed_requested"
+
+[resolved_a_fixed_requested_checkpoint_000004]
+samples = 4096
+step = 4
+nodes = 328
+time = 0.6220048108727404
+run = "resolved_a_fixed_requested"
+
+[resolved_a_fixed_requested_checkpoint_000002]
+samples = 4096
+step = 2
+nodes = 328
+time = 0.6219848108727405
+run = "resolved_a_fixed_requested"
+
+[resolved_b_fixed_requested_checkpoint_000011]
+samples = 4096
+step = 11
+nodes = 324
+time = 0.6220748108727401
+run = "resolved_b_fixed_requested"
+
+[resolved_a_fixed_requested_checkpoint_000013]
+samples = 4096
+step = 13
+nodes = 328
+time = 0.62209481087274
+run = "resolved_a_fixed_requested"
+
+[resolved_b_fixed_requested_checkpoint_000010]
+samples = 4096
+step = 10
+nodes = 324
+time = 0.6220648108727401
+run = "resolved_b_fixed_requested"
+
+[resolved_b_fixed_requested_checkpoint_000009]
+samples = 4096
+step = 9
+nodes = 324
+time = 0.6220548108727402
+run = "resolved_b_fixed_requested"
+
+[resolved_a_fixed_requested_checkpoint_000015]
+samples = 4096
+step = 15
+nodes = 328
+time = 0.6221148108727399
+run = "resolved_a_fixed_requested"
+
+[resolved_b_fixed_requested_checkpoint_000006]
+samples = 4096
+step = 6
+nodes = 324
+time = 0.6220248108727403
+run = "resolved_b_fixed_requested"
+
+[resolved_b_fixed_requested_checkpoint_000005]
+samples = 4096
+step = 5
+nodes = 324
+time = 0.6220148108727404
+run = "resolved_b_fixed_requested"
+
+[resolved_a_fixed_requested_checkpoint_000003]
+samples = 4096
+step = 3
+nodes = 328
+time = 0.6219948108727404
+run = "resolved_a_fixed_requested"
+
+[resolved_a_fixed_requested_checkpoint_000012]
+samples = 4096
+step = 12
+nodes = 328
+time = 0.62208481087274
+run = "resolved_a_fixed_requested"
+
+[resolved_a_fixed_requested_checkpoint_000009]
+samples = 4096
+step = 9
+nodes = 328
+time = 0.6220548108727402
+run = "resolved_a_fixed_requested"
+
+[resolved_b_fixed_requested_checkpoint_000015]
+samples = 4096
+step = 15
+nodes = 324
+time = 0.6221148108727399
+run = "resolved_b_fixed_requested"

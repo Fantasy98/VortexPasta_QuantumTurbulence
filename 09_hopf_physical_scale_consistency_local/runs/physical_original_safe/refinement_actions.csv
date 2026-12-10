@@ -1,0 +1,2 @@
+t_before,t_after,step,phase,added,removed,polygon_length_loss,total_nodes
+0.6219648108727406,0.6221067768605779,0,insertion,12,0,-0.015266780728537384,290

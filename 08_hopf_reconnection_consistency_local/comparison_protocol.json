@@ -1,0 +1,22 @@
+{
+  "declared_before_branches": true,
+  "shared_checkpoint": "/home/yuninw/codes/simulations/vortexPasta/06_hopf_pra_target_local/runs/curvature_floor128/checkpoint_00002833.jls",
+  "initial_pair": [
+    "fast_shared",
+    "distance_shared"
+  ],
+  "initial_endpoint": 0.8,
+  "conditional_validation": "At most one midpoint-inserted representation for informative method, fixed physical settings",
+  "provisional_H_sensitivity_target": 0.02,
+  "comparison_support": "All comparisons restricted to actual shared native-time support; event-normalized shape secondary",
+  "paper_transient_window_tau": [
+    0.8,
+    1.6
+  ],
+  "paper_late_window_tau": [
+    3,
+    4
+  ],
+  "note": "Short branches may not cover paper nadir or plateau. No ranking on unequal support; no paper-selected calibration.",
+  "declared_utc": "2026-11-04T16:58:54.740946+00:00"
+}

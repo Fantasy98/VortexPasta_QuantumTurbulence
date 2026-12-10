@@ -1,0 +1,20 @@
+{
+  "shared_state": "inputs/shared_postcut.jls",
+  "source_stage": "distance_shared operation 2960 reconnected, before refinement",
+  "source_time": 0.6219648108727406,
+  "requested_end_time": 0.6419648108727406,
+  "clock_state": "new solver clock at saved geometry physical time; zero new counters, recomputed timestep, not exact continuation",
+  "physical_half_lengths": [0.004, 0.008, 0.016],
+  "primary_provisional_half_length": 0.008,
+  "cross_interval_ring_test_half_length": 0.3,
+  "operator_normal_relative_tolerance": 0.00001,
+  "operator_tangential_relative_total_tolerance": 0.00001,
+  "affected_quadrature_relative_tolerance": 0.000001,
+  "nearby_length_normal_relative_tolerance": 0.01,
+  "local_scale_screen": "h/a >= 4, maximum h*kappa <= 0.2 and maximum h*|curvature-binormal variation| <= 0.1 over neighborhood; engineering screens, not universal validity theorems",
+  "trajectory_absolute_H_history_tolerance": 0.02,
+  "geometric_sampling_target": 0.002,
+  "rationale": "Operator roundoff/quadrature sensitivity should be far below a percent of dynamics; 1 percent length sensitivity is a provisional model-accuracy screen, H target retained from assigned prompt. Length chosen by scale and velocity evidence, never paper helicity.",
+  "event_monitor": "No new reconnection during prescribed-cut isolation only; monitor nonlocal physical-arclength-excluded separation and approaching close segments; stop if an additional event is relevant.",
+  "conditional_reconnection": "Only after representation, length and short trajectory checks pass, within original budget."
+}

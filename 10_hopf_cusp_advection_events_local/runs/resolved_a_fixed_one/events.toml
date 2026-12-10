@@ -1,0 +1,63 @@
+[0]
+time = 0.6219648108727406
+
+    [[0.minima]]
+    distance_core_radii = 40.4143369706299
+    hessian_min_eigenvalue = 0.9463178391486522
+    stationarity_residual = 6.675649616427748e-15
+    parameter_b = 12.358783334483181
+    parameter_a = 5.687053977640266
+    direct_approach_dot = 0.11597476702066899
+    distance = 0.0404143369706299
+    target_insertion_shape_error = 2.6645352591003757e-15
+    tangent_cosine = -0.9938659597723192
+    guard = false
+    interpolated_approach_dot = 0.11592448887370745
+    direct_distance_rate = 2.869644183571556
+
+    [0.screen]
+    distance = 0.0404174342790662
+    approachmin = 0.035444410186561755
+    near = 2072
+    relevant = 0
+
+    [0.interpolation]
+    normal_max_over_peak = 0.0018548144964191848
+    tangent_relative_total = 3.544052344599079e-5
+    normal_relative_L2 = 0.0012756166271431096
+    normal_max_absolute = 0.05090784995562848
+    tangent_relative_L2 = 0.0005434694228681949
+    targets = 128
+    tangent_max_absolute = 0.0014163367576350066
+
+[1]
+time = 0.6219748108727405
+
+    [[1.minima]]
+    distance_core_radii = 40.44208220638909
+    hessian_min_eigenvalue = 0.9482875665978807
+    stationarity_residual = 1.984089975648473e-15
+    parameter_b = 12.358775250607184
+    parameter_a = 5.687045893764258
+    direct_approach_dot = 0.10838433276900673
+    distance = 0.04044208220638909
+    target_insertion_shape_error = 1.88411095042053e-15
+    tangent_cosine = -0.9935789624010326
+    guard = false
+    interpolated_approach_dot = 0.10841039291113962
+    direct_distance_rate = 2.6799889337024303
+
+    [1.screen]
+    distance = 0.040444913173972454
+    approachmin = 0.022658805748557602
+    near = 2058
+    relevant = 0
+
+    [1.interpolation]
+    normal_max_over_peak = 0.0018564372322912638
+    tangent_relative_total = 6.13554439888118e-5
+    normal_relative_L2 = 0.0012762592587073473
+    normal_max_absolute = 0.05097566955974382
+    tangent_relative_L2 = 0.000940650067754386
+    targets = 128
+    tangent_max_absolute = 0.0033195741051404454

@@ -1,0 +1,11 @@
+{
+  "invocations": 31,
+  "monitored_wall_seconds": 440.1684777736664,
+  "longest_seconds": 143.8965916633606,
+  "peak_rss_gib": 0.9254150390625,
+  "min_available_gib": 25.166980743408203,
+  "min_disk_gib": 19.131954193115234,
+  "last_compute_minute": 30.768619883060456,
+  "output_mib_before_final_index": 26.440707206726074,
+  "total_campaign_minutes": 31.178005278110504
+}

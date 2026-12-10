@@ -1,0 +1,40 @@
+{
+  "candidates": [
+    {
+      "threads": 4,
+      "mesh": 32,
+      "score_seconds": 0.0144509352,
+      "rule": "mean across five frozen states of 4 velocity evaluations + 1 velocity/streamfunction evaluation; every state passes all three targets"
+    },
+    {
+      "threads": 4,
+      "mesh": 48,
+      "score_seconds": 0.0176794588,
+      "rule": "mean across five frozen states of 4 velocity evaluations + 1 velocity/streamfunction evaluation; every state passes all three targets"
+    },
+    {
+      "threads": 4,
+      "mesh": 64,
+      "score_seconds": 0.0461755526,
+      "rule": "mean across five frozen states of 4 velocity evaluations + 1 velocity/streamfunction evaluation; every state passes all three targets"
+    },
+    {
+      "threads": 8,
+      "mesh": 32,
+      "score_seconds": 0.025448888399999998,
+      "rule": "mean across five frozen states of 4 velocity evaluations + 1 velocity/streamfunction evaluation; every state passes all three targets"
+    },
+    {
+      "threads": 8,
+      "mesh": 48,
+      "score_seconds": 0.0424290726,
+      "rule": "mean across five frozen states of 4 velocity evaluations + 1 velocity/streamfunction evaluation; every state passes all three targets"
+    }
+  ],
+  "selected": {
+    "threads": 4,
+    "mesh": 32,
+    "score_seconds": 0.0144509352,
+    "rule": "mean across five frozen states of 4 velocity evaluations + 1 velocity/streamfunction evaluation; every state passes all three targets"
+  }
+}

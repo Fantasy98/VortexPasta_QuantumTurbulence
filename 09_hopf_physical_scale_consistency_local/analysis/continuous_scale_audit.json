@@ -1,0 +1,58 @@
+{
+  "maximum_curvature": 47.833829733391745,
+  "sampled_maxima": {
+    "8": 46.31930376375889,
+    "16": 47.826473929055034,
+    "32": 47.826473929055034,
+    "64": 47.826473929055034
+  },
+  "max_polynomial_fit_residual": 6.245004513516506e-17,
+  "max_h_kappa": {
+    "0.004": 0.19133531893356698,
+    "0.008": 0.38267063786713396,
+    "0.016": 0.7653412757342679
+  },
+  "method": "Degree-five segment reconstructed from six exact spline evaluations; all real roots in[0,1] of derivative of squared curvature, plus endpoints. Floating polynomial-root computation, not a rigorous interval bound.",
+  "largest": [
+    {
+      "segment": 120,
+      "zeta": 0.9414898025083022,
+      "kappa_max": 47.833829733391745
+    },
+    {
+      "segment": 259,
+      "zeta": 0.9414898025050196,
+      "kappa_max": 47.833829733168024
+    },
+    {
+      "segment": 260,
+      "zeta": 0.0,
+      "kappa_max": 46.31930376375889
+    },
+    {
+      "segment": 121,
+      "zeta": 0.0,
+      "kappa_max": 46.319303763667136
+    },
+    {
+      "segment": 122,
+      "zeta": 0.1277153639356811,
+      "kappa_max": 31.35903238900052
+    },
+    {
+      "segment": 261,
+      "zeta": 0.12771536393746677,
+      "kappa_max": 31.359032388976914
+    },
+    {
+      "segment": 258,
+      "zeta": 0.6889530868490121,
+      "kappa_max": 9.946261503386292
+    },
+    {
+      "segment": 119,
+      "zeta": 0.6889530868482325,
+      "kappa_max": 9.946261503363514
+    }
+  ]
+}

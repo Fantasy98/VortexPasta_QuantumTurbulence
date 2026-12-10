@@ -1,0 +1,49 @@
+Hopf PRA-target local campaign — pinned reproduction and exact continuation
+
+Project (never resolve/update packages):
+/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases
+Julia 1.13.1, VortexPasta 0.34.19.
+Manifest SHA256 5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d.
+The launcher explicitly uses --startup-file=no --threads=4 --heap-size-hint=6G
+and --project at the pinned absolute path. Effective FFTW=4 is checked after
+planning. BLAS/OpenMP/MKL=1. No package installation is needed.
+
+This campaign's clock is immutable and includes implementation/preflight.
+All monitored compute ends by minute 50 of its 60-minute campaign. Each
+invocation is at most 1200 seconds, including compilation and output. A file
+lock prevents concurrent numerical processes. Native RSS is sampled every
+second; the Julia heap hint is NOT a resident-memory cap. Stop file/deadline
+checks preserve exact checkpoints. Current completed outputs are never reused
+as writable run directories.
+
+To reproduce the frozen case later, prepare a fresh unused sibling campaign:
+  cd /home/yuninw/codes/simulations/vortexPasta/06_hopf_pra_target_local
+  python3 prepare_campaign.py --destination ../07_hopf_pra_target_local
+  cd ../07_hopf_pra_target_local
+  ./run.sh cases/hopf_pra_candidate.toml candidate_reproduction
+Choose the next unused destination if 07 exists. Preparation starts the NEW
+clock immediately. It does not launch dynamics or change this study's clock.
+
+During that same fresh campaign, continue the checkpoint in a new segment:
+  ./run.sh cases/hopf_pra_candidate.toml candidate_continuation runs/candidate_reproduction/final.jls 3.0
+The fourth argument is the absolute requested native endpoint, not duration.
+Budget/resource guards may checkpoint early. Do not change policy to bypass a
+cost guard. Do not request t=10 in this bounded study.
+
+Any current-campaign checkpoint can similarly be resumed into a NEW segment
+before its aggregate deadline. Intermediate checkpoint files include both
+checkpoint_NNNNNNNN.jls and .vtkhdf. The .jls sidecar is authoritative for
+exact spline coefficients, knots, clock, dt/dt_prev, solver counters and the
+frozen configuration. .vtkhdf is retained for interoperability and inspection.
+The driver refuses policy changes on continuation, restores initializer-modified
+timestep fields, checks the spline and first helicity, and records resume_checks.toml.
+Reconfigured/remeshed restarts are not silently accepted as the same trajectory.
+
+Read-only derived products (does not launch a trajectory):
+  OPENBLAS_NUM_THREADS=1 python3 analyze.py
+  python3 report.py
+The report records executed invocations and selection/continuation provenance;
+logs/*_launch.json and each run's copied sources are the execution authority.
+A failed startup is preserved under its original log and never counted as a
+completed experiment. Exact example validation and frozen-field commands are
+also recorded in logs/*_launch.json.

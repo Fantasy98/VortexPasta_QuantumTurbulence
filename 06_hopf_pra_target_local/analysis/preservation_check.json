@@ -1,0 +1,15 @@
+{
+  "input_hashes.json": {
+    "checked": 3999,
+    "changed": [],
+    "missing": [],
+    "pass_all": true
+  },
+  "installed_hashes.json": {
+    "checked": 4,
+    "changed": [],
+    "missing": [],
+    "pass_all": true
+  },
+  "checked_epoch": 1793298966.2472138
+}

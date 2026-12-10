@@ -1,0 +1,4 @@
+run,segment_file,zeta_i,zeta_j,independent_distance
+fast_shared,runs/fast_shared/accepted_segments_00002963.csv,0.43312147908743676,0.433121444115033,0.0580823851870516
+distance_shared,runs/distance_shared/accepted_segments_00002960.csv,0.43089586201353025,0.4308958620162966,0.059762395089367266
+distance_inserted,runs/distance_inserted/accepted_segments_00003233.csv,0.8426896694612468,0.0,0.03342195023485903

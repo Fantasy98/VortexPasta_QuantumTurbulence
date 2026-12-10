@@ -1,0 +1,50 @@
+{
+  "fine256": {
+    "every_accepted_step": true,
+    "rows": 15752,
+    "start": "0.0",
+    "end": 1.2,
+    "status": "complete",
+    "max_nodes": 597
+  },
+  "drec06_128": {
+    "every_accepted_step": true,
+    "rows": 6429,
+    "start": "0.0",
+    "end": 1.2,
+    "status": "complete",
+    "max_nodes": 296
+  },
+  "curvature128": {
+    "every_accepted_step": true,
+    "rows": 8286,
+    "start": "0.0",
+    "end": 1.2,
+    "status": "complete",
+    "max_nodes": 314
+  },
+  "curvature_floor128": {
+    "every_accepted_step": true,
+    "rows": 10408,
+    "start": "0.0",
+    "end": 1.2,
+    "status": "complete",
+    "max_nodes": 432
+  },
+  "curvature_validate": {
+    "every_accepted_step": true,
+    "rows": 7486,
+    "start": "0.0",
+    "end": 0.8724132432438944,
+    "status": "checkpointed",
+    "max_nodes": 582
+  },
+  "candidate_continuation": {
+    "every_accepted_step": true,
+    "rows": 2568,
+    "start": "1.2",
+    "end": 1.4,
+    "status": "complete",
+    "max_nodes": 456
+  }
+}

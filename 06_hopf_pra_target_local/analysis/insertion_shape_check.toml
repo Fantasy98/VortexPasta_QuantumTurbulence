@@ -1,0 +1,21 @@
+[[1]]
+pass = 1
+removed = 0
+nodes = 288
+added = 10
+shape_error = 2.808666774861361e-15
+polygon_loss = -0.014439648653741206
+[[1]]
+pass = 2
+removed = 0
+nodes = 290
+added = 2
+shape_error = 3.011959563148489e-15
+polygon_loss = -0.0009924320236744041
+[[1]]
+pass = 3
+removed = 0
+nodes = 290
+added = 0
+shape_error = 3.011959563148489e-15
+polygon_loss = 0.0

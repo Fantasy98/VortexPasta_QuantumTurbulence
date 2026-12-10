@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "started_epoch": 1793818560.0,
+  "start_utc": "2026-11-04T18:56:00Z",
+  "start_note": "Conservative minute-rounded start covering initial assigned reading and setup; never reset.",
+  "compute_deadline_epoch": 1793821560.0,
+  "report_deadline_epoch": 1793822160.0,
+  "task": "Physical arclength local self-interaction correction and isolated post-cut pair",
+  "completion": "Bounded campaign delivered; frozen operator representation checks pass, physical-length and post-cut trajectory validation not established; no new reconnection model",
+  "ended_epoch": 1793820430.6803167,
+  "end_utc": "2026-11-04T19:27:10.680317+00:00",
+  "resources": {
+    "invocations": 31,
+    "monitored_wall_seconds": 440.1684777736664,
+    "longest_seconds": 143.8965916633606,
+    "peak_rss_gib": 0.9254150390625,
+    "min_available_gib": 25.166980743408203,
+    "min_disk_gib": 19.131954193115234,
+    "last_compute_minute": 30.768619883060456,
+    "output_mib_before_final_index": 26.440707206726074,
+    "total_campaign_minutes": 31.178005278110504
+  }
+}

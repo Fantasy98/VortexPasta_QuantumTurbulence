@@ -1,0 +1,415 @@
+[resolved_b_fixed_short]
+nodes = 324
+time = 0.6220648108727401
+targets = 512
+
+    [resolved_b_fixed_short.full]
+    normal_max_over_peak = 0.003565162544041307
+    tangent_relative_total = 0.00019932754168271546
+    normal_relative_L2 = 0.0021241310629672022
+    normal_max_absolute = 0.09577845508780265
+    tangent_relative_L2 = 0.003027567169240969
+    targets = 512
+    tangent_max_absolute = 0.00905091143129445
+
+    [resolved_b_fixed_short.half]
+    normal_max_over_peak = 0.0033512815272312754
+    tangent_relative_total = 0.00019925499746999319
+    normal_relative_L2 = 0.002124490934625152
+    normal_max_absolute = 0.09003251977360177
+    tangent_relative_L2 = 0.0030297018628512077
+    targets = 256
+    tangent_max_absolute = 0.008782488197728758
+
+    [resolved_b_fixed_short.quarter]
+    normal_max_over_peak = 0.0033512815272312754
+    tangent_relative_total = 0.00020200132603389082
+    normal_relative_L2 = 0.002155557326629027
+    normal_max_absolute = 0.09003251977360177
+    tangent_relative_L2 = 0.0030782211251801374
+    targets = 128
+    tangent_max_absolute = 0.007955174230222175
+
+[resolved_b_fixed_one]
+nodes = 324
+time = 0.6219748108727405
+targets = 512
+
+    [resolved_b_fixed_one.full]
+    normal_max_over_peak = 0.0022613764063327585
+    tangent_relative_total = 7.20416260784846e-5
+    normal_relative_L2 = 0.0014227195373524859
+    normal_max_absolute = 0.062094842486963876
+    tangent_relative_L2 = 0.0011010904449533887
+    targets = 512
+    tangent_max_absolute = 0.003502942697302408
+
+    [resolved_b_fixed_one.half]
+    normal_max_over_peak = 0.002254496618361318
+    tangent_relative_total = 7.192519515594057e-5
+    normal_relative_L2 = 0.0014225900036481014
+    normal_max_absolute = 0.061905931278182356
+    tangent_relative_L2 = 0.001100441218117979
+    targets = 256
+    tangent_max_absolute = 0.003267293790946485
+
+    [resolved_b_fixed_one.quarter]
+    normal_max_over_peak = 0.002254496618361318
+    tangent_relative_total = 7.305374158456796e-5
+    normal_relative_L2 = 0.0014250855235751637
+    normal_max_absolute = 0.061905931278182356
+    tangent_relative_L2 = 0.0011199977732857876
+    targets = 128
+    tangent_max_absolute = 0.003267293790946485
+
+[resolved_b_fixed_requested]
+nodes = 324
+time = 0.6221148108727399
+targets = 512
+
+    [resolved_b_fixed_requested.full]
+    normal_max_over_peak = 0.005913630564631216
+    tangent_relative_total = 0.0009649930021299913
+    normal_relative_L2 = 0.003131811748523922
+    normal_max_absolute = 0.15505631271131923
+    tangent_relative_L2 = 0.014567619714040187
+    targets = 512
+    tangent_max_absolute = 0.057702701911629566
+
+    [resolved_b_fixed_requested.half]
+    normal_max_over_peak = 0.005668837215484566
+    tangent_relative_total = 0.0009649942865304026
+    normal_relative_L2 = 0.0031322662956778475
+    normal_max_absolute = 0.14863779304220945
+    tangent_relative_L2 = 0.014583463199844342
+    targets = 256
+    tangent_max_absolute = 0.057702701911629566
+
+    [resolved_b_fixed_requested.quarter]
+    normal_max_over_peak = 0.005668837215484566
+    tangent_relative_total = 0.0009714411422731238
+    normal_relative_L2 = 0.0031880551394350464
+    normal_max_absolute = 0.14863779304220945
+    tangent_relative_L2 = 0.014714046648928796
+    targets = 128
+    tangent_max_absolute = 0.04823588196181595
+
+[resolved_b_native_one]
+nodes = 324
+time = 0.6219748108727405
+targets = 512
+
+    [resolved_b_native_one.full]
+    normal_max_over_peak = 0.0030032185700242264
+    tangent_relative_total = 0.00012482405285440021
+    normal_relative_L2 = 0.0021657213346078226
+    normal_max_absolute = 0.08234486655513432
+    tangent_relative_L2 = 0.0019078042461059567
+    targets = 512
+    tangent_max_absolute = 0.006872615281986835
+
+    [resolved_b_native_one.half]
+    normal_max_over_peak = 0.0030032185700242264
+    tangent_relative_total = 0.0001247314353502535
+    normal_relative_L2 = 0.002169077021754136
+    normal_max_absolute = 0.08234486655513432
+    tangent_relative_L2 = 0.0019083654610763318
+    targets = 256
+    tangent_max_absolute = 0.006822498449069615
+
+    [resolved_b_native_one.quarter]
+    normal_max_over_peak = 0.002706361512479446
+    tangent_relative_total = 0.0001259995619776636
+    normal_relative_L2 = 0.0022021201165294208
+    normal_max_absolute = 0.07420538079360428
+    tangent_relative_L2 = 0.0019315228823309643
+    targets = 128
+    tangent_max_absolute = 0.005909039702236805
+
+[resolved_a_native_one]
+nodes = 328
+time = 0.6219748108727405
+targets = 512
+
+    [resolved_a_native_one.full]
+    normal_max_over_peak = 0.0017922997396197
+    tangent_relative_total = 0.00011496415612013117
+    normal_relative_L2 = 0.001525926304864471
+    normal_max_absolute = 0.04914307005260341
+    tangent_relative_L2 = 0.0017571579845261044
+    targets = 512
+    tangent_max_absolute = 0.006982138945140343
+
+    [resolved_a_native_one.half]
+    normal_max_over_peak = 0.0017922997396197
+    tangent_relative_total = 0.00011477843445356249
+    normal_relative_L2 = 0.0015298287518149558
+    normal_max_absolute = 0.04914307005260341
+    tangent_relative_L2 = 0.0017561423208287247
+    targets = 256
+    tangent_max_absolute = 0.006943859628815673
+
+    [resolved_a_native_one.quarter]
+    normal_max_over_peak = 0.0017922997396197
+    tangent_relative_total = 0.00011601357807140834
+    normal_relative_L2 = 0.0015781260684298234
+    normal_max_absolute = 0.04914307005260341
+    tangent_relative_L2 = 0.001778505169882732
+    targets = 128
+    tangent_max_absolute = 0.005993957548982166
+
+[resolved_b_fixed_half]
+nodes = 324
+time = 0.6219748108727405
+targets = 512
+
+    [resolved_b_fixed_half.full]
+    normal_max_over_peak = 0.0022613762279874595
+    tangent_relative_total = 7.204233433551461e-5
+    normal_relative_L2 = 0.001422719374889782
+    normal_max_absolute = 0.0620948376420476
+    tangent_relative_L2 = 0.0011011012696610502
+    targets = 512
+    tangent_max_absolute = 0.0035029396591034346
+
+    [resolved_b_fixed_half.half]
+    normal_max_over_peak = 0.0022544964477302872
+    tangent_relative_total = 7.192590453373138e-5
+    normal_relative_L2 = 0.0014225898405207903
+    normal_max_absolute = 0.06190592664493224
+    tangent_relative_L2 = 0.001100452071102527
+    targets = 256
+    tangent_max_absolute = 0.0032672854398540256
+
+    [resolved_b_fixed_half.quarter]
+    normal_max_over_peak = 0.0022544964477302872
+    tangent_relative_total = 7.30544689742286e-5
+    normal_relative_L2 = 0.0014250853646225671
+    normal_max_absolute = 0.06190592664493224
+    tangent_relative_L2 = 0.0011200089246713866
+    targets = 128
+    tangent_max_absolute = 0.0032672854398540256
+
+[resolved_a_fixed_short]
+nodes = 328
+time = 0.6220648108727401
+targets = 512
+
+    [resolved_a_fixed_short.full]
+    normal_max_over_peak = 0.00354672276895232
+    tangent_relative_total = 0.00018564394831705036
+    normal_relative_L2 = 0.0019023632582380692
+    normal_max_absolute = 0.09528310312377493
+    tangent_relative_L2 = 0.00281979509407838
+    targets = 512
+    tangent_max_absolute = 0.009197188605875952
+
+    [resolved_a_fixed_short.half]
+    normal_max_over_peak = 0.0033366933905817605
+    tangent_relative_total = 0.00018528142976145936
+    normal_relative_L2 = 0.001902313177526443
+    normal_max_absolute = 0.08964064042736974
+    tangent_relative_L2 = 0.002817289390095303
+    targets = 256
+    tangent_max_absolute = 0.008955359639355827
+
+    [resolved_a_fixed_short.quarter]
+    normal_max_over_peak = 0.0033366933905817605
+    tangent_relative_total = 0.00018819531843448434
+    normal_relative_L2 = 0.0019375691973503918
+    normal_max_absolute = 0.08964064042736974
+    tangent_relative_L2 = 0.00286787747270422
+    targets = 128
+    tangent_max_absolute = 0.008060686898501522
+
+[resolved_a_fixed_requested]
+nodes = 328
+time = 0.6221148108727399
+targets = 512
+
+    [resolved_a_fixed_requested.full]
+    normal_max_over_peak = 0.0059001331273199255
+    tangent_relative_total = 0.0009596327114839688
+    normal_relative_L2 = 0.002721253093642449
+    normal_max_absolute = 0.1547027593337326
+    tangent_relative_L2 = 0.014487488861628123
+    targets = 512
+    tangent_max_absolute = 0.05821258426919296
+
+    [resolved_a_fixed_requested.half]
+    normal_max_over_peak = 0.005658646468186585
+    tangent_relative_total = 0.0009595548819646383
+    normal_relative_L2 = 0.0027214286971096293
+    normal_max_absolute = 0.1483709272031613
+    tangent_relative_L2 = 0.01450198825033669
+    targets = 256
+    tangent_max_absolute = 0.05821258426919296
+
+    [resolved_a_fixed_requested.quarter]
+    normal_max_over_peak = 0.005658646468186585
+    tangent_relative_total = 0.0009659178933590038
+    normal_relative_L2 = 0.0027875812130230275
+    normal_max_absolute = 0.1483709272031613
+    tangent_relative_L2 = 0.01463099998600508
+    targets = 128
+    tangent_max_absolute = 0.04863099371187031
+
+[resolved_a_fixed_requested_halfdt]
+nodes = 328
+time = 0.6221148108727416
+targets = 512
+
+    [resolved_a_fixed_requested_halfdt.full]
+    normal_max_over_peak = 0.005900362885944544
+    tangent_relative_total = 0.0009596787687453227
+    normal_relative_L2 = 0.002721339978227557
+    normal_max_absolute = 0.1547087596896392
+    tangent_relative_L2 = 0.01448818415259018
+    targets = 512
+    tangent_max_absolute = 0.05821551503585406
+
+    [resolved_a_fixed_requested_halfdt.half]
+    normal_max_over_peak = 0.0056588706480658595
+    tangent_relative_total = 0.0009596009436339921
+    normal_relative_L2 = 0.0027215155550911227
+    normal_max_absolute = 0.14837678226399892
+    tangent_relative_L2 = 0.014502684362186581
+    targets = 256
+    tangent_max_absolute = 0.05821551503585406
+
+    [resolved_a_fixed_requested_halfdt.quarter]
+    normal_max_over_peak = 0.0056588706480658595
+    tangent_relative_total = 0.0009659645927110979
+    normal_relative_L2 = 0.002787671195837693
+    normal_max_absolute = 0.14837678226399892
+    tangent_relative_L2 = 0.014631707314838397
+    targets = 128
+    tangent_max_absolute = 0.048633671087108185
+
+[resolved_a_fixed_half]
+nodes = 328
+time = 0.6219748108727405
+targets = 512
+
+    [resolved_a_fixed_half.full]
+    normal_max_over_peak = 0.0018564373252889501
+    tangent_relative_total = 6.106605010783622e-5
+    normal_relative_L2 = 0.0012767841178705905
+    normal_max_absolute = 0.05097567215627216
+    tangent_relative_L2 = 0.0009333403477588563
+    targets = 512
+    tangent_max_absolute = 0.003569218876346356
+
+    [resolved_a_fixed_half.half]
+    normal_max_over_peak = 0.0018564373252889501
+    tangent_relative_total = 6.062493068241964e-5
+    normal_relative_L2 = 0.0012757597338203127
+    normal_max_absolute = 0.05097567215627216
+    tangent_relative_L2 = 0.0009275506435754317
+    targets = 256
+    tangent_max_absolute = 0.0033195672801839926
+
+    [resolved_a_fixed_half.quarter]
+    normal_max_over_peak = 0.0018564373252889501
+    tangent_relative_total = 6.135602590678629e-5
+    normal_relative_L2 = 0.0012762594063228648
+    normal_max_absolute = 0.05097567215627216
+    tangent_relative_L2 = 0.0009406589889918906
+    targets = 128
+    tangent_max_absolute = 0.0033195672801839926
+
+[resolved_a_native_half]
+nodes = 328
+time = 0.6219748108727405
+targets = 512
+
+    [resolved_a_native_half.full]
+    normal_max_over_peak = 0.0017967623814933702
+    tangent_relative_total = 0.00012317368966465017
+    normal_relative_L2 = 0.0015264592319653057
+    normal_max_absolute = 0.04926537732844654
+    tangent_relative_L2 = 0.001882633880202798
+    targets = 512
+    tangent_max_absolute = 0.007510081412157123
+
+    [resolved_a_native_half.half]
+    normal_max_over_peak = 0.0017967623814933702
+    tangent_relative_total = 0.00012299960271189726
+    normal_relative_L2 = 0.0015303596176474755
+    normal_max_absolute = 0.04926537732844654
+    tangent_relative_L2 = 0.0018819266863919534
+    targets = 256
+    tangent_max_absolute = 0.007477528074104359
+
+    [resolved_a_native_half.quarter]
+    normal_max_over_peak = 0.0017967623814933702
+    tangent_relative_total = 0.00012434832238806905
+    normal_relative_L2 = 0.0015786769180099747
+    normal_max_absolute = 0.04926537732844654
+    tangent_relative_L2 = 0.0019062764527479818
+    targets = 128
+    tangent_max_absolute = 0.0064398112665351274
+
+[resolved_b_native_half]
+nodes = 324
+time = 0.6219748108727405
+targets = 512
+
+    [resolved_b_native_half.full]
+    normal_max_over_peak = 0.0030046826463166376
+    tangent_relative_total = 0.00013249512958677731
+    normal_relative_L2 = 0.002166306898468088
+    normal_max_absolute = 0.08238491806111001
+    tangent_relative_L2 = 0.0020250547706286725
+    targets = 512
+    tangent_max_absolute = 0.007383955294772999
+
+    [resolved_b_native_half.half]
+    normal_max_over_peak = 0.0030046826463166376
+    tangent_relative_total = 0.00013240810553716563
+    normal_relative_L2 = 0.0021696587656508883
+    normal_max_absolute = 0.08238491806111001
+    tangent_relative_L2 = 0.0020258232694084057
+    targets = 256
+    tangent_max_absolute = 0.007334442358204105
+
+    [resolved_b_native_half.quarter]
+    normal_max_over_peak = 0.002707913836516232
+    tangent_relative_total = 0.00013375410852767782
+    normal_relative_L2 = 0.0022027082367897547
+    normal_max_absolute = 0.07424786102166815
+    tangent_relative_L2 = 0.0020504037782120986
+    targets = 128
+    tangent_max_absolute = 0.006344809616739524
+
+[resolved_a_fixed_one]
+nodes = 328
+time = 0.6219748108727405
+targets = 512
+
+    [resolved_a_fixed_one.full]
+    normal_max_over_peak = 0.001856437231910242
+    tangent_relative_total = 6.106550375111646e-5
+    normal_relative_L2 = 0.001276783975105131
+    normal_max_absolute = 0.05097566954926865
+    tangent_relative_L2 = 0.0009333319974414037
+    targets = 512
+    tangent_max_absolute = 0.003569220006575962
+
+    [resolved_a_fixed_one.half]
+    normal_max_over_peak = 0.001856437231910242
+    tangent_relative_total = 6.062438036384384e-5
+    normal_relative_L2 = 0.0012757595913997697
+    normal_max_absolute = 0.05097566954926865
+    tangent_relative_L2 = 0.000927542224058681
+    targets = 256
+    tangent_max_absolute = 0.003319574104574527
+
+    [resolved_a_fixed_one.quarter]
+    normal_max_over_peak = 0.001856437231910242
+    tangent_relative_total = 6.135544399142647e-5
+    normal_relative_L2 = 0.0012762592584251822
+    normal_max_absolute = 0.05097566954926865
+    tangent_relative_L2 = 0.0009406500677944838
+    targets = 128
+    tangent_max_absolute = 0.003319574104574527

@@ -1,0 +1,46 @@
+{
+  "status": "Completed bounded failure diagnosis; no validated improved candidate",
+  "position_preservation_pass": true,
+  "saved_curve_representation_invariance_pass": false,
+  "event_acceptance_invariance_pass": false,
+  "source_near_diagnostic_quadrature_checks_pass": true,
+  "unchanged_restart_pass": true,
+  "trajectory_sensitivity_target": 0.02,
+  "trajectory_sensitivity_pass": false,
+  "measured_postcut_max_native_sensitivity": 0.1527617050268022,
+  "measured_postcut_max_tau_sensitivity": 0.16110542002352757,
+  "paper_window_coverage_pass": false,
+  "executed_endpoints": {
+    "fast_shared": 0.8,
+    "distance_shared": 0.8,
+    "distance_inserted": 0.8
+  },
+  "runnable_comparison": "run_comparison.sh",
+  "case_files": [
+    "cases/fast_shared.toml",
+    "cases/distance_shared.toml",
+    "cases/distance_inserted.toml"
+  ],
+  "checkpoints": {
+    "fast_shared": {
+      "file": "runs/fast_shared/final.jls",
+      "sha256": "56a51ee9c990c131e7d69b4bb7f6524de63546ccd9e6faf710b057914ac54125"
+    },
+    "distance_shared": {
+      "file": "runs/distance_shared/final.jls",
+      "sha256": "f24ff0451ced27ada738ca12735a47485f2932c673411a64632212bb1c1fb10d"
+    },
+    "distance_inserted": {
+      "file": "runs/distance_inserted/final.jls",
+      "sha256": "3d61a3c717bfa3cbf453022a096ae37ad9d7ee7502745c73dccd58253f528c72"
+    }
+  },
+  "deferred": [
+    "No extension to 1.2, 3 or 10: accuracy gate fails",
+    "No custom reconnection prescription",
+    "No fourth fast_inserted branch",
+    "No local-field-setting trajectory or matched-physical-local-length trajectory",
+    "No expensive GPE campaign or paper calibration"
+  ],
+  "reason": "Same initial physical spline, fixed physical thresholds and refinement policy, but knot insertion changes acceptance and later geometry/helicity by far more than0.02."
+}

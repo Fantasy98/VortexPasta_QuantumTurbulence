@@ -1,0 +1,14 @@
+{
+  "choice": "128 nodes per ring; halve all three active timestep/displacement caps",
+  "reason": "Spatial change in final H is about 0.194; establish temporal sensitivity at the finer spatial resolution before further refinement or threshold changes.",
+  "prediction_seconds": 446.5970786571503,
+  "measured_fine_seconds": 171.76810717582703,
+  "invocation_limit_seconds": 800,
+  "drec_unchanged": 0.08,
+  "diagnostics": "every accepted step, following demonstrated cadence aliasing in control64",
+  "deferred": [
+    "256-node trajectory",
+    "reconnection threshold sweep",
+    "t>1.2 extension"
+  ]
+}

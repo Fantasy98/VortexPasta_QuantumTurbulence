@@ -1,0 +1,11 @@
+counters_equal = true
+source = "/home/yuninw/codes/simulations/vortexPasta/06_hopf_pra_target_local/runs/curvature_floor128/checkpoint_00002833.jls"
+recomputed_dt = 0.00017093221773528412
+knots_equal = true
+time = 0.600221180439728
+step = 2833
+spline_max_difference = 0.0
+source_dt = 0.00017093221773528412
+H_difference = -4.440892098500626e-16
+dt_used = 0.00017093221773528412
+controlled_intervention = true

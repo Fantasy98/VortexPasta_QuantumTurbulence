@@ -1,0 +1,33 @@
+{
+  "source": "/home/yuninw/codes/simulations/vortexPasta/07_hopf_reconnection_consistency_local",
+  "files": [
+    "monitor.py",
+    "instrumentation.jl",
+    "run.sh",
+    "geometric.py",
+    "campaign.json",
+    "representation_geometry.py",
+    "dynamics.jl",
+    "representation.jl",
+    "comparison_protocol.json",
+    "geometry_checks.py",
+    "common.jl",
+    "refinement.jl"
+  ],
+  "reused_results": [
+    "/home/yuninw/codes/simulations/vortexPasta/07_hopf_reconnection_consistency_local/analysis/representation.csv",
+    "/home/yuninw/codes/simulations/vortexPasta/07_hopf_reconnection_consistency_local/analysis/field_setting_sensitivity.csv",
+    "/home/yuninw/codes/simulations/vortexPasta/07_hopf_reconnection_consistency_local/analysis/representation_geometry.json"
+  ],
+  "old_campaign_status": {
+    "start_epoch": 1793810954.0,
+    "start_utc": "2026-11-04T16:49:14Z",
+    "compute_deadline_epoch": 1793813954.0,
+    "heavy_deadline_epoch": 1793813954.0,
+    "deadline_epoch": 1793814554.0,
+    "status": "stopped_by_user",
+    "stopped_epoch": 1793811320.2042572,
+    "stop_reason": "User requested stop; no further experiments authorized in this turn"
+  },
+  "input_count": 5597
+}

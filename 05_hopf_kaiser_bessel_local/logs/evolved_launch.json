@@ -1,0 +1,20 @@
+{
+  "command": [
+    "julia",
+    "--startup-file=no",
+    "--threads=4",
+    "--heap-size-hint=6G",
+    "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+    "benchmark.jl",
+    "runs/control64/operation_00000996_refined.jls",
+    "runs/fine128/operation_00002959_refined.jls"
+  ],
+  "env": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "JULIA_NUM_THREADS": "4",
+    "STUDY_DEADLINE": "1793221176.9263577"
+  },
+  "started_epoch": 1793221016.9263577
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "label": "initial64",
+    "t": 0.0,
+    "source": "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/results/hopf_link/segments/001/curve_00000000.csv",
+    "sha256": "7174bf8816f63fa08106951ea1330a0202f244ed3dbc4e41b6160e127efe016c"
+  },
+  {
+    "label": "pre_event",
+    "t": 0.6031827648077885,
+    "source": "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/results/hopf_link/segments/001/curve_00000971.csv",
+    "sha256": "0b9b12a6f8e95f15be94d64e0074be51ecfd2895321f11492589b95f44bad6cb"
+  },
+  {
+    "label": "post_event",
+    "t": 0.616599000222098,
+    "source": "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/results/hopf_link/segments/001/curve_00000997.csv",
+    "sha256": "ee05ce30b9bc0f4e24a9ed5f2539f9bbe2acb6b85347af6c5fe9f4b04e4131af"
+  },
+  {
+    "label": "later",
+    "t": 1.2200115671531417,
+    "source": "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/results/hopf_link/segments/001/curve_00002266.csv",
+    "sha256": "4417927811c5c0623c98fd27529d8b98364a69876c109e757cfca561fab09928"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "primary_h": 0.004,
+  "requested_interval": [
+    0.6219648108727406,
+    0.6419648108727406
+  ],
+  "reason": "Smallest predeclared length is the only point passing h*kappa <=0.2 and binormal variation screen; h/a=4 is marginal. Nearby 0.008 produces 0.596% common-node normal velocity change. Pair tests consistency, not established finite-core accuracy.",
+  "baseline": "Same short interval and same prescribed cut; needed to distinguish field correction from integration and spline-representation evolution.",
+  "nearby_check": "0.008 original only, same timestep policy; isolate physical length sensitivity."
+}

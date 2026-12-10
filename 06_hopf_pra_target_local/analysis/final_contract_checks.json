@@ -1,0 +1,10 @@
+{
+  "heavy_last_end_epoch": 1793299476.0969033,
+  "heavy_end_elapsed_minutes": 49.05634441773097,
+  "heavy_deadline_met": true,
+  "all_invocations_under20min": true,
+  "fixed_case_hash_preserved": true,
+  "logical_cpus": 14,
+  "available_affinity_cpus": 14,
+  "new_output_bytes": 54423107
+}

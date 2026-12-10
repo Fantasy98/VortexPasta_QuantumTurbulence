@@ -1,0 +1,234 @@
+[resolved_b]
+operator_direct_relative = 1.2359157345239383e-11
+shape_errors = [2.220446049250313e-15, 5.881992598540043e-14, 1.1800880630870757e-11]
+
+    [resolved_b.diagnostics]
+    H = -1.8580369123784723
+    L = 13.366958317207454
+    E = 0.1283945387665303
+
+    [resolved_b.zero_native]
+    energy_before = 0.1283945387665303
+    tangent_at_common_node_change = 0.001242107950112582
+    length_after = 13.366953134517733
+    H_before = -1.8580369123784723
+    common_parameter_differences_not_shape_distance = [0.021427581105645313, 0.5625049073848223, 22.132338859732315]
+    H_after = -1.8580307862792
+    node_change = 0.0
+    energy_after = 0.12839450432831295
+    knot_change = 0.021352857486354182
+    length_before = 13.366958317207454
+    curvature_at_common_node_change = 0.178223989447309
+
+    [resolved_b.validation_128]
+    normal_max_over_peak = 0.0022542523051755094
+    tangent_relative_total = 4.8610060569357036e-5
+    normal_relative_L2 = 0.0014244763890916526
+    normal_max_absolute = 0.06187095169653257
+    tangent_relative_L2 = 0.0007454201855531997
+    targets = 128
+    tangent_max_absolute = 0.0014295689148269342
+
+    [[resolved_b.passes]]
+    pass = 0
+
+        [resolved_b.passes.metrics]
+        normal_max_over_peak = 0.015410169509011891
+        tangent_relative_total = 0.000658111858096973
+        normal_relative_L2 = 0.011312350604850509
+        normal_max_absolute = 0.42295259103812677
+        tangent_relative_L2 = 0.010071458879368316
+        targets = 256
+        tangent_max_absolute = 0.02090873632607045
+
+        [resolved_b.passes.mesh]
+        arc_min = 0.006516760842941174
+        below_floor = 0
+        ds_min = 0.00649080722474795
+        nodes = 314
+        kappa_arclength_max = 0.4823642777344129
+        kappa_max = 47.833826510111415
+        target_violations = 0
+        ds_max = 0.06789159323068539
+    [[resolved_b.passes]]
+    pass = 1
+
+        [resolved_b.passes.metrics]
+        normal_max_over_peak = 0.0022542523051699345
+        tangent_relative_total = 4.8957040383640136e-5
+        normal_relative_L2 = 0.0014220914861902865
+        normal_max_absolute = 0.06187095169639241
+        tangent_relative_L2 = 0.0007492173450653009
+        targets = 256
+        tangent_max_absolute = 0.0014295689144873474
+
+        [resolved_b.passes.mesh]
+        arc_min = 0.006516760842941174
+        below_floor = 0
+        ds_min = 0.00649080722474795
+        nodes = 324
+        kappa_arclength_max = 0.44806391736955997
+        kappa_max = 47.833826510111415
+        target_violations = 0
+        ds_max = 0.06789159323068539
+
+    [resolved_b.zero_fixed]
+    energy_before = 0.1283945387665303
+    tangent_at_common_node_change = 4.35065099296491e-13
+    length_after = 13.366958317207454
+    H_before = -1.8580369123784723
+    common_parameter_differences_not_shape_distance = [3.688882027804963e-15, 4.420304960767697e-13, 1.2110599498938314e-10]
+    H_after = -1.858036912378478
+    node_change = 0.0
+    energy_after = 0.12839453876653023
+    knot_change = 0.0
+    length_before = 13.366958317207454
+    curvature_at_common_node_change = 9.084288876692881e-11
+
+    [resolved_b.validation_512]
+    normal_max_over_peak = 0.0022630897791123504
+    tangent_relative_total = 4.913497713246191e-5
+    normal_relative_L2 = 0.0014222125216792468
+    normal_max_absolute = 0.062113507918748825
+    tangent_relative_L2 = 0.0007511725831041581
+    targets = 512
+    tangent_max_absolute = 0.0014295689148269342
+
+    [resolved_b.validation_256]
+    normal_max_over_peak = 0.0022542523051755094
+    tangent_relative_total = 4.895704037967885e-5
+    normal_relative_L2 = 0.0014220914860879027
+    normal_max_absolute = 0.06187095169653257
+    tangent_relative_L2 = 0.000749217345004349
+    targets = 256
+    tangent_max_absolute = 0.0014295689148269342
+
+    [resolved_b.mesh]
+    arc_min = 0.006516760842941174
+    below_floor = 0
+    ds_min = 0.00649080722474795
+    nodes = 324
+    kappa_arclength_max = 0.44806391736955997
+    kappa_max = 47.833826510111415
+    target_violations = 0
+    ds_max = 0.06789159323068539
+
+[resolved_a]
+operator_direct_relative = 1.2287811511183915e-11
+shape_errors = [2.8435583831733384e-15, 9.122701330883294e-14, 1.2534598689843269e-11]
+
+    [resolved_a.diagnostics]
+    H = -1.858042366897049
+    L = 13.36695831720745
+    E = 0.12839429034248068
+
+    [resolved_a.zero_native]
+    energy_before = 0.12839429034248068
+    tangent_at_common_node_change = 0.0006048885998939574
+    length_after = 13.36695707079128
+    H_before = -1.858042366897049
+    common_parameter_differences_not_shape_distance = [0.02167119532845255, 0.5690142509385187, 22.263811846828204]
+    H_after = -1.8580945784433784
+    node_change = 0.0
+    energy_after = 0.12839430132572874
+    knot_change = 0.021666013538540696
+    length_before = 13.36695831720745
+    curvature_at_common_node_change = 0.09510455295031761
+
+    [resolved_a.validation_128]
+    normal_max_over_peak = 0.0018548144967220606
+    tangent_relative_total = 3.544052344486101e-5
+    normal_relative_L2 = 0.0012756166274439857
+    normal_max_absolute = 0.05090784996393035
+    tangent_relative_L2 = 0.0005434694228507851
+    targets = 128
+    tangent_max_absolute = 0.0014163367575662743
+
+    [[resolved_a.passes]]
+    pass = 0
+
+        [resolved_a.passes.metrics]
+        normal_max_over_peak = 0.02710466471428589
+        tangent_relative_total = 0.004032881636323103
+        normal_relative_L2 = 0.027333519350054392
+        normal_max_absolute = 0.7439235605697098
+        tangent_relative_L2 = 0.061717474113043284
+        targets = 256
+        tangent_max_absolute = 0.16170286651569435
+
+        [resolved_a.passes.mesh]
+        arc_min = 0.00651676084294105
+        below_floor = 0
+        ds_min = 0.006490807224747599
+        nodes = 302
+        kappa_arclength_max = 0.48236427773437934
+        kappa_max = 47.83382651011595
+        target_violations = 0
+        ds_max = 0.06789159323068539
+    [[resolved_a.passes]]
+    pass = 1
+
+        [resolved_a.passes.metrics]
+        normal_max_over_peak = 0.0018548144967950255
+        tangent_relative_total = 3.694078635553323e-5
+        normal_relative_L2 = 0.0012753811382957363
+        normal_max_absolute = 0.05090784996594353
+        tangent_relative_L2 = 0.0005653257970872987
+        targets = 256
+        tangent_max_absolute = 0.001709590636897938
+
+        [resolved_a.passes.mesh]
+        arc_min = 0.006516760842941047
+        below_floor = 0
+        ds_min = 0.006490807224747599
+        nodes = 328
+        kappa_arclength_max = 0.4442423674267399
+        kappa_max = 47.83382651011606
+        target_violations = 0
+        ds_max = 0.06789159323068539
+
+    [resolved_a.zero_fixed]
+    energy_before = 0.12839429034248068
+    tangent_at_common_node_change = 3.26929049307939e-13
+    length_after = 13.36695831720745
+    H_before = -1.858042366897049
+    common_parameter_differences_not_shape_distance = [3.794299872214038e-15, 4.4829832422781015e-13, 1.4590370400517753e-10]
+    H_after = -1.8580423668970567
+    node_change = 0.0
+    energy_after = 0.12839429034248057
+    knot_change = 0.0
+    length_before = 13.36695831720745
+    curvature_at_common_node_change = 8.631317882645817e-11
+
+    [resolved_a.validation_512]
+    normal_max_over_peak = 0.0018548144967220606
+    tangent_relative_total = 3.759354945157754e-5
+    normal_relative_L2 = 0.0012764361614652166
+    normal_max_absolute = 0.05090784996393035
+    tangent_relative_L2 = 0.0005747279290161297
+    targets = 512
+    tangent_max_absolute = 0.0017095906367989647
+
+    [resolved_a.validation_256]
+    normal_max_over_peak = 0.0018548144967220606
+    tangent_relative_total = 3.6940786353347e-5
+    normal_relative_L2 = 0.0012753811382673222
+    normal_max_absolute = 0.05090784996393035
+    tangent_relative_L2 = 0.0005653257970535925
+    targets = 256
+    tangent_max_absolute = 0.0017095906367989647
+
+    [resolved_a.mesh]
+    arc_min = 0.006516760842941047
+    below_floor = 0
+    ds_min = 0.006490807224747599
+    nodes = 328
+    kappa_arclength_max = 0.4442423674267399
+    kappa_max = 47.83382651011606
+    target_violations = 0
+    ds_max = 0.06789159323068539
+
+[reference]
+wall_seconds = 0.787490873
+nodes = 790
+shape_error = [7.17448075233818e-15, 4.038787044423082e-13, 2.8552596410250295e-10]

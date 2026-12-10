@@ -1,0 +1,10 @@
+{
+  "at_time": 0.893278,
+  "nodes": 410.0,
+  "recent_seconds_per_native_time": 477.18982661270155,
+  "recent_seconds_per_step": 0.03819999999999999,
+  "remaining_to_1p2_margin1p5": 219.54692699745152,
+  "continuation_1p2_to_3_margin1p5": 1288.4125318542942,
+  "heavy_seconds_remaining": 878.7634918689728,
+  "note": "Measured cycles include diagnostics/output/audits, using latest500-step log interval. Future stiffness is unknown."
+}

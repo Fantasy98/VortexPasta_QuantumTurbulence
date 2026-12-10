@@ -1,0 +1,499 @@
+[half_29]
+inserted_nodes = 354
+curvature_error = 5.795186552859377e-11
+distance = 0.04062692176930854
+inserted_minimum_shift = 4.440892098500626e-16
+saved_minimum_shift = 0.0
+nodes = 328
+time = 0.6221098108727415
+stats_contents = """SimulationStats:\n - reconnection_count        = 0\n - reconnection_length_loss  = 0.0\n - reconnection_passes       = 0\n - filaments_removed_count   = 0\n - filaments_removed_length  = 0.0\n - refinement_length_loss    = 0.0"""
+same_parameter_geometry_errors = [2.737549743767154e-15, 1.8975495338270716e-13, 6.17465980133679e-11]
+step = 29
+minimum_parameters = [5.6868848560777865, 12.358614212920713]
+time_contents = """TimeInfo:\n - nstep     = 29\n - t         = 0.6221098108727415\n - dt        = 1.0e-5\n - dt_prev   = 5.0e-6\n - nrejected = 0"""
+elapsed = 0.00014500000000094992
+
+    [half_29.inserted_initialization]
+    restored_errors = [0.0, 0.0, 0.0]
+    note = "Frozen geometry only; no time integration. Corrected field recomputed after restore."
+    initializer_parameter_errors = [3.688882027804963e-15, 1.0256433969760886e-12, 5.715922501519123e-10]
+    actual_chord_kelvin_bound = -3.895104884089799e-6
+    native_restrictions = [1.8266017420347446e-5, 0.001, -6.676383302378459e-6]
+
+    [half_29.source_configuration]
+    ceiling = 0.0687154398641544
+    fftw_runtime_version = "3.3.11"
+    initial_native_bounds = [1.779937074467136e-5, 0.001, 7.463012989458305e-5]
+    fftw_threads = 4
+    name = "resolved_a_fixed_requested_halfdt"
+    h = 0.004
+    policy = "fixed"
+    initialization_shape_errors = [3.794299872214038e-15, 4.4829832422781015e-13, 1.4590370400517753e-10]
+    initial_allowable_dt = 1.779937074467136e-5
+    coarsening = false
+    topology = "NoReconnections, encounter stop"
+    manifest_sha256 = "5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d"
+    floor = 0.004
+    julia_threads = 4
+    fftw_version = "3.3.11"
+    package_source = "/home/yuninw/.julia/packages/VortexPasta/3Josz/src/VortexPasta.jl"
+    step_cap = 5.0e-6
+    refinement = "none, frozen mesh"
+    a = 0.001
+    VortexPasta = "0.34.19"
+    restored_shape_errors = [0.0, 0.0, 0.0]
+    project = "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/Project.toml"
+    initial_actual_chord_kelvin_bound = 0.0003024666160702981
+    blas_threads = 1
+    duration = 0.02
+    fftw_provider = "fftw"
+    fftw_thread_policy = "blocked CPU NUFFT planning sets FFTW threads to Julia worker count"
+    julia = "1.13.1"
+    representation = "resolved_a"
+    displacement_cap = 0.0006
+
+    [half_29.saved_initialization]
+    restored_errors = [0.0, 0.0, 0.0]
+    note = "Frozen geometry only; no time integration. Corrected field recomputed after restore."
+    initializer_parameter_errors = [0.0, 0.0, 0.0]
+    actual_chord_kelvin_bound = 0.00026712170224193045
+    native_restrictions = [1.839536038206306e-5, 0.001, 7.463012989458305e-5]
+
+[b_15]
+same_parameter_geometry_errors = [2.8435583831733384e-15, 1.9645788555506328e-13, 8.370957919436224e-11]
+step = 15
+inserted_nodes = 348
+minimum_parameters = [5.686876106825678, 12.358605463668606]
+curvature_error = 5.2931881100448663e-11
+distance = 0.040626476587268937
+inserted_minimum_shift = 4.440892098500626e-16
+saved_minimum_shift = 0.0
+nodes = 324
+time_contents = """TimeInfo:\n - nstep     = 15\n - t         = 0.6221148108727399\n - dt        = 1.843432295206502e-5\n - dt_prev   = 1.0e-5\n - nrejected = 0"""
+time = 0.6221148108727399
+stats_contents = """SimulationStats:\n - reconnection_count        = 0\n - reconnection_length_loss  = 0.0\n - reconnection_passes       = 0\n - filaments_removed_count   = 0\n - filaments_removed_length  = 0.0\n - refinement_length_loss    = 0.0"""
+elapsed = 0.00014999999999931735
+
+    [b_15.source_configuration]
+    ceiling = 0.0687154398641544
+    fftw_runtime_version = "3.3.11"
+    initial_native_bounds = [1.7799370744674415e-5, 0.001, 7.463012989458305e-5]
+    fftw_threads = 4
+    name = "resolved_b_fixed_requested"
+    h = 0.004
+    policy = "fixed"
+    initialization_shape_errors = [3.688882027804963e-15, 4.420304960767697e-13, 1.2110599498938314e-10]
+    initial_allowable_dt = 1.7799370744674415e-5
+    coarsening = false
+    topology = "NoReconnections, encounter stop"
+    manifest_sha256 = "5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d"
+    floor = 0.004
+    julia_threads = 4
+    fftw_version = "3.3.11"
+    package_source = "/home/yuninw/.julia/packages/VortexPasta/3Josz/src/VortexPasta.jl"
+    step_cap = 1.0e-5
+    refinement = "none, frozen mesh"
+    a = 0.001
+    VortexPasta = "0.34.19"
+    restored_shape_errors = [0.0, 0.0, 0.0]
+    project = "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/Project.toml"
+    initial_actual_chord_kelvin_bound = 0.0003024666160698428
+    blas_threads = 1
+    duration = 0.02
+    fftw_provider = "fftw"
+    fftw_thread_policy = "blocked CPU NUFFT planning sets FFTW threads to Julia worker count"
+    julia = "1.13.1"
+    representation = "resolved_b"
+    displacement_cap = 0.0006
+
+    [b_15.inserted_initialization]
+    restored_errors = [0.0, 0.0, 0.0]
+    note = "Frozen geometry only; no time integration. Corrected field recomputed after restore."
+    initializer_parameter_errors = [4.864753555590494e-15, 1.1286138083601458e-12, 6.344716498003012e-10]
+    actual_chord_kelvin_bound = -3.898723301955916e-6
+    native_restrictions = [1.831316174112112e-5, 0.001, -6.676383302378459e-6]
+
+    [b_15.saved_initialization]
+    restored_errors = [0.0, 0.0, 0.0]
+    note = "Frozen geometry only; no time integration. Corrected field recomputed after restore."
+    initializer_parameter_errors = [0.0, 0.0, 0.0]
+    actual_chord_kelvin_bound = 0.00026526835816269556
+    native_restrictions = [1.843432295206502e-5, 0.001, 7.463012989458305e-5]
+
+[b_00]
+same_parameter_geometry_errors = [2.2644195468014703e-15, 2.308560019979012e-13, 8.103801337670053e-11]
+step = 0
+inserted_nodes = 350
+minimum_parameters = [5.687053977640266, 12.358783334483181]
+curvature_error = 7.864997542128549e-11
+distance = 0.04041433697062848
+inserted_minimum_shift = 9.930136612989092e-16
+saved_minimum_shift = 0.0
+nodes = 324
+time_contents = """TimeInfo:\n - nstep     = 0\n - t         = 0.6219648108727406\n - dt        = 1.7799370744674415e-5\n - dt_prev   = 1.779937074467466e-5\n - nrejected = 0"""
+time = 0.6219648108727406
+stats_contents = """SimulationStats:\n - reconnection_count        = 0\n - reconnection_length_loss  = 0.0\n - reconnection_passes       = 0\n - filaments_removed_count   = 0\n - filaments_removed_length  = 0.0\n - refinement_length_loss    = 0.0"""
+elapsed = 0.0
+
+    [b_00.source_configuration]
+    ceiling = 0.0687154398641544
+    fftw_runtime_version = "3.3.11"
+    initial_native_bounds = [1.7799370744674415e-5, 0.001, 7.463012989458305e-5]
+    fftw_threads = 4
+    name = "resolved_b_fixed_requested"
+    h = 0.004
+    policy = "fixed"
+    initialization_shape_errors = [3.688882027804963e-15, 4.420304960767697e-13, 1.2110599498938314e-10]
+    initial_allowable_dt = 1.7799370744674415e-5
+    coarsening = false
+    topology = "NoReconnections, encounter stop"
+    manifest_sha256 = "5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d"
+    floor = 0.004
+    julia_threads = 4
+    fftw_version = "3.3.11"
+    package_source = "/home/yuninw/.julia/packages/VortexPasta/3Josz/src/VortexPasta.jl"
+    step_cap = 1.0e-5
+    refinement = "none, frozen mesh"
+    a = 0.001
+    VortexPasta = "0.34.19"
+    restored_shape_errors = [0.0, 0.0, 0.0]
+    project = "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/Project.toml"
+    initial_actual_chord_kelvin_bound = 0.0003024666160698428
+    blas_threads = 1
+    duration = 0.02
+    fftw_provider = "fftw"
+    fftw_thread_policy = "blocked CPU NUFFT planning sets FFTW threads to Julia worker count"
+    julia = "1.13.1"
+    representation = "resolved_b"
+    displacement_cap = 0.0006
+
+    [b_00.inserted_initialization]
+    restored_errors = [0.0, 0.0, 0.0]
+    note = "Frozen geometry only; no time integration. Corrected field recomputed after restore."
+    initializer_parameter_errors = [3.871479975306501e-15, 1.1246863697282696e-12, 5.813413141267505e-10]
+    actual_chord_kelvin_bound = -3.837442162767854e-6
+    native_restrictions = [1.748956148721526e-5, 0.001, -6.676383302378459e-6]
+
+    [b_00.saved_initialization]
+    restored_errors = [0.0, 0.0, 0.0]
+    note = "Frozen geometry only; no time integration. Corrected field recomputed after restore."
+    initializer_parameter_errors = [3.688882027804963e-15, 4.420304960767697e-13, 1.2110599498938314e-10]
+    actual_chord_kelvin_bound = 0.0003024666160698428
+    native_restrictions = [1.7799370744674422e-5, 0.001, 7.463012989458305e-5]
+
+[a_10]
+inserted_nodes = 354
+curvature_error = 5.517364343177178e-11
+distance = 0.040606022620134144
+inserted_minimum_shift = 8.881784197001252e-16
+saved_minimum_shift = 0.0
+nodes = 328
+time = 0.6220648108727401
+stats_contents = """SimulationStats:\n - reconnection_count        = 0\n - reconnection_length_loss  = 0.0\n - reconnection_passes       = 0\n - filaments_removed_count   = 0\n - filaments_removed_length  = 0.0\n - refinement_length_loss    = 0.0"""
+same_parameter_geometry_errors = [2.7012892057857038e-15, 2.6230456920508006e-13, 8.427719128240346e-11]
+step = 10
+minimum_parameters = [5.686952951317089, 12.358682308160015]
+time_contents = """TimeInfo:\n - nstep     = 10\n - t         = 0.6220648108727401\n - dt        = 1.8075089185768263e-5\n - dt_prev   = 1.0e-5\n - nrejected = 0"""
+elapsed = 9.99999999995449e-5
+
+    [a_10.inserted_initialization]
+    restored_errors = [0.0, 0.0, 0.0]
+    note = "Frozen geometry only; no time integration. Corrected field recomputed after restore."
+    initializer_parameter_errors = [3.607797795906347e-15, 9.179167003357813e-13, 5.015631307281452e-10]
+    actual_chord_kelvin_bound = -3.8660142939630815e-6
+    native_restrictions = [1.787048747164951e-5, 0.001, -6.676383302378459e-6]
+
+    [a_10.source_configuration]
+    ceiling = 0.0687154398641544
+    fftw_runtime_version = "3.3.11"
+    initial_native_bounds = [1.779937074467136e-5, 0.001, 7.463012989458305e-5]
+    fftw_threads = 4
+    name = "resolved_a_fixed_requested"
+    h = 0.004
+    policy = "fixed"
+    initialization_shape_errors = [3.794299872214038e-15, 4.4829832422781015e-13, 1.4590370400517753e-10]
+    initial_allowable_dt = 1.779937074467136e-5
+    coarsening = false
+    topology = "NoReconnections, encounter stop"
+    manifest_sha256 = "5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d"
+    floor = 0.004
+    julia_threads = 4
+    fftw_version = "3.3.11"
+    package_source = "/home/yuninw/.julia/packages/VortexPasta/3Josz/src/VortexPasta.jl"
+    step_cap = 1.0e-5
+    refinement = "none, frozen mesh"
+    a = 0.001
+    VortexPasta = "0.34.19"
+    restored_shape_errors = [0.0, 0.0, 0.0]
+    project = "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/Project.toml"
+    initial_actual_chord_kelvin_bound = 0.0003024666160702981
+    blas_threads = 1
+    duration = 0.02
+    fftw_provider = "fftw"
+    fftw_thread_policy = "blocked CPU NUFFT planning sets FFTW threads to Julia worker count"
+    julia = "1.13.1"
+    representation = "resolved_a"
+    displacement_cap = 0.0006
+
+    [a_10.saved_initialization]
+    restored_errors = [0.0, 0.0, 0.0]
+    note = "Frozen geometry only; no time integration. Corrected field recomputed after restore."
+    initializer_parameter_errors = [0.0, 0.0, 0.0]
+    actual_chord_kelvin_bound = 0.00028350692881858367
+    native_restrictions = [1.8075089185768263e-5, 0.001, 7.463012989458305e-5]
+
+[a_15]
+inserted_nodes = 354
+curvature_error = 6.066613877919735e-11
+distance = 0.04062653237938876
+inserted_minimum_shift = 9.930136612989092e-16
+saved_minimum_shift = 0.0
+nodes = 328
+time = 0.6221148108727399
+stats_contents = """SimulationStats:\n - reconnection_count        = 0\n - reconnection_length_loss  = 0.0\n - reconnection_passes       = 0\n - filaments_removed_count   = 0\n - filaments_removed_length  = 0.0\n - refinement_length_loss    = 0.0"""
+same_parameter_geometry_errors = [2.6645352591003757e-15, 2.0978598457401182e-13, 6.990464775287434e-11]
+step = 15
+minimum_parameters = [5.6868761686646785, 12.35860552550761]
+time_contents = """TimeInfo:\n - nstep     = 15\n - t         = 0.6221148108727399\n - dt        = 1.8434317100619698e-5\n - dt_prev   = 1.0e-5\n - nrejected = 0"""
+elapsed = 0.00014999999999931735
+
+    [a_15.inserted_initialization]
+    restored_errors = [0.0, 0.0, 0.0]
+    note = "Frozen geometry only; no time integration. Corrected field recomputed after restore."
+    initializer_parameter_errors = [5.4025784115714076e-15, 1.0891967126372114e-12, 6.975390395288883e-10]
+    actual_chord_kelvin_bound = -3.898722707286809e-6
+    native_restrictions = [1.8313117586344062e-5, 0.001, -6.676383302378459e-6]
+
+    [a_15.source_configuration]
+    ceiling = 0.0687154398641544
+    fftw_runtime_version = "3.3.11"
+    initial_native_bounds = [1.779937074467136e-5, 0.001, 7.463012989458305e-5]
+    fftw_threads = 4
+    name = "resolved_a_fixed_requested"
+    h = 0.004
+    policy = "fixed"
+    initialization_shape_errors = [3.794299872214038e-15, 4.4829832422781015e-13, 1.4590370400517753e-10]
+    initial_allowable_dt = 1.779937074467136e-5
+    coarsening = false
+    topology = "NoReconnections, encounter stop"
+    manifest_sha256 = "5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d"
+    floor = 0.004
+    julia_threads = 4
+    fftw_version = "3.3.11"
+    package_source = "/home/yuninw/.julia/packages/VortexPasta/3Josz/src/VortexPasta.jl"
+    step_cap = 1.0e-5
+    refinement = "none, frozen mesh"
+    a = 0.001
+    VortexPasta = "0.34.19"
+    restored_shape_errors = [0.0, 0.0, 0.0]
+    project = "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/Project.toml"
+    initial_actual_chord_kelvin_bound = 0.0003024666160702981
+    blas_threads = 1
+    duration = 0.02
+    fftw_provider = "fftw"
+    fftw_thread_policy = "blocked CPU NUFFT planning sets FFTW threads to Julia worker count"
+    julia = "1.13.1"
+    representation = "resolved_a"
+    displacement_cap = 0.0006
+
+    [a_15.shell]
+    scope = "Signed shell versus full local accounting, wherever h fits adjacent intervals; same approximation, no physical reference"
+    eligible_nodes = 328
+    max_streamfunction_difference = 3.3667742650885557e-9
+    max_velocity_difference = 7.216527310697871e-8
+
+    [a_15.saved_initialization]
+    restored_errors = [0.0, 0.0, 0.0]
+    note = "Frozen geometry only; no time integration. Corrected field recomputed after restore."
+    initializer_parameter_errors = [0.0, 0.0, 0.0]
+    actual_chord_kelvin_bound = 0.0002652693060032548
+    native_restrictions = [1.8434317100619698e-5, 0.001, 7.463012989458305e-5]
+
+[half_30]
+same_parameter_geometry_errors = [2.8435583831733384e-15, 2.023216902055441e-13, 7.583981986314836e-11]
+step = 30
+inserted_nodes = 354
+minimum_parameters = [5.68687616892657, 12.358605525769491]
+curvature_error = 6.154721177153988e-11
+distance = 0.040626532465645404
+inserted_minimum_shift = 1.0877919644084146e-15
+saved_minimum_shift = 0.0
+nodes = 328
+time_contents = """TimeInfo:\n - nstep     = 30\n - t         = 0.6221148108727416\n - dt        = 1.0e-5\n - dt_prev   = 5.0e-6\n - nrejected = 0"""
+time = 0.6221148108727416
+stats_contents = """SimulationStats:\n - reconnection_count        = 0\n - reconnection_length_loss  = 0.0\n - reconnection_passes       = 0\n - filaments_removed_count   = 0\n - filaments_removed_length  = 0.0\n - refinement_length_loss    = 0.0"""
+elapsed = 0.00015000000000098268
+
+    [half_30.source_configuration]
+    ceiling = 0.0687154398641544
+    fftw_runtime_version = "3.3.11"
+    initial_native_bounds = [1.779937074467136e-5, 0.001, 7.463012989458305e-5]
+    fftw_threads = 4
+    name = "resolved_a_fixed_requested_halfdt"
+    h = 0.004
+    policy = "fixed"
+    initialization_shape_errors = [3.794299872214038e-15, 4.4829832422781015e-13, 1.4590370400517753e-10]
+    initial_allowable_dt = 1.779937074467136e-5
+    coarsening = false
+    topology = "NoReconnections, encounter stop"
+    manifest_sha256 = "5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d"
+    floor = 0.004
+    julia_threads = 4
+    fftw_version = "3.3.11"
+    package_source = "/home/yuninw/.julia/packages/VortexPasta/3Josz/src/VortexPasta.jl"
+    step_cap = 5.0e-6
+    refinement = "none, frozen mesh"
+    a = 0.001
+    VortexPasta = "0.34.19"
+    restored_shape_errors = [0.0, 0.0, 0.0]
+    project = "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/Project.toml"
+    initial_actual_chord_kelvin_bound = 0.0003024666160702981
+    blas_threads = 1
+    duration = 0.02
+    fftw_provider = "fftw"
+    fftw_thread_policy = "blocked CPU NUFFT planning sets FFTW threads to Julia worker count"
+    julia = "1.13.1"
+    representation = "resolved_a"
+    displacement_cap = 0.0006
+
+    [half_30.inserted_initialization]
+    restored_errors = [0.0, 0.0, 0.0]
+    note = "Frozen geometry only; no time integration. Corrected field recomputed after restore."
+    initializer_parameter_errors = [3.820199830714189e-15, 9.600010095252325e-13, 6.072644370073826e-10]
+    actual_chord_kelvin_bound = -3.898722623583581e-6
+    native_restrictions = [1.8313119585272998e-5, 0.001, -6.676383302378459e-6]
+
+    [half_30.saved_initialization]
+    restored_errors = [0.0, 0.0, 0.0]
+    note = "Frozen geometry only; no time integration. Corrected field recomputed after restore."
+    initializer_parameter_errors = [0.0, 0.0, 0.0]
+    actual_chord_kelvin_bound = 0.0002652692495193156
+    native_restrictions = [1.843432248621817e-5, 0.001, 7.463012989458305e-5]
+
+[a_00]
+inserted_nodes = 354
+curvature_error = 5.2651216719823424e-11
+distance = 0.0404143369706299
+inserted_minimum_shift = 9.930136612989092e-16
+saved_minimum_shift = 0.0
+nodes = 328
+time = 0.6219648108727406
+stats_contents = """SimulationStats:\n - reconnection_count        = 0\n - reconnection_length_loss  = 0.0\n - reconnection_passes       = 0\n - filaments_removed_count   = 0\n - filaments_removed_length  = 0.0\n - refinement_length_loss    = 0.0"""
+same_parameter_geometry_errors = [2.3914935841127266e-15, 1.6775884347777187e-13, 6.544531053106744e-11]
+step = 0
+minimum_parameters = [5.687053977640266, 12.358783334483181]
+time_contents = """TimeInfo:\n - nstep     = 0\n - t         = 0.6219648108727406\n - dt        = 1.779937074467136e-5\n - dt_prev   = 1.7799370744678315e-5\n - nrejected = 0"""
+elapsed = 0.0
+
+    [a_00.inserted_initialization]
+    restored_errors = [0.0, 0.0, 0.0]
+    note = "Frozen geometry only; no time integration. Corrected field recomputed after restore."
+    initializer_parameter_errors = [4.463041323674983e-15, 9.888617685903395e-13, 6.393041332769216e-10]
+    actual_chord_kelvin_bound = -3.8374421627686885e-6
+    native_restrictions = [1.748956148720851e-5, 0.001, -6.676383302378459e-6]
+
+    [a_00.source_configuration]
+    ceiling = 0.0687154398641544
+    fftw_runtime_version = "3.3.11"
+    initial_native_bounds = [1.779937074467136e-5, 0.001, 7.463012989458305e-5]
+    fftw_threads = 4
+    name = "resolved_a_fixed_requested"
+    h = 0.004
+    policy = "fixed"
+    initialization_shape_errors = [3.794299872214038e-15, 4.4829832422781015e-13, 1.4590370400517753e-10]
+    initial_allowable_dt = 1.779937074467136e-5
+    coarsening = false
+    topology = "NoReconnections, encounter stop"
+    manifest_sha256 = "5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d"
+    floor = 0.004
+    julia_threads = 4
+    fftw_version = "3.3.11"
+    package_source = "/home/yuninw/.julia/packages/VortexPasta/3Josz/src/VortexPasta.jl"
+    step_cap = 1.0e-5
+    refinement = "none, frozen mesh"
+    a = 0.001
+    VortexPasta = "0.34.19"
+    restored_shape_errors = [0.0, 0.0, 0.0]
+    project = "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/Project.toml"
+    initial_actual_chord_kelvin_bound = 0.0003024666160702981
+    blas_threads = 1
+    duration = 0.02
+    fftw_provider = "fftw"
+    fftw_thread_policy = "blocked CPU NUFFT planning sets FFTW threads to Julia worker count"
+    julia = "1.13.1"
+    representation = "resolved_a"
+    displacement_cap = 0.0006
+
+    [a_00.shell]
+    scope = "Signed shell versus full local accounting, wherever h fits adjacent intervals; same approximation, no physical reference"
+    eligible_nodes = 328
+    max_streamfunction_difference = 3.3667598245156183e-9
+    max_velocity_difference = 7.797563654322019e-8
+
+    [a_00.saved_initialization]
+    restored_errors = [0.0, 0.0, 0.0]
+    note = "Frozen geometry only; no time integration. Corrected field recomputed after restore."
+    initializer_parameter_errors = [3.794299872214038e-15, 4.4829832422781015e-13, 1.4590370400517753e-10]
+    actual_chord_kelvin_bound = 0.0003024666160702981
+    native_restrictions = [1.779937074467136e-5, 0.001, 7.463012989458305e-5]
+
+[a_14]
+inserted_nodes = 354
+curvature_error = 1.0405187822470907e-10
+distance = 0.04062675499996024
+inserted_minimum_shift = 1.831026719408895e-15
+saved_minimum_shift = 0.0
+nodes = 328
+time = 0.6221048108727399
+stats_contents = """SimulationStats:\n - reconnection_count        = 0\n - reconnection_length_loss  = 0.0\n - reconnection_passes       = 0\n - filaments_removed_count   = 0\n - filaments_removed_length  = 0.0\n - refinement_length_loss    = 0.0"""
+same_parameter_geometry_errors = [2.737549743767154e-15, 1.9408706398311763e-13, 8.869310599977253e-11]
+step = 14
+minimum_parameters = [5.686893321153551, 12.358622677996483]
+time_contents = """TimeInfo:\n - nstep     = 14\n - t         = 0.6221048108727399\n - dt        = 1.835683493078786e-5\n - dt_prev   = 1.0e-5\n - nrejected = 0"""
+elapsed = 0.00013999999999936286
+
+    [a_14.inserted_initialization]
+    restored_errors = [0.0, 0.0, 0.0]
+    note = "Frozen geometry only; no time integration. Corrected field recomputed after restore."
+    initializer_parameter_errors = [3.871479975306501e-15, 9.546732387797329e-13, 6.088751953806833e-10]
+    actual_chord_kelvin_bound = -3.891555023036638e-6
+    native_restrictions = [1.8219291695665966e-5, 0.001, -6.676383302378459e-6]
+
+    [a_14.source_configuration]
+    ceiling = 0.0687154398641544
+    fftw_runtime_version = "3.3.11"
+    initial_native_bounds = [1.779937074467136e-5, 0.001, 7.463012989458305e-5]
+    fftw_threads = 4
+    name = "resolved_a_fixed_requested"
+    h = 0.004
+    policy = "fixed"
+    initialization_shape_errors = [3.794299872214038e-15, 4.4829832422781015e-13, 1.4590370400517753e-10]
+    initial_allowable_dt = 1.779937074467136e-5
+    coarsening = false
+    topology = "NoReconnections, encounter stop"
+    manifest_sha256 = "5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d"
+    floor = 0.004
+    julia_threads = 4
+    fftw_version = "3.3.11"
+    package_source = "/home/yuninw/.julia/packages/VortexPasta/3Josz/src/VortexPasta.jl"
+    step_cap = 1.0e-5
+    refinement = "none, frozen mesh"
+    a = 0.001
+    VortexPasta = "0.34.19"
+    restored_shape_errors = [0.0, 0.0, 0.0]
+    project = "/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases/Project.toml"
+    initial_actual_chord_kelvin_bound = 0.0003024666160702981
+    blas_threads = 1
+    duration = 0.02
+    fftw_provider = "fftw"
+    fftw_thread_policy = "blocked CPU NUFFT planning sets FFTW threads to Julia worker count"
+    julia = "1.13.1"
+    representation = "resolved_a"
+    displacement_cap = 0.0006
+
+    [a_14.saved_initialization]
+    restored_errors = [0.0, 0.0, 0.0]
+    note = "Frozen geometry only; no time integration. Corrected field recomputed after restore."
+    initializer_parameter_errors = [0.0, 0.0, 0.0]
+    actual_chord_kelvin_bound = 0.0002689776133735883
+    native_restrictions = [1.835683493078786e-5, 0.001, 7.463012989458305e-5]

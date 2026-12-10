@@ -1,0 +1,46 @@
+HOPF / PRA TARGET — BOUNDED LOCAL CAMPAIGN, 2026-10-29
+
+Outcome: provisional numerical candidate; NOT a paper reproduction.
+The tested refinements improve geometric control but do not reproduce the published dip/recovery. The selected policy remains spatially sensitive. No paper-informed parameter calibration was used.
+
+Runnable case: cases/hopf_pra_candidate.toml
+Launcher: ./run.sh; pinned reproduction/resume commands: REPRODUCE.txt
+Selection/freeze/checkpoints: analysis/selection.json
+Detailed evidence and assumptions: analysis/DETAILED_AUDIT.txt
+
+Executed cases (native signed H/Gamma^2):
+case                      requested t   reached t     H at reached t   status
+old_control64_dense         1.200000  1.20000000     -2.091949767 complete
+old_fine128                 1.200000  1.20000000     -2.286237782 complete
+old_halfdt128               1.200000  1.20000000     -2.285826356 complete
+fine256                     1.200000  1.20000000     -2.434735271 complete
+drec06_128                  1.200000  1.20000000     -2.286876576 complete
+curvature128                1.200000  1.20000000     -2.291882961 complete
+curvature_floor128          1.200000  1.20000000     -2.296806287 complete
+curvature_validate          1.200000  0.87241324     -2.459662259 checkpointed
+candidate_continuation      1.400000  1.40000000     -2.313849640 complete
+
+Why this candidate and what remains uncertain
+The selected 128-node case uses drec=0.06, curvature target 0.5, a 0.016 child-spacing floor and maximum spacing 1.4 times the initial spacing. Coarsening eligibility is restricted to undersized segments with a resolved merged chord. Native post-cut sampled kappa*spacing drops from 2.808 in the segment-policy control to 1.451. The floor prevents reaching 0.5 at the cut; later geometry is much better resolved. The exact integration scale falls to about 3.09 core radii, so thin-core error is still uncontrolled.
+The first curvature variant performed over 1200 coarsening operations and was rejected despite its slightly better paper RMSE. The corrected policy avoids that churn. Insertion-only frozen-state tests preserved spline shape within 3.1e-15; coarsening and native-diagnostic interpolation changes are budgeted separately in analysis/operation_budgets.json.
+Independent validation tightened the spacing ceiling from 1.4 h0 to 1.2 h0, retaining the floor and timestep controls. It changed the accepted cut from distance 0.058885 at t=0.622482 to 0.033435 at t=0.629094. Cost forced checkpointing at t0.87241324, before the requested 1.2. Measured differences reach0.209204 at equal native time and0.218455 at equal event-normalized time over tau<=1.386778. These are empirical sensitivities, not confidence intervals; no uniform uncertainty bound through1.2 or1.4 is established.
+The 256-node spatial test completed and differs from the 128 control by 0.14849749 at t=1.2, with history differences about 0.1861. The already completed half-timestep 128 control changes the endpoint by only 0.00041143. This campaign evaluates histories on the union of saved sample times: its halfdt maximum 0.036555 differs from the earlier 0.023533 evaluated only at fine128 times. Neither endpoint nor sampling-grid result establishes uniform convergence.
+
+Published comparison
+Primary paper: https://doi.org/10.1103/PhysRevA.94.043605 ; primary preprint: https://arxiv.org/abs/1602.06880 . The periodic GPE method, 256^3 knot grid and ARGLE preparation are established; exact published ring geometry, numeric core/circulation and physical clock conversion were not recovered. Local GPE parameters are not treated as paper inputs. See analysis/paper_inputs.txt.
+Native signed data are unchanged. Figures apply only a fixed sign reversal, with native t and t*=Gamma*t/R^2 separate from published time. The secondary tau=t/t_rec shape comparison uses the first accepted post-cut step, with its preceding-step bracket; the paper arrow is 4.193548 in[4.096774,4.290323]. No fitted clocks, offsets, normalization, smoothing or spike removal.
+comparison_protocol.json predates the runs: common selection tau[0,1.8], early transient[0.8,1.3], late selection[1.5,1.8]. The paper's actual nadir is1.52165+/-0.01732 at tau1.3923, outside that early transient window; full-common-window minima are also retained. The late selection window still samples paper recovery, not its final plateau.
+Selected sign-aligned trough=1.845483 at tau1.000736; late selection mean=2.298332, RMS deviation from 2=0.298379. Paper RMSE=0.386553, uncertainty envelope=[0.3609406656031143, 0.4132341970098988], on 42 common samples (of 43 in the nominal window; 176 full digitized samples). The boundary sample whose uncertainty extends outside the window is excluded consistently for every complete run. The incomplete validation is not ranked on a shorter window. Full recovery, coverage, trough, numerical and uncertainty metrics: analysis/metrics.json, candidate_comparison.csv and history_differences.json.
+Figures: analysis/separate_clocks.png/.pdf and analysis/event_normalized.png/.pdf. The GPE overlap regularization is a different observable from this VFM line integral. The transient dip and later retention mismatch are reported separately; no artificial dissipation was introduced.
+
+Frozen continuation and checks
+The case was frozen before validation/continuation. Native t=3 was unaffordable under the measured post-cut cost; t=1.4 was explicitly declared before launching. Exact continuation used a new segment directory and preserved spline coefficients/knots, clock, timestep fields, counters and model settings. First-state spline/H differences were zero. A separate five-step uninterrupted/restarted test agrees to floating-point precision.
+Continuation 1.2->1.4 completed at H/Gamma^2=-2.313849640, sign-aligned mean=2.304403. It shows no recovery toward 2 on this short interval; tau coverage ends at2.249061, short of the planned holdout through 4. See analysis/continuation_metrics.json. Native t=3 and t=10 were not run.
+All new difficult-state field checks pass velocity L2<=1e-7, absolute H difference<=1e-5 and relative energy<=1e-6 against a tighter periodic reference; reference uncertainty, diagnostic q10/q16 and separate LIA nodal/interpolated audits are retained in field_*.csv. 32^3 stays fixed in every trajectory; brief 48^3 checks use identical frozen geometry.
+Independent sum(Wr)+2sum(Lk) checks on the original splines confirm that late disagreement is not solely a diagnostic artifact. Native-minus-geometric at selected t=1.2 is about 0.00149, and at t=1.4 about 0.000640; geometric sampling uncertainty is also retained and can be larger. All checked lifts/winding/nearest-image linking tests pass. Periodic segment distances use exact constrained segment minimization and a physical pi/3 arclength exclusion. No measured LIA contribution is subtracted from the history.
+
+Resources, reproduction and provenance
+Julia 1.13.1 / VortexPasta 0.34.19, pinned project ../04_helicity_64_three_cases; manifest SHA256 5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d. Four Julia/effective FFTW threads, BLAS/OpenMP/MKL 1; one monitored numerical process at a time. Fixed R=1, L=2pi, Gamma=2.0826013772617338, a=0.001, Delta=0.615; periodic KB 32^3, quintic splines, RK4, source/near/diagnostic quadrature 10.
+Campaign through final reporting: 56.79min; heavy computation ended at minute49.06, before 50. Summed monitored process wall=39.69min; peak sampled native RSS=1.266GiB; minimum host available=22.57GiB; disk free=20.02GiB; output about51.9MiB. Every invocation stayed below 20min. Sampling/cooperative stops are not hard kernel limits.
+Four new variants ran, plus one partial independent validation and a completed short continuation. Optional drec=0.04 and custom reconnection rules were skipped. Parse-error and strict-roundoff development failures remain in logs and are not counted as experiments. No numerical loss is called sound radiation; no Kelvin cascade is inferred.
+All 3999 hashed prior input files and checked installed sources are unchanged. New source/configurations/results are isolated here. The completed campaign clock cannot be reset; prepare_campaign.py creates an unused sibling with a fresh bounded clock for later reproduction. Exact source hashes, invocation commands, checkpoints and preservation checks accompany the case.

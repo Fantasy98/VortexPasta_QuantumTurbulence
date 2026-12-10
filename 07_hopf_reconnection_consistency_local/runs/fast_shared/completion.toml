@@ -1,0 +1,12 @@
+steps = 3037
+init_compile_seconds = 5.875064862
+init_seconds = 4.361238035
+first_step_seconds = 3.019918129
+nodes = 308
+final_time = 0.6272154500068553
+reason = "resource/time stop"
+reconnections = 1
+dynamics_seconds = 15.933862209320068
+requested_final_time = 0.85
+status = "checkpointed"
+median_warm_step_seconds = 0.035381057

@@ -1,0 +1,121 @@
+{
+  "local_field_consistency": {
+    "status": "passed inherited and new spot checks",
+    "physical_local_unchanged": true,
+    "target_direct_relative": {
+      "resolved_a": 1.2287811511183915e-11,
+      "resolved_b": 1.2359157345239383e-11
+    }
+  },
+  "cusp_interpolation": {
+    "status": "passed declared engineering normal-velocity screens",
+    "initial_normal_relative_L2": {
+      "resolved_a": 0.0012764361614652166,
+      "resolved_b": 0.0014222125216792468
+    },
+    "encounter_normal_relative_L2": {
+      "resolved_a_fixed_requested": 0.002721253093642449,
+      "resolved_b_fixed_requested": 0.003131811748523922
+    },
+    "scope": "Two local exact representations; 128/256/512 target sensitivity. Not exact physical field accuracy."
+  },
+  "reconstruction": {
+    "native_status": "failed declared one-step representation shape tolerance",
+    "native_shape": 1.7126662644026315e-05,
+    "fixed_knots_status": "passed short diagnostic numerical screens; long-time parameterization management unvalidated",
+    "instrumented_native_matches_installed": true
+  },
+  "time_integration": {
+    "status": "one-step and full achieved-interval halving checks passed",
+    "exact_common_step_H_sensitivity": 1.0136978811914332e-08,
+    "endpoint_shape_sensitivity": 4.74159239577097e-10,
+    "scope": "Same fixed mesh and same requested0.02 target, both stopped at encounter"
+  },
+  "short_pilot": {
+    "status": "passed declared0.0001 engineering screens",
+    "comparison": {
+      "common_elapsed": 9.99999999995449e-05,
+      "requested_elapsed": 0.0001,
+      "complete_common_interval": true,
+      "native_H_history_max_absolute": 0.00019745477396071465,
+      "native_H_endpoint_difference": -0.00019745477396071465,
+      "geometric_H_endpoint_difference": -1.4099919193544252e-05,
+      "shape_distances_2048_4096_8192": [
+        4.367979103040253e-06,
+        4.367814639563074e-06,
+        4.3679544498379136e-06
+      ],
+      "shape_sampling_change": 1.3981027483974393e-10,
+      "note": "Endpoint shape/geometric comparison is at common time only if both achieved endpoints match; histories use common accepted-time union with linear comparison interpolation, no jump subtraction."
+    }
+  },
+  "requested_trajectory": {
+    "status": "not completed; stopped and classified approaching encounter",
+    "requested_elapsed": 0.02,
+    "achieved_elapsed": 0.00014999999999931735,
+    "coverage_fraction": 0.007499999999965867,
+    "trajectory_pass": false,
+    "common_history": {
+      "common_elapsed": 0.00014999999999931735,
+      "requested_elapsed": 0.02,
+      "common_samples": 16,
+      "max_geometric_H_difference": 2.3758124248596246e-05,
+      "max_shape_distance": 6.4902102900761e-06,
+      "max_shape_sampling_change": 2.3952698211356153e-10,
+      "max_geometric_sampling_change": 0.0001411806303945884,
+      "all_compact_checks": true,
+      "note": "Every accepted common time, including encounter endpoint. No pass claimed for the unachieved elapsed0.02 window. Interior 1024/2048/4096 samples, endpoints independently also4096/8192."
+    },
+    "native_history_max": 0.0001994067840471736
+  },
+  "encounter": {
+    "status": "persists across resolved representations and halved timestep",
+    "distance_a": 0.040626532379386994,
+    "distance_b": 0.040626476587267556,
+    "approach_a": -0.0025922154377691752,
+    "approach_b": -0.002617737993070861,
+    "detection_limit": "Independent conservative floating polynomial bounds plus stationary minima checks; not certified global all-minima or continuous-time detection."
+  },
+  "reconnection_model": {
+    "status": "installed frozen-state audit complete; no new model validated",
+    "installed_fast_accepts": 0,
+    "installed_distance_accepts": 0,
+    "actual_topology_changes": 0,
+    "physical_overlap_established": false
+  },
+  "physical_accuracy": {
+    "status": "unestablished",
+    "h_over_a": 4,
+    "notes": "Unchanged Stage09 local prototype; h curvature screen is not physical accuracy. No new finite-core model, matched paper inputs or physical clock."
+  },
+  "executed": [
+    "resolved_a_fixed_half",
+    "resolved_a_fixed_one",
+    "resolved_a_fixed_requested",
+    "resolved_a_fixed_requested_halfdt",
+    "resolved_a_fixed_short",
+    "resolved_a_native_half",
+    "resolved_a_native_one",
+    "resolved_b_fixed_half",
+    "resolved_b_fixed_one",
+    "resolved_b_fixed_requested",
+    "resolved_b_fixed_short",
+    "resolved_b_native_half",
+    "resolved_b_native_one"
+  ],
+  "deferred": [
+    "Native-policy short/long evolution after one-step shape failure",
+    "Adaptive refinement restoration: encounter arrived while fixed mesh still passed resolution screens",
+    "Physical-arclength bridge/neighborhood model construction",
+    "Nearby-h model sensitivity and finite-core validation",
+    "Full Hopf or native t1.2/3/10, GPE campaign and paper calibration"
+  ],
+  "next_experiment": "Separately assigned frozen physical-arclength reconnection-neighborhood/acceptance/construction validation on saved resolved encounter states, including same-curve knot-insertion invariance; no allocation made here.",
+  "runnable": "run_comparison.sh",
+  "preservation": {
+    "checked_files": 6354,
+    "changed": [],
+    "all_unchanged": true,
+    "physical_local_byte_identical": true
+  }
+}

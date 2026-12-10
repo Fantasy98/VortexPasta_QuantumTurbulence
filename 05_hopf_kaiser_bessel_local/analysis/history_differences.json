@@ -1,0 +1,51 @@
+{
+  "control64_vs_retained_Gaussian": {
+    "max_abs_H_difference": 0.010364337962696979,
+    "pre_0p55_max_abs": 4.395809167245801e-05,
+    "H_difference_at_common_end": -0.0001769240321012333,
+    "common_end": 1.1832325955889431,
+    "limitation": "Linear interpolation of saved diagnostic samples; oscillatory post-event histories can be undersampled. Native end values are separate."
+  },
+  "control64_dense_vs_control64": {
+    "max_abs_H_difference": 1.098676705169055e-12,
+    "pre_0p55_max_abs": 1.9761969838327786e-14,
+    "H_difference_at_common_end": -5.5067062021407764e-14,
+    "common_end": 1.2,
+    "limitation": "Linear interpolation of saved diagnostic samples; oscillatory post-event histories can be undersampled. Native end values are separate."
+  },
+  "fine128_vs_control64": {
+    "max_abs_H_difference": 0.2583238528408287,
+    "pre_0p55_max_abs": 2.5990635899919567e-05,
+    "H_difference_at_common_end": -0.19428801488732006,
+    "common_end": 1.2,
+    "limitation": "Linear interpolation of saved diagnostic samples; oscillatory post-event histories can be undersampled. Native end values are separate."
+  },
+  "halfdt128_vs_control64": {
+    "max_abs_H_difference": 0.2572486946182977,
+    "pre_0p55_max_abs": 2.4244743936918667e-06,
+    "H_difference_at_common_end": -0.19387658818993891,
+    "common_end": 1.2,
+    "limitation": "Linear interpolation of saved diagnostic samples; oscillatory post-event histories can be undersampled. Native end values are separate."
+  },
+  "control64_dense_vs_retained_Gaussian": {
+    "max_abs_H_difference": 2.259461562514886e-06,
+    "pre_0p55_max_abs": 6.122440376898908e-08,
+    "H_difference_at_common_end": 1.2578403651986036e-08,
+    "common_end": 1.1832325955889431,
+    "limitation": "Linear interpolation of saved diagnostic samples; oscillatory post-event histories can be undersampled. Native end values are separate."
+  },
+  "dense_coarse_minus_fine_at_fine_times": {
+    "max_abs_H_difference": 0.25882745625928916,
+    "pre_0p55_max_abs": 2.4239534799352924e-06,
+    "H_difference_at_common_end": 0.194288014887265,
+    "common_end": 1.2,
+    "limitation": "Linear interpolation of saved diagnostic samples; oscillatory post-event histories can be undersampled. Native end values are separate."
+  },
+  "halfdt128_vs_fine128": {
+    "max_abs_H_difference": 0.023532625748543756,
+    "pre_0p55_max_abs": 3.959364258676601e-08,
+    "H_difference_at_common_end": 0.00041142669738114535,
+    "common_end": 1.2,
+    "limitation": "Linear interpolation of saved diagnostic samples; oscillatory post-event histories can be undersampled. Native end values are separate."
+  }
+}

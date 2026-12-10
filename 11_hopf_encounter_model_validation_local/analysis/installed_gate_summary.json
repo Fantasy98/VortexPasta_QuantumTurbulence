@@ -1,0 +1,166 @@
+[
+  {
+    "state_representation": "a_00_saved",
+    "distance_accepts": 0,
+    "fast_actual_accepts": 0,
+    "fast_actual_gate_counts": {
+      "approach": 84,
+      "neighbour": 458,
+      "node_distance": 362,
+      "closer_endpoint": 88
+    },
+    "distance_gate_counts": {
+      "curved_distance": 403,
+      "length": 41
+    },
+    "closest_distance_candidate": {
+      "i": "134",
+      "j": "298",
+      "gate": "length",
+      "chord_distance": "0.040685628457376645",
+      "curved_distance": "0.04041433697063035",
+      "approach_dot": "0.11592448888095466",
+      "length_before": "0.034110254352639396",
+      "length_after": "0.08900269251110315",
+      "cos_angle": "-0.9938659597718562",
+      "installed_geometry_pass": "false"
+    }
+  },
+  {
+    "state_representation": "a_00_inserted",
+    "distance_accepts": 0,
+    "fast_actual_accepts": 0,
+    "fast_actual_gate_counts": {
+      "approach": 228,
+      "neighbour": 510,
+      "node_distance": 857,
+      "closer_endpoint": 414
+    },
+    "distance_gate_counts": {
+      "curved_distance": 908,
+      "length": 141
+    },
+    "closest_distance_candidate": {
+      "i": "141",
+      "j": "318",
+      "gate": "length",
+      "chord_distance": "0.04061912815254535",
+      "curved_distance": "0.04041433697063135",
+      "approach_dot": "0.11597357158732795",
+      "length_before": "0.017655151713858293",
+      "length_after": "0.0822739203665133",
+      "cos_angle": "-0.9938659584046603",
+      "installed_geometry_pass": "false"
+    }
+  },
+  {
+    "state_representation": "a_15_saved",
+    "distance_accepts": 0,
+    "fast_actual_accepts": 0,
+    "fast_actual_gate_counts": {
+      "approach": 111,
+      "neighbour": 458,
+      "node_distance": 360,
+      "closer_endpoint": 59
+    },
+    "distance_gate_counts": {
+      "curved_distance": 409,
+      "length": 37
+    },
+    "closest_distance_candidate": {
+      "i": "134",
+      "j": "298",
+      "gate": "length",
+      "chord_distance": "0.04095383390407427",
+      "curved_distance": "0.040626532379388",
+      "approach_dot": "-0.005435982825137762",
+      "length_before": "0.033996980463990065",
+      "length_after": "0.08922707908811346",
+      "cos_angle": "-0.988955660306144",
+      "installed_geometry_pass": "false"
+    }
+  },
+  {
+    "state_representation": "a_15_inserted",
+    "distance_accepts": 0,
+    "fast_actual_accepts": 0,
+    "fast_actual_gate_counts": {
+      "length": 1,
+      "approach": 366,
+      "neighbour": 510,
+      "node_distance": 857,
+      "closer_endpoint": 267
+    },
+    "distance_gate_counts": {
+      "curved_distance": 918,
+      "length": 131
+    },
+    "closest_distance_candidate": {
+      "i": "141",
+      "j": "318",
+      "gate": "length",
+      "chord_distance": "0.04085752502362564",
+      "curved_distance": "0.04062653237938696",
+      "approach_dot": "-0.002354983454762308",
+      "length_before": "0.01759888911295494",
+      "length_after": "0.08259300972533869",
+      "cos_angle": "-0.9889556615809284",
+      "installed_geometry_pass": "false"
+    }
+  },
+  {
+    "state_representation": "b_15_saved",
+    "distance_accepts": 0,
+    "fast_actual_accepts": 0,
+    "fast_actual_gate_counts": {
+      "approach": 87,
+      "neighbour": 450,
+      "node_distance": 314,
+      "closer_endpoint": 55
+    },
+    "distance_gate_counts": {
+      "curved_distance": 365,
+      "length": 37
+    },
+    "closest_distance_candidate": {
+      "i": "133",
+      "j": "295",
+      "gate": "length",
+      "chord_distance": "0.040953806709725905",
+      "curved_distance": "0.04062647658726761",
+      "approach_dot": "-0.0054836159189744355",
+      "length_before": "0.033996973012324884",
+      "length_after": "0.08922706774739508",
+      "cos_angle": "-0.9889573541448002",
+      "installed_geometry_pass": "false"
+    }
+  },
+  {
+    "state_representation": "b_15_inserted",
+    "distance_accepts": 0,
+    "fast_actual_accepts": 0,
+    "fast_actual_gate_counts": {
+      "length": 1,
+      "approach": 312,
+      "neighbour": 498,
+      "node_distance": 755,
+      "closer_endpoint": 255
+    },
+    "distance_gate_counts": {
+      "curved_distance": 802,
+      "length": 131
+    },
+    "closest_distance_candidate": {
+      "i": "140",
+      "j": "314",
+      "gate": "length",
+      "chord_distance": "0.04085749324085123",
+      "curved_distance": "0.040626476587267785",
+      "approach_dot": "-0.0023802367922783584",
+      "length_before": "0.017598877747205616",
+      "length_after": "0.0825929258339613",
+      "cos_angle": "-0.9889573554201705",
+      "installed_geometry_pass": "false"
+    }
+  }
+]

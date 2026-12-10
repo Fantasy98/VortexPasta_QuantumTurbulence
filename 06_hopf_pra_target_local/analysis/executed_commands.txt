@@ -1,0 +1,44 @@
+candidate_continuation_launch.json
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/hopf_pra_candidate.toml candidate_continuation runs/curvature_floor128/final.jls 1.4
+
+continuation_field_launch.json
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases checks.jl field continuation runs/candidate_continuation/curve_00012974.jls
+
+continuation_geometry_launch.json
+  python3 geometry_batch.py runs/candidate_continuation/curve_00012974_dense.csv
+
+curvature128_launch.json
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/curvature128.toml
+
+curvature_floor128_launch.json
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/curvature_floor128.toml
+
+curvature_validate_launch.json
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/curvature_validate.toml
+
+drec06_128_launch.json
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/drec06_128.toml
+
+field256_launch.json
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases checks.jl field fine256 runs/fine256/operation_00007537_advected.jls runs/fine256/operation_00007537_refined.jls runs/fine256/curve_00015751.jls
+
+fine256_launch.json
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/fine256.toml
+
+fine256_run_launch.json
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases dynamics.jl cases/fine256.toml
+
+geometric_final_launch.json
+  python3 geometry_batch.py runs/curvature_floor128/operation_00002963_advected_dense.csv runs/curvature_floor128/operation_00002963_refined_dense.csv runs/curvature_floor128/curve_00010407_dense.csv runs/curvature_validate/curve_00007485_dense.csv runs/fine256/curve_00015751_dense.csv
+
+refinement_check_launch.json
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases checks.jl refinement ../05_hopf_kaiser_bessel_local/runs/fine128/operation_00002959_refined.jls
+
+restart_check_launch.json
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases resume_check.jl runs/fine256/final.jls cases/fine256.toml
+
+restart_check_roundoff_launch.json
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases resume_check.jl runs/fine256/final.jls cases/fine256.toml
+
+selected_fields_launch.json
+  julia --startup-file=no --threads=4 --heap-size-hint=6G --project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases checks.jl field selected runs/curvature_floor128/operation_00002963_advected.jls runs/curvature_floor128/operation_00002963_reconnected.jls runs/curvature_floor128/operation_00002963_refined.jls runs/curvature_floor128/curve_00010407.jls runs/curvature_validate/operation_00003782_refined.jls

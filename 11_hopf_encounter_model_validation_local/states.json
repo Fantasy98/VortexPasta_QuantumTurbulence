@@ -1,0 +1,82 @@
+[
+  {
+    "name": "a_00",
+    "source": "/home/yuninw/codes/simulations/vortexPasta/10_hopf_cusp_advection_events_local/runs/resolved_a_fixed_requested/checkpoint_000000.jls",
+    "step": 0,
+    "expected_time": 0.6219648108727406,
+    "parameter_a": 5.687053977640266,
+    "parameter_b": 12.358783334483181,
+    "saved_D": 0.11597476702066899,
+    "sha256": "78b277343155aea6d23e97d12893f6a0ff536a9659400adb9bcae705eb4a6806"
+  },
+  {
+    "name": "a_10",
+    "source": "/home/yuninw/codes/simulations/vortexPasta/10_hopf_cusp_advection_events_local/runs/resolved_a_fixed_requested/checkpoint_000010.jls",
+    "step": 10,
+    "expected_time": 0.6220648108727401,
+    "parameter_a": 5.686952951317089,
+    "parameter_b": 12.358682308160015,
+    "saved_D": 0.03876937782245602,
+    "sha256": "f27153b1c44f348571fee4054aab1ca776c827706ace6389aad3d87c8c68182c"
+  },
+  {
+    "name": "a_14",
+    "source": "/home/yuninw/codes/simulations/vortexPasta/10_hopf_cusp_advection_events_local/runs/resolved_a_fixed_requested/checkpoint_000014.jls",
+    "step": 14,
+    "expected_time": 0.6221048108727399,
+    "parameter_a": 5.686893321153551,
+    "parameter_b": 12.358622677996483,
+    "saved_D": 0.005948435282443792,
+    "sha256": "9955d99e8afce0f12b88f19196bc0ad4f4adfad18c70912260d80c057e12fe1c"
+  },
+  {
+    "name": "a_15",
+    "source": "/home/yuninw/codes/simulations/vortexPasta/10_hopf_cusp_advection_events_local/runs/resolved_a_fixed_requested/checkpoint_000015.jls",
+    "step": 15,
+    "expected_time": 0.6221148108727399,
+    "parameter_a": 5.6868761686646785,
+    "parameter_b": 12.35860552550761,
+    "saved_D": -0.0025922154468367197,
+    "sha256": "5010c9bcc71392a75e5829cc0f70ff2c5be071b3d7c60da0e294ac9ee3319d03"
+  },
+  {
+    "name": "half_29",
+    "source": "/home/yuninw/codes/simulations/vortexPasta/10_hopf_cusp_advection_events_local/runs/resolved_a_fixed_requested_halfdt/checkpoint_000029.jls",
+    "step": 29,
+    "expected_time": 0.6221098108727415,
+    "parameter_a": 5.6868848560777865,
+    "parameter_b": 12.358614212920713,
+    "saved_D": 0.0016973966552996933,
+    "sha256": "ae7a277f62a9e93979dcf082476354be108c11a2820d4bf6e575fa11a55df2c3"
+  },
+  {
+    "name": "half_30",
+    "source": "/home/yuninw/codes/simulations/vortexPasta/10_hopf_cusp_advection_events_local/runs/resolved_a_fixed_requested_halfdt/checkpoint_000030.jls",
+    "step": 30,
+    "expected_time": 0.6221148108727416,
+    "parameter_a": 5.686876169190013,
+    "parameter_b": 12.358605526032933,
+    "saved_D": -0.0025921287048445126,
+    "sha256": "1fd1b591e3f3ecd0c33bd6a02037cbe150e7fff77a96dff4d34c80e9214edc5f"
+  },
+  {
+    "name": "b_00",
+    "source": "/home/yuninw/codes/simulations/vortexPasta/10_hopf_cusp_advection_events_local/runs/resolved_b_fixed_requested/checkpoint_000000.jls",
+    "step": 0,
+    "expected_time": 0.6219648108727406,
+    "parameter_a": 5.687053977640266,
+    "parameter_b": 12.358783334483181,
+    "saved_D": 0.11597476702128154,
+    "sha256": "91cd0266d4e45d057e30fd5aafe00c9bc8a8694b98cc028f95341eeaadb42e49"
+  },
+  {
+    "name": "b_15",
+    "source": "/home/yuninw/codes/simulations/vortexPasta/10_hopf_cusp_advection_events_local/runs/resolved_b_fixed_requested/checkpoint_000015.jls",
+    "step": 15,
+    "expected_time": 0.6221148108727399,
+    "parameter_a": 5.686876106825678,
+    "parameter_b": 12.358605463668606,
+    "saved_D": -0.0026177379926422065,
+    "sha256": "5aa0b8d037fb2a10ef0dedfe4eff13411fca5dce9e664d13215f03b0f0434683"
+  }
+]

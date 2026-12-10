@@ -1,0 +1,29 @@
+[physical_original_common]
+H_signed = -1.8583549730837237
+nodes = 290
+time = 0.6220648108727406
+
+[physical_original]
+H_signed = -1.8437006671993519
+nodes = 294
+time = 0.6227130101938924
+
+[baseline_original_common]
+H_signed = -1.8581157343105317
+nodes = 290
+time = 0.6220648108727406
+
+[physical_inserted_common]
+H_signed = -1.851571899965355
+nodes = 560
+time = 0.6220648108727406
+
+[physical_original_halfdt_common]
+H_signed = -1.8572138819349604
+nodes = 290
+time = 0.6220648108727406
+
+[baseline_inserted_common]
+H_signed = -1.8514759399985523
+nodes = 560
+time = 0.6220648108727406

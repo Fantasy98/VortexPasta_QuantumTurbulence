@@ -1,0 +1,124 @@
+STAGE 10: CUSP RECONSTRUCTION, ADVECTION AND ENCOUNTER DIAGNOSIS
+
+The completed campaign clock and outputs must be preserved. Do not reactivate
+campaign.json, overwrite runs, or run a new campaign without a separate assignment.
+The comparison is runnable in an explicitly assigned unused sibling:
+
+  python3 prepare_reproduction.py UNUSED_NUMBERED_SIBLING --start-utc ACTUAL_UTC_START
+  cd ../UNUSED_NUMBERED_SIBLING
+  bash run_comparison.sh all
+
+ACTUAL_UTC_START is the beginning of assigned reading/setup, not the first solver
+launch. The helper does not start numerical work or extend the 60-minute budget.
+It is supplied for later authorized reproduction and was not used to allocate a
+follow-up study. Retained Stage 07/08/09 clocks are never changed.
+
+Individual stages:
+  bash run_comparison.sh frozen
+  bash run_comparison.sh one
+  bash run_comparison.sh short
+  bash run_comparison.sh requested
+  bash run_comparison.sh controls
+
+The requested mode was executed directly in this campaign. It validates the
+short-pilot evidence/cost, runs the same elapsed0.02 target on the two fixed-knot
+representations, then independently checks and classifies their stopped endpoints.
+Both branches stop at elapsed0.00015 in the retained run. Exit0 means the guarded
+experiment ran; it does NOT mean the requested0.02 trajectory passed.
+All mode executes these stages sequentially; a failed gate stops the script.
+No automatic extension, threshold relaxation or shortened acceptance window.
+
+Pinned environment and physical configuration
+Julia1.13.1; VortexPasta0.34.19; project ../04_helicity_64_three_cases.
+Manifest SHA256:
+5a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d
+R=1, L=2pi, Gamma=2.0826013772617338, a=0.001, Delta=0.615.
+Periodic KaiserBesselSplitting32^3/rtol1e-8, NUFFT sigma1.5/support6,
+source/near/diagnostic Gauss-Legendre10, quintic splines, RK4.
+Stage09 physical_local.jl is copied byte-for-byte, h=0.004 fixed. Its affected
+panel quadrature and consistent streamfunction correction are unchanged.
+No package installation or installed-source edits are required or permitted.
+
+Four Julia/effective FFTW threads; BLAS/OpenMP/MKL one. monitor.py enforces a
+single-process campaign lock, <=1200s per invocation and the absolute minute50
+compute deadline. Sampled guards: RSS7.7GiB, available host RAM8GiB, free disk10GiB,
+new output1.9GiB. Julia heap hint6GiB. Child rusage peak RSS supplements sampling
+in later invocations. These are monitored/cooperative guards, not kernel limits.
+Only local CPU computation, sequentially, without subagents.
+
+Input and controlled interventions
+inputs/shared_postcut.jls is the exact Stage09 input at native
+t0=0.6219648108727406: the Stage08 distance-rule post-cut curve BEFORE refinement.
+It is a geometry snapshot, not an exact restart. init restores its exact spline
+coefficients/knots, recomputes fields and timestep restrictions, and starts new
+step/rejection counters. No independently evolved/reconnected initial curves.
+
+frozen.jl audits actual installed accepted-step zero displacement and the
+installed substep path retaining original knots. Shape is checked with nested
+physical-arclength samples and independent point-to-quintic stationary roots;
+common-parameter differences with changed knots are not geometric distances.
+Native reconstruction changes shape after insertion; fixed knots preserve it to
+roundoff. This does not validate long-time parameterization management.
+
+refine_velocity.jl starts with exact local insertion at common floor0.004 after
+floor0.008 failed. Two independent seed meshes use midpoint vs local quarter/
+three-quarter knots. One velocity-error-guided insertion pass yields328/324 nodes.
+Selection is based on geometry and direct velocity errors, never helicity.
+Training targets256; validation128/256/512 common physical-arclength targets.
+Frozen direct evaluation makes target points exact nodes by knot insertion.
+Every target cloud respects the1024-node limit. h and a are never reduced.
+
+evolve.jl retains the installed RK4 stages and rejection mechanism, corrects both
+fields, and separates node advection from accepted-step reconstruction in exact
+operation snapshots. Mesh and topology remain fixed; no insertion/coarsening.
+Maximum dt0.001, displacement cap0.0006, Kelvin factor0.25. Common test caps1e-5
+and5e-6 lie below both installed restrictions and a separately checked physical-
+chord Kelvin restriction. The installed chordal criterion uses knot increments;
+those are not silently identified with chords after exact insertion/fixed knots.
+No positive-Kelvin-period claim is used as physical core validation.
+
+Continuous minima are tracked by physical arclength neighborhoods, periodically,
+and confirmed across knot boundaries by stationarity/positive Hessian plus
+direct corrected velocity. Independent Python screens use padded Bernstein
+convex-hull boxes at4/8 subdivisions and continuous optimization. These improve
+candidate screening but do not certify global all-minima detection. The sampled
+online screen remains at8 per interval with exact/direct confirmations.
+Reconnection rules are applied only to independent frozen copies. Installed
+fast nthreads=1 is not assumed to make callbacks serial. Field threads remain4.
+
+Additional executed control and history diagnostics (same campaign clock):
+  python3 monitor.py --seconds 600 encounter_halfdt evolve.jl cases/resolved_a_fixed_requested_halfdt.toml
+  python3 monitor.py --seconds 300 history_export history_geometry.jl
+  python3 monitor.py --seconds 900 common_history_geometry python3 history_geometry.py
+  python3 monitor.py --seconds 300 timestep_control python3 timestep_control.py
+  python3 monitor.py --seconds 300 halfdt_endpoint_fields endpoint_fields.jl resolved_a_fixed_requested_halfdt
+These preserve the original requested0.02 target and unchanged guards.
+Every accepted state has checkpoint_NNNNNN.jls, including final.jls; files retain
+exact spline coefficients/knots, time/dt/rejection information, simulation stats
+and configuration. The comparison initializes from the prescribed geometry;
+it does not claim a general exact-resume implementation.
+
+Source versions and command evidence
+logs/*_launch.json and *_resources.json give exact argv, times, thread environment,
+source hashes, return codes, resource peaks and stop reasons. Complete script
+versions for every invocation are in provenance/sources_LABEL. Installed source,
+retained Julia/Python helpers, Project and Manifest are archived separately.
+provenance/prior_sha256.json and analysis/preservation_check.json verify earlier
+studies, paper inputs and installed source remained unchanged. Final hashes and
+checkpoint index are generated at finalization.
+
+Early startup errors (one parse typo, a missing helper include and an overly
+narrow inferred Dict type) were fixed before evolution. Their logs and loaded
+sources remain archived. They are not numerical failures or hidden trials.
+The first frozen outputs were reproduced after those startup fixes; no completed
+trajectory was overwritten. The native short configurations are supplied but
+were not executed after the native one-step shape criterion failed.
+
+Derived tables/plots can be regenerated without evolving curves:
+  OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python3 plots_tables.py
+Independent geometry/field recalculations are numerical work and require the
+monitor in an authorized active bounded copy. The final monitor tightens its
+shutdown grace to kill before the absolute/per-invocation deadline; that stop
+path was not exercised because no executed invocation hit a limit. Earlier
+loaded monitor versions remain archived. See REPORT.txt and decision.json
+for accepted versus achieved coverage and remaining physical/model uncertainty.

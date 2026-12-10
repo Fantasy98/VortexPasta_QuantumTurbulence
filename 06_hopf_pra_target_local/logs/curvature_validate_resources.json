@@ -1,0 +1,43 @@
+{
+  "command": [
+    "julia",
+    "--startup-file=no",
+    "--threads=4",
+    "--heap-size-hint=6G",
+    "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+    "dynamics.jl",
+    "cases/curvature_validate.toml"
+  ],
+  "env": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "JULIA_NUM_THREADS": "4",
+    "STUDY_DEADLINE": "1793299512.7162383"
+  },
+  "started_epoch": 1793298818.0749238,
+  "source_sha256": {
+    "instrumentation.jl": "44e38c0a18d42de35a0c08c91ede1a6a8e9a39bbbac94d3293b61b999c795dbe",
+    "resume_check.jl": "b1422084f94fe24168eec6948652f2805f2d97cc3c1e0fd7c9e2f6c40269379f",
+    "checks.jl": "28199b621fe428765456550dff186a2f1cefaaa496dcf8e0666ceb233a1ecf5b",
+    "dynamics.jl": "5ef4d8ce893c3b88583c9075df24236d2c04ea515ee49d0244a2724be677c18b",
+    "common.jl": "cca4b3a7df6e14bb5b6b65a7029cf5450f99f33bc7574f3adbcfc7f027849fe0",
+    "refinement.jl": "b7852918ded25e83afb14b1b53be0a9fab51d177c2ffd361791b21dad3153e8a",
+    "prepare_campaign.py": "998f9c880013f505b49c3e9ea77434a24db062d3f694a71ae43f9024762bfb64",
+    "operation_analysis.py": "7bf9dd31cbbde6f4a2a6ce40d2ad2366cb1d1ed9f130e867ca472cc867ced937",
+    "geometry_batch.py": "0afea555436d2e51cfea5f2f73caec069915ae2ad53c81b5e8050b14f8cafad5",
+    "monitor.py": "5f3dda78b7c7ba242392c3e06c685f67d87d8a7cfebf77547b94a8c5d308d57f",
+    "report.py": "5350b9642f41ca2fcc51e60915ea0c8f66569469071497231829bcbef73e6666",
+    "geometric.py": "3bb4177e4e55e806745c568de2d8c140b93f0a890d05716f35057a1680bc754f",
+    "forecast.py": "2c87b60745df9322f155241720a0eff8a89eda2d3e71a60644a0d9918480af77",
+    "geometry_checks.py": "7caa62c6c801092e0bda2eea331874e7cace992291a80b358350755c697e7d6f",
+    "analyze.py": "8ca8e184132931da4f2ec036720e0bc045216dd0eef80feccaee999625e6bc4c"
+  },
+  "returncode": 0,
+  "elapsed_seconds": 363.0914285182953,
+  "peak_rss_bytes": 1295638528,
+  "stop_reason": "",
+  "final_output_bytes": 48759017,
+  "min_host_available_bytes": 24420364288,
+  "min_disk_free_bytes": 21506482176
+}

@@ -1,0 +1,8 @@
+projected_remaining_seconds_1p5_margin = 250.44715735336996
+minimum_observed_dt = 0.00013470617786468216
+at_time = 0.6290938021389829
+available_seconds = 535.0047733783722
+mean_cycle_including_output_seconds = 0.03939563995500484
+median_step_seconds = 0.035651505
+steps = 3783
+recent_min_dt = 0.00013470635037361953

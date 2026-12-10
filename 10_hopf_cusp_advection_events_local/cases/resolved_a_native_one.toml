@@ -1,0 +1,5 @@
+name = "resolved_a_native_one"
+representation = "resolved_a"
+policy = "native"
+duration = 0.00001
+step_cap = 1e-05

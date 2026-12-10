@@ -1,0 +1,81 @@
+PHYSICAL ARCLENGTH LOCAL OPERATOR — STUDY-LOCAL PROTOTYPE
+
+The installed 0.34.19 code is archived in provenance/installed_BiotSavart.
+Its shortrange/local_integrals.jl and pointdata_impl.jl govern this derivation.
+The correction changes both velocity and streamfunction; energy below is the
+native diagnostic evaluated with the corrected streamfunction, without offsets.
+This is an asymptotic thin-core treatment, not a new resolved finite-core model or
+a proof that the discrete energy is a Hamiltonian for the corrected evolution.
+
+Notation: x=f(t_i), h is the prescribed arclength on EACH side of x, N_h is the
+connected curve from arclength -h to +h. h is NOT the core cutoff. All curves in
+this study are closed compact lifts with zero winding. Velocity kernel is
+K_v dt = f'(t) cross (x-f(t))/|x-f(t)|^3 dt; streamfunction K_psi dt =
+f'(t)/|x-f(t)| dt, using nearest periodic separations for these local terms.
+Gamma/(4 pi) multiplies both kernels. The unchanged Ewald field supplies the
+remaining periodic images and smooth periodic contribution.
+
+Let N_old comprise fraction 0.2 of the parameter intervals on each side.
+Its two arclengths are d_minus,d_plus and d=sqrt(d_minus*d_plus).
+Installed local terms are
+  L_v(d)   = Gamma/(4 pi) kappa*b log(2d/a exp(-Delta)),
+  L_psi(d) = Gamma/(2 pi) tangent log(2d/a exp(1-Delta)).
+The distinct inner cutoffs exp(Delta)*a/2 and exp(Delta-1)*a/2 are retained.
+No integration_cutoff keyword is supplied. a=0.001 and Delta=0.615 are fixed.
+
+Choose A as the union of entire knot intervals containing BOTH N_h and the two
+native adjacent intervals. It may span any number of intervals; arc_boundary
+walks full intervals then solves the integrated-speed equation within a boundary
+interval using safeguarded Newton iterations. It never clamps to adjacent nodes.
+A is only an accounting domain: the final physical region remains N_h.
+The code asserts the path length from x to either end of A is smaller than the
+retained short-range cutoff, so the complete nearest-image kernel is present.
+
+Let Q_old(A minus N_old) be exactly the native discrete contribution on A:
+the installed near quadrature on each adjacent partial interval and the installed
+source quadrature on any additional entire interval. The periodic operator has
+removed its own adjacent full-interval contribution and inserted those near
+integrals. In the extra intervals, short+long add to the complete kernel for the
+nearest image. Other-image/smooth periodic contributions must remain in place.
+
+For either field, apply
+  corrected = native + [L(h)-L(d)]
+                     - Q_old(A minus N_old) + Q_new(A minus N_h).
+Q_new integrates every exterior part of A, including partial boundary intervals.
+There is no explicit integral inside N_h. The logarithmic difference is
+log(h/d); core constants cancel ONLY in that difference. The original native
+core convention survives in the complete result. This accounting removes the
+old local approximation AND its explicit nearby quadrature; changing the
+binormal logarithm alone would not implement the same operator.
+
+Q_new uses Gauss-Legendre 10 initially. Each remaining interval is split into at
+least four panels and enough panels to make mean panel arclength <=2h. An initial
+smooth coarse-ring test with only four panels failed the 1e-6 tightening target
+at h=0.004 (relative velocity error 4.68e-6). The adaptive panel count resolves
+this integration issue without changing h or the physical model. Those initial
+results and loaded sources are retained in analysis/frozen_v1 and the first log.
+Tight checks use Gauss-Legendre 20 and at least eight panels on the affected area;
+the source/near quadratures of the retained periodic field stay at 10.
+
+Independent checks include an alternative signed-shell correction (which does
+not subtract/rebuild full adjacent intervals), changes of the auxiliary native
+fraction with h held fixed, a ring test crossing several knot intervals, a
+closed-form circular-ring local shell, tightened affected integration, and the
+unchanged Fourier contribution at shared nodes. Operator values at added quarter
+points are compared by inserting the SAME target locations into both curves.
+Interpolating the original sparse nodal velocities to new points is a DIFFERENT
+test and remains sensitive near the cusp; it is reported separately.
+
+Scope limitations: full periodic compact closed curves only; positive fixed h;
+the correction asserts a nonwrapping local domain within the Ewald cutoff.
+Quintic spline shapes, coefficients and knots are restored after initialization.
+RK4 retains the existing spline refits during advection and physical refinement
+policy. Consequently invariant instantaneous values at shared nodes do not
+guarantee invariant curves under time evolution, especially when curvature
+between nodes and the interpolated velocity are underresolved.
+
+Engineering accuracy thresholds and h set were recorded in predeclared.json
+before the tests. A small h*kappa and weak curvature-binormal variation are
+necessary screens for this local expansion; h/a=4 is only marginal separation.
+Passing these screens at a single h does not establish an accuracy plateau or
+justify every thin-core/finite-core approximation at the reconnection cusp.

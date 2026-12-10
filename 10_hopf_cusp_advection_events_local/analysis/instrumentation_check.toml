@@ -1,0 +1,9 @@
+[resolved_b]
+exact_nodes_knots_coefficients = true
+shape_derivative_errors = [0.0, 0.0, 0.0]
+test = "Actual installed accepted advection versus fixed-knot intermediate plus native refit at nonzero displacement; no evolve.jl hooks loaded"
+
+[resolved_a]
+exact_nodes_knots_coefficients = true
+shape_derivative_errors = [0.0, 0.0, 0.0]
+test = "Actual installed accepted advection versus fixed-knot intermediate plus native refit at nonzero displacement; no evolve.jl hooks loaded"

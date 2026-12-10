@@ -1,0 +1,45 @@
+{
+  "command": [
+    "julia",
+    "--startup-file=no",
+    "--threads=4",
+    "--heap-size-hint=6G",
+    "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+    "checks.jl",
+    "field",
+    "fine256",
+    "runs/fine256/operation_00007537_advected.jls",
+    "runs/fine256/operation_00007537_refined.jls",
+    "runs/fine256/curve_00015751.jls"
+  ],
+  "env": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "JULIA_NUM_THREADS": "4",
+    "STUDY_DEADLINE": "1793297791.1838064"
+  },
+  "started_epoch": 1793297631.1838064,
+  "source_sha256": {
+    "instrumentation.jl": "44e38c0a18d42de35a0c08c91ede1a6a8e9a39bbbac94d3293b61b999c795dbe",
+    "resume_check.jl": "c0383357420e215234d25092e6862544c9bb21596dca844f2bdc0695c15c09f3",
+    "checks.jl": "eba0eae462a379156c53e92ed91a228448634b3dd5d3a3c5782a02d68ea1782e",
+    "dynamics.jl": "bc4fa3126155aaab984993f1c3ac54dfc311dc4ded374fd0a0864cc37efaeb9f",
+    "common.jl": "cca4b3a7df6e14bb5b6b65a7029cf5450f99f33bc7574f3adbcfc7f027849fe0",
+    "refinement.jl": "675db26bc5c560f762e4d5816b7e0616946ba964b3baab983a850113f3307aa4",
+    "prepare_campaign.py": "998f9c880013f505b49c3e9ea77434a24db062d3f694a71ae43f9024762bfb64",
+    "geometry_batch.py": "f3d0e4813528c347dc88fc94510d40fb6ae10be1e56f60ae6010ffceeb93f6b9",
+    "monitor.py": "fee19e31b92789327d1c2262c99d767af34472d4cc0eba832dac1a579a4148e8",
+    "report.py": "70b5cb4342acb0a60dfda13cc814b9656801ca5fcbc8324c2f8e3d81eb6c3725",
+    "geometric.py": "b85824e9d1381f29877c8bd7f5d2bd602cb7e9beeb789df2a4796d18acd5de3a",
+    "geometry_checks.py": "7caa62c6c801092e0bda2eea331874e7cace992291a80b358350755c697e7d6f",
+    "analyze.py": "e6fb526f3d5ac7227f51031fbd09cb6a1d1b6d94503e0992576279a477d77365"
+  },
+  "returncode": 0,
+  "elapsed_seconds": 18.032140016555786,
+  "peak_rss_bytes": 1027153920,
+  "stop_reason": "",
+  "final_output_bytes": 15691899,
+  "min_host_available_bytes": 24622125056,
+  "min_disk_free_bytes": 21539704832
+}

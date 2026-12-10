@@ -1,0 +1,40 @@
+{
+  "baseline_inserted_common": {
+    "interpolated_minus_direct_normal_relative_at_cusp_targets": 0.07642136458171452,
+    "target_count": 32
+  },
+  "baseline_original_common": {
+    "interpolated_minus_direct_normal_relative_at_cusp_targets": 0.039413300921847645,
+    "target_count": 32
+  },
+  "physical_inserted_common": {
+    "interpolated_minus_direct_normal_relative_at_cusp_targets": 0.07203716890985974,
+    "target_count": 32
+  },
+  "physical_original_common": {
+    "interpolated_minus_direct_normal_relative_at_cusp_targets": 0.037563893990350476,
+    "target_count": 32
+  },
+  "physical_original_halfdt_common": {
+    "interpolated_minus_direct_normal_relative_at_cusp_targets": 0.07120600969644257,
+    "target_count": 32
+  },
+  "physical": {
+    "direct_normal_relative_between_different_final_curves": 0.08539431478789095,
+    "tangent_difference_relative_total": 0.035201153772693006,
+    "max_normal_difference": 2.326785555516455,
+    "note": "32 corresponding physical arclength fractions around initial cusp intervals. Each field recomputed after exact insertion of target locations; physical curves differ after evolution."
+  },
+  "baseline": {
+    "direct_normal_relative_between_different_final_curves": 0.08401926744381777,
+    "tangent_difference_relative_total": 0.03525482336601959,
+    "max_normal_difference": 2.3497086648193313,
+    "note": "32 corresponding physical arclength fractions around initial cusp intervals. Each field recomputed after exact insertion of target locations; physical curves differ after evolution."
+  },
+  "timestep": {
+    "direct_normal_relative_between_different_final_curves": 0.04016775455950997,
+    "tangent_difference_relative_total": 0.009833401633027714,
+    "max_normal_difference": 1.3028934305546633,
+    "note": "32 corresponding physical arclength fractions around initial cusp intervals. Each field recomputed after exact insertion of target locations; physical curves differ after evolution."
+  }
+}

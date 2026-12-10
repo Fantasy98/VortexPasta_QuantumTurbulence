@@ -1,0 +1,368 @@
+HOPF CUSP ADVECTION AND EVENTS — STAGE 10, 2026-11-04
+
+The cusp can be advanced consistently over a short diagnostic interval after
+local geometry/velocity refinement and with fixed-knot accepted-step updates.
+The approaching encounter survives that numerical improvement. It prevents
+completion of the requested elapsed0.02 isolation: both resolved branches stop
+at elapsed0.00015, native t=0.62211481087274, at separation approximately0.0406265.
+This is about40.63 core radii. It is an approaching geometric minimum, not core
+overlap, an accepted installed reconnection, or a validated GPE prediction.
+
+The strongest implementation result is the combination of measured errors:
+  * Cusp normal-velocity interpolation error falls below0.15% on two distinct
+    exact representations, using328 and324 nodes and512 independent target
+    evaluations of the retained corrected field.
+  * Accepted-step knot recomputation/refitting causes nonzero geometric motion
+    even with zero node displacement. On these resolved meshes the change is
+    1.27e-5 and1.72e-5; fixed knots preserve shape to roundoff.
+  * The fixed-knot pair reaches the predeclared elapsed0.0001 pilot with endpoint
+    shape difference4.37e-6 and native helicity history sensitivity1.97e-4.
+  * The same pair stops at the same approaching encounter after15 steps with
+    dt1e-5. Halving dt preserves the encounter and its direct approach sign.
+
+Main deliverables: run_comparison.sh, REPRODUCE.txt, analysis/decision.json,
+analysis/coverage.csv, operation_accounting.csv, geometric_history.csv, plots,
+complete configurations, exact checkpoints, and archived loaded sources.
+The requested comparison launcher itself was executed. Its guard stop is a
+successful diagnosis, not a pass for the unachieved0.02 trajectory.
+
+Scope and retained distinctions
+The assigned campaign starts conservatively at2026-11-04T20:01:00Z, rounded down
+to include reading/setup. Computation is bounded by minute50 and all reporting
+by minute60. Only this new sibling is written. Stage07 stays stopped; Stages08
+and09 stay complete. No clocks, previous results or installed packages are reset.
+The prompt, Stage09 report/derivation/decision/reproduction/launcher and relevant
+sources, Stage08 report, prompt04, installed0.34.19 sources and retained published
+paper were read. Earlier numerical campaigns were not repeated.
+
+Stage09's frozen operator result remains valid: h0.004 reduced same-curve
+common-node normal-field representation sensitivity from about1.14% to2.48e-9.
+Its26% sparse-interpolant difference was a difference between two interpolants,
+not measured26% error against an exact physical solution. The0.0001 Stage09
+diagnostic did not validate its0.02 target and failed the finer event check.
+Its native H sensitivity below0.02 therefore was not a trajectory pass.
+Its floor0.016 and underresolved cusp are not silently reused here.
+
+Environment and unchanged physics
+Julia1.13.1 / VortexPasta0.34.19, project ../04_helicity_64_three_cases;
+Manifest SHA2565a650febf8e19a047a6f9311ca4b6dd5b10276a9306461e7654c8ba42d80a38d.
+R=1, L=2pi, Gamma=2.0826013772617338, a=0.001, Delta=0.615. Periodic
+KaiserBesselSplitting32^3/rtol1e-8, NUFFT sigma1.5/support6, source/near/diagnostic
+Gauss-Legendre10, quintic splines and RK4. Four Julia/effective FFTW threads;
+BLAS/OpenMP/MKL one. Sequential local CPU work without subagents or GPUs.
+physical_local.jl is byte-identical to the final Stage09 implementation. Its
+physical half-length stays0.004, including neighborhoods across multiple spline
+intervals and the validated affected-region panel quadrature. Corrected
+streamfunction is used for energy. No forcing, smoothing, added dissipation,
+core tuning, helicity projection, fitted clock or amplitude adjustment.
+
+All cases originate from inputs/shared_postcut.jls, time0.6219648108727406:
+the exact Stage08 distance-rule post-cut spline BEFORE refinement. New nodes
+are inserted exactly; no separately evolved/reconnected curve is substituted.
+This is a prescribed geometry start, not an exact continuation of an old run.
+New clocks/counters are initialized, coefficient/knots restored, fields and
+timestep restrictions recomputed. Restoration position errors are zero in the
+executed cases; initializer differences are retained in each config.toml.
+
+Reconstruction map: a measured geometric effect
+The installed accepted-step path adds dt*v to nodes, then calls
+Filaments.update_coefficients!(f) without supplied knots. Its RK substep path
+uses the base knots. frozen.jl calls both actual installed paths with dt0 and
+identically zero velocity, excluding refinement and topology operations.
+
+All node coordinates remain unchanged. Native reconstruction changes knots and
+coefficients after exact insertion. Common-parameter position differences can
+be about0.02 because the parameterization changed; these are explicitly NOT
+used as shape distances. Geometric shape is compared using true arclength
+samples2048/4096/8192 and independent closest-quintic stationary roots, with
+continuous optimization around the largest sampled distance peaks.
+
+Representation              zero-displacement geometric shape change
+original278                 0 (already in its native chordal representation)
+global midpoint556          6.58358e-4, independent continuous peak
+geometry floor0.004 A302     1.43018e-4
+geometry floor0.004 B314     7.32519e-5
+resolved A328               1.26664e-5
+resolved B324               1.71744e-5
+
+For resolved A/B, the finest polygon distances agree with independent continuous
+peak estimates within approximately1.4e-10/1.9e-9. The midpoint control's last
+polygon sampling change is3.61e-6; its independent continuous peak confirms the
+large effect, but that control's polygon estimate alone misses the1e-6 sampling
+target. This uncertainty is preserved in the tables. Root calculations and
+sampled peak selection are independent numerical checks, not certified global
+Hausdorff bounds. Only the common compact periodic lift is compared.
+
+At unchanged resolved nodes, native refitting changes unit tangents by up to
+6.05e-4/1.24e-3 and curvature by0.0951/0.1782. Native H jumps are approximately
+-5.22e-5/+6.13e-6. Geometric H also changes, with its finite sampling uncertainty
+retained. Fixed-knot reconstruction instead gives shape error below4e-15,
+first derivative below4.5e-13, second derivative about1.5e-10 and H changes of
+order1e-14. Its coefficient arrays need not be bitwise equal after a fresh solve.
+The nonzero native change is numerical reconstruction, not physical motion.
+It decreases strongly with local refinement, though it is not monotone across
+all possible knot distributions. This establishes an effect, not a claim that
+the installed algorithm is universally wrong or that every earlier error came
+from this mechanism. Fixed knots are a controlled short diagnostic alternative,
+not validated long-time parameterization management.
+
+Resolve before evolving
+The physical spacing floor is a lower bound, not achieved spacing. The original
+continuous maximum curvature is47.83382973. Exact midpoint geometry and local
+quarter/three-quarter seeded geometry give two independent refinement paths;
+neither requires global doubling of the evolving state. The shared ceiling is
+0.0687154398641544. Midpoint children must each satisfy the physical chord floor.
+Between-node curvature is screened at65 samples and independently checked by
+degree-five polynomial curvature extrema.
+
+Mesh                    nodes  minimum chord  max kappa*arc  normal L2 error
+floor0.008 A              296   0.0130100       0.67275       3.211%
+floor0.008 B              308   0.0130100       0.67275       1.276%
+floor0.004 A              302   0.00649081      0.48236       2.733%
+floor0.004 B              314   0.00649081      0.48236       1.131%
+velocity-refined A        328   0.00649081      0.44424       0.12764%
+velocity-refined B        324   0.00649081      0.44806       0.14222%
+
+Floor0.008 leaves six curvature-spacing violations. Floor0.004 resolves the
+geometry target but not the declared1% normal interpolation target. One
+velocity-error-guided insertion pass adds26/10 nodes. This is the smallest
+tested pair that passes the declared criteria; no absolute mesh optimality is
+claimed. Both final meshes retain the exact original physical spline: position
+differences below2.9e-15, first derivative below9.2e-14, second below1.3e-11.
+Reducing node spacing never reduces h or a.
+
+Targets are physical arclength locations in +/-0.25 neighborhoods of BOTH cusp
+curvature maxima. Direct evaluation inserts each target exactly into the same
+spline and recomputes the corrected periodic field. Selection uses256 targets;
+validation uses128/256/512, including new intervening off-node locations and
+the peak regions. The512-target normal L2 errors are0.001276436/0.001422213;
+maximum normal errors divided by peak normal speed0.0018548/0.0022631.
+Tangential relative L2 errors0.0005747/0.0007512. The128->512 normal L2 changes
+are below2.3e-6 absolute. Direct fields computed on each resolved representation
+agree with the original-spline target reference to about1.24e-11 relative.
+This spot-check preserves the inherited local-operator consistency result.
+It is direct-versus-interpolated numerical evidence, not comparison to an exact
+physical thin-core/GPE solution. No selection uses proximity to H=2.
+Target-only insertion may create spacings below the evolving floor; these are
+frozen field-evaluation grids and are never evolved. They retain fixed h and a
+and stay below the1024-node cap (at most328+512 target nodes in these checks).
+
+Controlled steps and reconstruction accounting
+Predeclared targets: one dt1e-5 vs two dt5e-6 steps; a short elapsed0.0001 pilot;
+then elapsed0.02 only after accuracy, events and cost support it. The declared
+shape tolerance is1e-5 (0.01 core radius), shape sampling tolerance1e-6,
+geometric-H sampling tolerance0.0002 and native H history sensitivity0.02.
+The normal interpolation target is1% with maximum error/peak speed below3%.
+These are engineering screens, not rigorous physical error bounds.
+
+Mesh/refinement schedule is frozen after pre-refinement. Coarsening and
+reconnections are disabled only for this guarded isolation diagnostic. All
+accepted states and separate before/advection/reconstruction operation snapshots
+are retained. Dynamic insertion/coarsening counts are zero; no unexplained
+combined algorithm changes or jump subtraction. The fixed-knot diagnostic
+changes only accepted-step reconstruction; installed RK4 substeps are retained.
+
+Maximum dt0.001, velocity/displacement cap0.0006, Kelvin factor0.25 and installed
+displacement rejection remain active. The common caps1e-5/5e-6 are smaller than
+both representations' initial allowable1.77994e-5. The installed chordal Kelvin
+criterion uses knot increments; exact insertion/fixed knots do not make those
+identical to chords. A separate actual-chord Kelvin bound is therefore also
+computed and enforced. Both values remain positive; positivity is not core
+accuracy validation. Actual accepted steps match the requested common caps and
+there are zero rejections. Every final checkpoint preserves dt/dt_prev, counters,
+stats, exact knots/coefficients and configuration.
+
+One-step results (same endpoint elapsed1e-5):
+  Native one-vs-two-half shape sensitivity A/B:1.45e-7/3.85e-7.
+  Fixed-knot one-vs-two-half shape sensitivity:about4.0e-11.
+  Fixed-knot native H timestep sensitivity:about5.6e-10.
+  Native accepted reconstruction gives H sensitivity1.81e-6/9.98e-7.
+  Representation A-vs-B shape: native1.7127e-5; fixed knots4.5052e-7.
+The native representation pair fails the predeclared1e-5 shape target. Its
+prepared short configurations are not launched. The fixed pair passes these
+short numerical screens, and is selected for the pilot, explicitly as an
+intervention rather than a continuation of Stage09.
+
+The fixed-knot pilot completes elapsed0.0001 in10 steps each. Native H history
+sensitivity is1.97455e-4, endpoint shape4.36795e-6, geometric H difference
+-1.40999e-5. The512-target endpoint normal interpolation errors are0.1902% and
+0.2124%. The common minimum remains receding, with direct separation dot product
+approximately+0.03877/+0.03875. Thus the Stage09 inserted endpoint's negative
+approach at the SAME elapsed0.0001 is not reproduced by this resolved advection.
+These are controlled mesh/parameterization/step interventions, not a claim that
+one uniquely identified change accounts for all of Stage09's difference.
+
+The separated one-step native H accounting is explicit: A has node-advection
+change+1.08748e-4 and reconstruction-3.61287e-5; B has+8.24898e-5 and+1.72309e-5.
+Corrected energy and spline-length jumps accompany every operation in the raw
+table. Fixed-knot reconstruction jumps are roundoff. No jump is removed from
+reported histories and no residual is designated a physical helicity source.
+
+The warmed pilot costs about0.121s per complete step including event/direct-field
+monitoring, checkpoint and operation output; maximum sampled warmed step0.1474s.
+Before launch the two-branch0.02 forecast, with a factor-two margin plus overhead,
+was1299.5s and about945MB additional output, within the remaining1741.6s compute
+budget and all capacity limits. Each numerical invocation is independently
+bounded at20minutes. No clock was reset to make that forecast fit.
+
+Requested interval and robust encounter
+The target remains native0.6219648108727406->0.6419648108727406, elapsed0.02.
+Both fixed-knot representations stop at native0.6221148108727399 after15 steps,
+elapsed0.00015:0.75% coverage. This is not a completed/validated0.02 trajectory.
+The last common endpoint remains geometrically/kinematically resolved under
+the declared screens; max kappa*spacing is about0.48052, no coarsening occurred.
+Native H history difference through the actual common interval is1.99407e-4;
+endpoint difference-1.62937e-4. Endpoint shape difference6.49007e-6 with final
+sample change1.41e-10. Geometric endpoint H difference-2.40107e-5, with individual
+8192-sample uncertainties about3.03e-5/3.06e-5. The full common-time geometry
+history and its uncertainty are tabulated in the final supplement below.
+At corresponding physical arclength locations on the DIFFERENT evolved splines,
+direct normal-velocity representation sensitivity is0.00650% after one step,
+0.06712% at the short endpoint and0.10777% at the encounter. This comparison is
+distinct from the roughly1e-11 operator spot-check on an IDENTICAL curve.
+
+The initial continuous minimum is at distance0.04041433697063, tangent cosine
+-0.993866, and direct separation dot product+0.115974767: it is receding.
+At the stopped endpoints:
+  A: distance0.04062653237939, direct approach dot -0.00259221544;
+  B: distance0.04062647658727, direct approach dot -0.00261773799.
+Distances differ by5.58e-8. Tangent cosines are about-0.98896. Independent
+continuous stationarity residuals are below2e-15 and Hessian minimum eigenvalues
+about0.973. The direct separation rates are about-0.06381/-0.06443.
+Negative values survive exact target insertion and direct corrected field
+recomputation, not merely interpolation of sparse velocities.
+
+The interpolated approach dots are approximately-0.00544/-0.00548, substantially
+different in relative terms from the small direct values. The field's small
+global/local L2 interpolation error does not bound a near-cancelled separation
+rate. Direct event-location velocity remains essential even on these meshes.
+The separate halved-step control keeps the SAME requested0.02 endpoint and
+guards. It stops after30 steps at elapsed0.00015, with distance0.04062653246564
+and direct approach-0.00259212870. This narrows the sign-change bracket to
+elapsed[0.000145,0.00015] without fitting a physical reconnection clock.
+No shorter acceptance window is substituted for the original target.
+
+Detection and installed-rule classification
+Independent screening reconstructs each exact quintic interval and forms
+Bernstein convex-hull bounding boxes on4/8 subdivisions. Bounds are periodic,
+padded for floating arithmetic, and use physical arclength exclusion0.2.
+Candidate minima are optimized continuously, checked across knot boundaries for
+stationarity and a positive Hessian, and deduplicated. The initial4/8 screens
+produce46/120 conservative candidates but one physical minimum; endpoint screens
+also agree. This is stronger than sparse interval sampling, not a certified
+global-minimum/all-minima algorithm. Online8-sample screening is supplemented
+by tracking the initial physical-arclength neighborhood and direct continuous
+confirmation at every accepted step. Detection between discrete times and very
+narrow/unseeded minima remains a limitation; retained checkpoints permit audits.
+
+Both installed reconnection methods are evaluated on independent frozen copies
+of initial, zero-refitted and stopped resolved states. All fast pair decisions
+are cross-checked against the installed routine, with actual cell-candidate
+counts separated from all-pair counts. Distance-rule geometric gates, approach,
+angle, neighboring candidate behavior and actual finder are retained.
+No evolving state is mutated by this audit.
+
+At each stopped state the closest distance-rule candidate is rejected because
+endpoint-exchange length increases from about0.03399698 to0.08922708. Both have
+37 screened close candidates rejected on length and zero actual finder accepts.
+The fast actual candidates instead fail approach, neighbor, node-distance or
+closer-endpoint selection gates; no fast candidate reaches acceptance. These
+are distinct reasons and are not all attributed to endpoint length. Negative
+tangent products bypass cos_max; it is not an antiparallel-angle tuning knob.
+Actual operations on copies produce zero reconnections and no topology change.
+Configured fast nthreads1 is not assumed to imply serial callbacks; no accepted
+callbacks occur in these frozen states. All field computation stays at4 threads.
+
+The same approaching encounter therefore persists after improving interpolation,
+reconstruction and timestep sensitivity, but it is ineligible under the tested
+installed rules on these meshes. The distance0.06 is a model threshold;41 core
+radii is not evidence of GPE core overlap. A guard trigger does not establish
+physical reconnection, and an installed-rule rejection does not establish safe
+physical continuation. No new bridge/neighborhood model is constructed or
+claimed validated. This frozen-state diagnosis does not require passing a long
+reconnection-free trajectory first. No guard relaxation, repeated shortened
+isolation attempts, adaptive-refinement restart, or t1.2/3/10 extension is made.
+
+Diagnostics and physical limitations
+Raw signed native H/Gamma^2 and corrected-streamfunction energy are retained at
+every accepted step and operation. Independent geometric sum(Wr)+2sum(Lk) uses
+the actual splines and true physical-arclength samples. All executed evolving
+curves have one loop; linking terms are empty, not artificially constrained.
+Nested samples, zero winding, compact lifts and26-nearest-image link checks
+are retained. Common initial curves use identical physical sample locations.
+Changing parameterizations is handled by geometric distances, not equal raw
+parameters. No reconstruction jump is subtracted from histories, and no
+remaining change is labeled a physical helicity source. Matching diagnostics
+does not by itself establish matching dynamics.
+
+The unchanged local correction remains a numerically checked prototype.
+h/a=4 is marginal; physical accuracy of that approximation is unestablished.
+Peak h*kappa decreases from about0.19134 initially to0.17312 at the encounter,
+but that curvature screen is not physical model validation. No additional h
+comparison, lower-core h, finite-core substitution or GPE campaign is introduced.
+
+The retained PRA94,043605 paper's overlap regularization and later helicity
+retention are distinct targets. Exact ARGLE-prepared Hopf centerlines, R/xi,
+circulation and physical clock conversion remain unknown. Local GPE inputs are
+not paper inputs. This prescribed-post-cut experiment predicts no independent
+reconnection time and claims neither the published trough nor recovery.
+Only native/elapsed clocks are used; plots retain raw signed helicity. No clock
+fit, amplitude offset, smoothing, twist correction or H=2 constraint.
+
+Next justified experiment, not allocated here
+Use the saved resolved encounter states for a frozen physical-arclength
+neighborhood/acceptance/construction study under exact knot insertion. It should
+separate model eligibility at40-core-radius separation from numerical endpoint
+length gates, declare any new neighborhood/bridge geometry, and test identical
+physical outputs, outside-patch shape, continuity, topology, length, energy and
+native/geometric helicity before any new trajectory. Do not demand a long
+NoReconnections pass to investigate this encounter. A future production
+parameterization policy also needs a shape-controlled remapping study; the
+fixed-knot diagnostic here is insufficient for long-time management.
+Physical accuracy remains a separate need, with independent near-core/reference
+evidence and a consistently derived higher-order/local finite-core treatment.
+
+Final measured controls, resource use and preservation audit follow below.
+
+FINAL CONTROL, HISTORY, RESOURCE AND PRESERVATION AUDIT
+
+All16 accepted common times (including the initial and encounter states)
+were independently checked on1024/2048/4096 physical samples. Maximum geometric
+H representation difference 2.375812425e-05; maximum shape
+distance 6.49021029e-06; maximum shape sampling change
+2.395269821e-10. Largest geometric sampling change
+0.0001411806304 is below the declared0.0002. All compact
+lift, winding and periodic image-link checks pass. Endpoints separately use8192.
+
+The halved-step requested-interval control gives maximum native H difference
+1.013697881e-08 at exact shared accepted times,
+endpoint shape difference 4.741592396e-10, and geometric H difference
+4.095250805e-10. The union-time linearly interpolated
+H comparison is 1.005710153e-06; this includes interpolation
+error at half-step times and is not called pure RK4 truncation error. Both stop
+at elapsed0.00015. No0.02 trajectory pass is inferred.
+
+resolved_a_fixed_requested: endpoint512-target normal relative L2
+0.002721253094; maximum normal/peak 0.005900133127;
+tangential relative L2 0.01448748886. Tangential error is reported
+separately; the declared1% gate applies to normal L2.
+resolved_b_fixed_requested: endpoint512-target normal relative L2
+0.003131811749; maximum normal/peak 0.005913630565;
+tangential relative L2 0.01456761971. Tangential error is reported
+separately; the declared1% gate applies to normal L2.
+
+The operation instrumentation was checked against the unmodified installed
+accepted-step path at nonzero displacement on both meshes. Nodes, knots and
+coefficients match bitwise. Its intermediate fixed-knot audit does not alter
+the native result.
+
+Campaign including assigned reading, implementation and reporting: 36.95min.
+Last monitored compute: minute35.51; monitored wall total
+14.75min; longest invocation187.77s.
+Peak RSS1.170GiB; minimum host available
+26.06GiB; minimum disk free19.06GiB.
+Output before final hash index64.53MiB; maximum evolving
+nodes328; zero rejected steps. No resource limit was hit. Earlier
+invocations sampled RSS; later ones also retain child rusage peaks.
+All6354 hashed previous-study/project/reference/installed files are unchanged.
+No earlier clocks were reset and no follow-up campaign was allocated.

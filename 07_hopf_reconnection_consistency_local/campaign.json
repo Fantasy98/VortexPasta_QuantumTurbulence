@@ -1,0 +1,10 @@
+{
+  "start_epoch": 1793810954.0,
+  "start_utc": "2026-11-04T16:49:14Z",
+  "compute_deadline_epoch": 1793813954.0,
+  "heavy_deadline_epoch": 1793813954.0,
+  "deadline_epoch": 1793814554.0,
+  "status": "stopped_by_user",
+  "stopped_epoch": 1793811320.2042572,
+  "stop_reason": "User requested stop; no further experiments authorized in this turn"
+}

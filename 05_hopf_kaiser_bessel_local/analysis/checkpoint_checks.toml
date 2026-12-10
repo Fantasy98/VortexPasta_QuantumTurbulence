@@ -1,0 +1,20 @@
+[control64]
+step = 2221
+max_coordinate_difference = 0.0
+reconnections = 1
+time = 1.2
+refinement_length_loss = -0.007173550250901162
+
+[fine128]
+step = 6427
+max_coordinate_difference = 0.0
+reconnections = 1
+time = 1.2
+refinement_length_loss = -0.010992207333366297
+
+[halfdt128]
+step = 12853
+max_coordinate_difference = 0.0
+reconnections = 1
+time = 1.2
+refinement_length_loss = -0.010989436770793948

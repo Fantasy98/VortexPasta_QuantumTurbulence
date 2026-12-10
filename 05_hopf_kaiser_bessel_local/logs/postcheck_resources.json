@@ -1,0 +1,32 @@
+{
+  "command": [
+    "julia",
+    "--startup-file=no",
+    "--threads=4",
+    "--heap-size-hint=6G",
+    "--project=/home/yuninw/codes/simulations/vortexPasta/04_helicity_64_three_cases",
+    "postcheck.jl"
+  ],
+  "env": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "JULIA_NUM_THREADS": "4",
+    "STUDY_DEADLINE": "1793221909.9504342"
+  },
+  "started_epoch": 1793221689.9504342,
+  "source_sha256": {
+    "instrumentation.jl": "0b6434b9073f6fa6f4da4ab5d6c2a4220c34adb0b02255ce251a6446c54de0a0",
+    "postcheck.jl": "92d9eb2196d515ce0772d2d03cfc85b87fa15ba8eaf76d051ccaa4993575d784",
+    "dynamics.jl": "c202afa8b20304e754a14a7c1488e654930ca2b8db8d5912045d43ec2c9ec616",
+    "common.jl": "84c715b811778d5efc43732e9f6d8c9f9a5126ffdd4ff6e700fd82f3e29314f7",
+    "benchmark.jl": "24f1a46ef99aa207e6842f06d50bce5fe3dd023dfa0131348995eec36c28e42b"
+  },
+  "returncode": 0,
+  "elapsed_seconds": 17.05137300491333,
+  "peak_rss_bytes": 1108344832,
+  "stop_reason": "",
+  "final_output_bytes": 19185575,
+  "min_host_available_bytes": 25739583488,
+  "min_disk_free_bytes": 21587283968
+}

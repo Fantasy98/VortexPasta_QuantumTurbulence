@@ -1,0 +1,8 @@
+inserted_below_floor_count = 0
+original_knots_present = true
+nodes_original = 278
+derivative2_error = 3.114619378948056e-12
+position_error = 3.1086244689504383e-15
+derivative1_error = 4.1113911089680217e-14
+nodes_inserted = 556
+original_below_floor_count = 0

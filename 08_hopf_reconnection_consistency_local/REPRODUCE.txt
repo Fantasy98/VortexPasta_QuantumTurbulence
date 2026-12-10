@@ -1,0 +1,72 @@
+BOUNDED HOPF RECONNECTION CONSISTENCY COMPARISON
+
+The completed/stopped campaign clocks and existing runs must never be reset.
+This directory contains an executed short comparison, not a validated paper candidate.
+All data retain signed H/Gamma^2. Plots use only the fixed sign reversal.
+
+Environment (unchanged): Julia1.13.1, VortexPasta0.34.19, pinned project
+../04_helicity_64_three_cases. No installation, resolution or environment change.
+Four Julia/effective FFTW threads; OPENBLAS_NUM_THREADS=OMP_NUM_THREADS=MKL_NUM_THREADS=1.
+
+The actual commands and archived source versions are in logs/*_launch.json and
+provenance/sources_*/. Each trajectory also retains its loaded sources/config.toml.
+The gates startup failed once because the installed CellLists iterator runs in
+parallel; its diagnostic set collection was then protected by a lock. The failure
+was retained, not counted as a completed experiment. No dynamics rule was changed.
+
+Executed trajectory commands, all from the same exact saved spline checkpoint:
+  bash run.sh cases/fast_shared.toml fast_shared ../06_hopf_pra_target_local/runs/curvature_floor128/checkpoint_00002833.jls
+  bash run.sh cases/distance_shared.toml distance_shared ../06_hopf_pra_target_local/runs/curvature_floor128/checkpoint_00002833.jls
+  bash run.sh cases/distance_inserted.toml distance_inserted ../06_hopf_pra_target_local/runs/curvature_floor128/checkpoint_00002833.jls
+Declared endpoint: t=0.80 for all three. The first two retain the original physical
+curve and representation. The third inserts all midpoint knots without refitting;
+the initial timestep is recomputed. Fixed hmax=0.06871543986413674, cusp floor0.016,
+drec0.06, displacement cap and physical inputs. It is a controlled intervention.
+Fast uses configured max_passes2/nthreads1; distance uses max_passes1/use_velocity=true.
+The fast serial-named implementation invokes a threaded CellLists iterator in this
+installed version. This was measured and left unchanged for the retained comparison.
+
+Other executed commands (labels cannot be reused in this directory):
+  python3 monitor.py --seconds 240 gates_fixed gate_audit.jl
+  python3 monitor.py --seconds 240 representation_extra representation_extra.jl
+  python3 monitor.py --seconds 240 trajectory_fields trajectory_fields.jl
+  python3 monitor.py --seconds 240 independent_geometry python3 independent_geometry.py
+  python3 monitor.py --seconds 120 analysis python3 analyze.py
+  python3 monitor.py --seconds 120 continuous_distance python3 continuous_distance_check.py
+  python3 monitor.py --seconds 120 distance_confirm distance_confirm.jl
+  python3 monitor.py --seconds 120 analysis_final python3 analyze.py
+The independent continuous-distance optimizer supplies parameters in
+analysis/continuous_distance_parameters.csv. distance_confirm.jl evaluates those
+parameters on the original serialized splines, confirming the polynomial evaluation
+check without modifying or refitting any evolving geometry.
+
+Saved-state checks from stage07 are reused in place, with hashes and provenance:
+  ../07_hopf_reconnection_consistency_local/analysis/representation.csv
+  ../07_hopf_reconnection_consistency_local/analysis/field_setting_sensitivity.csv
+  ../07_hopf_reconnection_consistency_local/analysis/representation_geometry.json
+These checks are not represented as new stage08 computations. To reproduce them in
+a new authorized campaign, representation.jl and representation_geometry.py remain
+available, but repeating them was unnecessary here.
+
+After a separately authorized new bounded campaign is requested, prepare an unused
+sibling explicitly (this does not execute automatically):
+  python3 prepare_campaign.py 09_hopf_consistency_reproduction
+  cd ../09_hopf_consistency_reproduction
+  bash run_comparison.sh
+The helper records preparation as the new start and enforces the same60minute/
+50minute computation bounds. It never edits earlier campaigns or their clocks.
+Run other audits individually under monitor.py within that same budget.
+
+Exact checkpoints: runs/CASE/final.jls and checkpoint_*.jls. They preserve the
+quintic spline coefficients/knots, clock, counters, dt/dt_prev, model settings and H.
+VTKHDF companions are for interoperability. A future separately authorized exact
+continuation uses the SAME case file, a NEW output segment and an explicit endpoint:
+  bash run.sh cases/distance_shared.toml distance_cont runs/distance_shared/final.jls 0.85
+This example was NOT executed. No extension to1.2/3/10 is justified by the failed
+representation sensitivity test. Model or remeshing changes require separate cases.
+
+Derived products can be regenerated without advancing trajectories:
+  OPENBLAS_NUM_THREADS=1 python3 analyze.py
+This rewrites stage08 derived figures/metrics only. Independent geometry and Julia
+field recalculations should be monitored in a separately authorized bounded copy.
+REPORT.txt explains sampling limitations, acceptance failures and what was deferred.

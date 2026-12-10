@@ -1,0 +1,9 @@
+fixed_step_requested = 1.0e-5
+step_wall_seconds = [0.065048991]
+requested_elapsed = 1.0e-5
+native_final_time = 0.6219748108727405
+reason = "complete"
+mean_step_seconds = 0.065048991
+rejected = 0
+achieved_elapsed = 9.99999999995449e-6
+steps = 1

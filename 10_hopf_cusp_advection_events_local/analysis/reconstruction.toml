@@ -1,0 +1,263 @@
+[floor0p004_a_zero_native]
+energy_before = 0.1283921013556449
+coefficients_equal = false
+length_after = 13.366978945393356
+H_before = -1.8596270946537368
+common_parameter_differences_not_shape_distance = [0.020771471581827707, 0.5455880796705271, 21.62068146622487]
+H_after = -1.8598736830426044
+node_change = 0.0
+energy_after = 0.12839220239906257
+knot_change = 0.020676685439099174
+length_before = 13.366958317207452
+
+    [floor0p004_a_zero_native.mesh]
+    arc_min = 0.006516603303059984
+    below_floor = 0
+    ds_min = 0.006490807224747599
+    nodes = 302
+    kappa_arclength_max = 0.48474678999549997
+    kappa_max = 47.62478394729838
+    target_violations = 0
+    ds_max = 0.06789159323068539
+
+[original_zero_fixed]
+energy_before = 0.12835208991774555
+coefficients_equal = true
+length_after = 13.366958317239343
+H_before = -1.8691925788230872
+common_parameter_differences_not_shape_distance = [0.0, 0.0, 0.0]
+H_after = -1.8691925788230872
+node_change = 0.0
+energy_after = 0.12835208991774552
+knot_change = 0.0
+length_before = 13.366958317239343
+
+    [original_zero_fixed.mesh]
+    arc_min = 0.03517769199002487
+    below_floor = 0
+    ds_min = 0.035176503488476896
+    nodes = 278
+    kappa_arclength_max = 3.073801892426517
+    kappa_max = 47.826473929046905
+    target_violations = 10
+    ds_max = 0.06789159323068539
+
+[floor0p008_a_zero_native]
+energy_before = 0.1283917979254654
+coefficients_equal = false
+length_after = 13.366978246137352
+H_before = -1.8593165646270493
+common_parameter_differences_not_shape_distance = [0.020139456482211573, 0.527778243644227, 21.217049923522243]
+H_after = -1.8597407441636185
+node_change = 0.0
+energy_after = 0.12839128662561616
+knot_change = 0.02004282228901566
+length_before = 13.36695831720745
+
+    [floor0p008_a_zero_native.mesh]
+    arc_min = 0.013177594674644997
+    below_floor = 0
+    ds_min = 0.013010024282276772
+    nodes = 296
+    kappa_arclength_max = 0.6861995472233311
+    kappa_max = 47.236410185910024
+    target_violations = 6
+    ds_max = 0.06789159323068539
+
+[original_zero_native]
+energy_before = 0.12835208991774555
+coefficients_equal = true
+length_after = 13.366958317239343
+H_before = -1.8691925788230872
+common_parameter_differences_not_shape_distance = [0.0, 0.0, 0.0]
+H_after = -1.8691925788230872
+node_change = 0.0
+energy_after = 0.12835208991774552
+knot_change = 0.0
+length_before = 13.366958317239343
+
+    [original_zero_native.mesh]
+    arc_min = 0.03517769199002487
+    below_floor = 0
+    ds_min = 0.035176503488476896
+    nodes = 278
+    kappa_arclength_max = 3.073801892426517
+    kappa_max = 47.826473929046905
+    target_violations = 10
+    ds_max = 0.06789159323068539
+
+[floor0p008_b_zero_fixed]
+energy_before = 0.12839463903957482
+coefficients_equal = false
+length_after = 13.366958317207452
+H_before = -1.8577846350270284
+common_parameter_differences_not_shape_distance = [3.8968670012594065e-15, 1.922973583141246e-13, 3.3543144689198376e-11]
+H_after = -1.8577846350270681
+node_change = 0.0
+energy_after = 0.1283946390395748
+knot_change = 0.0
+length_before = 13.366958317207454
+
+    [floor0p008_b_zero_fixed.mesh]
+    arc_min = 0.013200132790602486
+    below_floor = 0
+    ds_min = 0.013010024282277011
+    nodes = 308
+    kappa_arclength_max = 0.6727479730866192
+    kappa_max = 47.83382651010683
+    target_violations = 6
+    ds_max = 0.06789159323068539
+
+[floor0p008_b_zero_native]
+energy_before = 0.12839463903957482
+coefficients_equal = false
+length_after = 13.36696450145719
+H_before = -1.8577846350270284
+common_parameter_differences_not_shape_distance = [0.020357330204152466, 0.5359900087437968, 22.245024936491035]
+H_after = -1.8577615765470816
+node_change = 0.0
+energy_after = 0.12839491722835944
+knot_change = 0.02027919106437892
+length_before = 13.366958317207454
+
+    [floor0p008_b_zero_native.mesh]
+    arc_min = 0.013179882401608521
+    below_floor = 0
+    ds_min = 0.013010024282277011
+    nodes = 308
+    kappa_arclength_max = 0.6835374413092526
+    kappa_max = 47.06654914992156
+    target_violations = 6
+    ds_max = 0.06789159323068539
+
+[floor0p004_b_zero_fixed]
+energy_before = 0.1283945382037957
+coefficients_equal = false
+length_after = 13.366958317207452
+H_before = -1.8578600454523468
+common_parameter_differences_not_shape_distance = [3.66205343881779e-15, 3.299699938453032e-13, 9.386121472627612e-11]
+H_after = -1.8578600454523404
+node_change = 0.0
+energy_after = 0.12839453820379565
+knot_change = 0.0
+length_before = 13.366958317207455
+
+    [floor0p004_b_zero_fixed.mesh]
+    arc_min = 0.006516760842941948
+    below_floor = 0
+    ds_min = 0.00649080722474795
+    nodes = 314
+    kappa_arclength_max = 0.48236427773472124
+    kappa_max = 47.83382651009351
+    target_violations = 0
+    ds_max = 0.06789159323068539
+
+[floor0p004_b_zero_native]
+energy_before = 0.1283945382037957
+coefficients_equal = false
+length_after = 13.366962953807487
+H_before = -1.8578600454523468
+common_parameter_differences_not_shape_distance = [0.020989300300743426, 0.5534376241924687, 21.959770766161263]
+H_after = -1.857916644479293
+node_change = 0.0
+energy_after = 0.12839451460844706
+knot_change = 0.020913054214460658
+length_before = 13.366958317207455
+
+    [floor0p004_b_zero_native.mesh]
+    arc_min = 0.0065166114349765525
+    below_floor = 0
+    ds_min = 0.00649080722474795
+    nodes = 314
+    kappa_arclength_max = 0.47874360703973384
+    kappa_max = 47.63177292989131
+    target_violations = 0
+    ds_max = 0.06789159323068539
+
+[floor0p004_a_zero_fixed]
+energy_before = 0.1283921013556449
+coefficients_equal = false
+length_after = 13.36695831720745
+H_before = -1.8596270946537368
+common_parameter_differences_not_shape_distance = [4.6151104473205536e-15, 3.3710200000799023e-13, 1.085310115048597e-10]
+H_after = -1.8596270946537523
+node_change = 0.0
+energy_after = 0.12839210135564486
+knot_change = 0.0
+length_before = 13.366958317207452
+
+    [floor0p004_a_zero_fixed.mesh]
+    arc_min = 0.0065167608429423365
+    below_floor = 0
+    ds_min = 0.006490807224747599
+    nodes = 302
+    kappa_arclength_max = 0.48236427773444873
+    kappa_max = 47.83382651018046
+    target_violations = 0
+    ds_max = 0.06789159323068539
+
+[midpoint_zero_fixed]
+energy_before = 0.12839376222897803
+coefficients_equal = false
+length_after = 13.366958317207454
+H_before = -1.8578574660777798
+common_parameter_differences_not_shape_distance = [3.8968670012594065e-15, 2.3972997955524775e-13, 2.92272346130407e-11]
+H_after = -1.8578574660777771
+node_change = 0.0
+energy_after = 0.12839376222897797
+knot_change = 0.0
+length_before = 13.366958317207448
+
+    [midpoint_zero_fixed.mesh]
+    arc_min = 0.01758869266526142
+    below_floor = 0
+    ds_min = 0.01758854420907012
+    nodes = 556
+    kappa_arclength_max = 1.466532091668269
+    kappa_max = 47.82708979479243
+    target_violations = 8
+    ds_max = 0.034465888385764344
+
+[midpoint_zero_native]
+energy_before = 0.12839376222897803
+coefficients_equal = false
+length_after = 13.366678840385447
+H_before = -1.8578574660777798
+common_parameter_differences_not_shape_distance = [0.015940629912635056, 0.45419472170601666, 21.509583614898656]
+H_after = -1.8567583059324553
+node_change = 0.0
+energy_after = 0.12839444457937504
+knot_change = 0.01576737639467396
+length_before = 13.366958317207448
+
+    [midpoint_zero_native.mesh]
+    arc_min = 0.01758869266317339
+    below_floor = 0
+    ds_min = 0.01758854420907012
+    nodes = 556
+    kappa_arclength_max = 1.566857350703742
+    kappa_max = 49.22669697846386
+    target_violations = 10
+    ds_max = 0.034465888385764344
+
+[floor0p008_a_zero_fixed]
+energy_before = 0.1283917979254654
+coefficients_equal = false
+length_after = 13.366958317207448
+H_before = -1.8593165646270493
+common_parameter_differences_not_shape_distance = [4.463041323674983e-15, 2.561137374142859e-13, 3.845505588127233e-11]
+H_after = -1.8593165646271128
+node_change = 0.0
+energy_after = 0.12839179792546535
+knot_change = 0.0
+length_before = 13.36695831720745
+
+    [floor0p008_a_zero_fixed.mesh]
+    arc_min = 0.013200132790601175
+    below_floor = 0
+    ds_min = 0.013010024282276772
+    nodes = 296
+    kappa_arclength_max = 0.6727479730868643
+    kappa_max = 47.83382651013649
+    target_violations = 6
+    ds_max = 0.06789159323068539

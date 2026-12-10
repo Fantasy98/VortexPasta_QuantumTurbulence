@@ -1,0 +1,21 @@
+{
+  "invocations": 8,
+  "monitored_wall_seconds": 272.0891897678375,
+  "longest_invocation_seconds": 203.8376386165619,
+  "peak_rss_bytes": 1220157440,
+  "min_host_available_bytes": 25674997760,
+  "min_disk_free_bytes": 19764117504,
+  "last_computation_minute": 17.63753077586492,
+  "report_minute": 18.536835690339405,
+  "output_bytes": 13916629,
+  "failed_invocations": [
+    {
+      "label": "frozen_resources.json",
+      "returncode": 1
+    },
+    {
+      "label": "frozen_v2_resources.json",
+      "returncode": 1
+    }
+  ]
+}

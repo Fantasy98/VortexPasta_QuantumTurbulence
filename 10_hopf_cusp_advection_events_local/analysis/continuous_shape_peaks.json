@@ -1,0 +1,502 @@
+{
+  "midpoint_zero_native": {
+    "symmetric_continuous_peak": 0.000658357553709699,
+    "directions": [
+      {
+        "directed_from": "source",
+        "to": "midpoint_zero_native",
+        "maximum": 0.0006583575537072289,
+        "peaks": [
+          {
+            "parameter": 12.40593689048335,
+            "distance": 0.0006583575537069185,
+            "sample_distance": 0.0006586633599398807
+          },
+          {
+            "parameter": 5.734207533634268,
+            "distance": 0.0006583575537072289,
+            "sample_distance": 0.0006586633599389754
+          },
+          {
+            "parameter": 12.315613386193116,
+            "distance": 0.000512960539986053,
+            "sample_distance": 0.0005135210233199689
+          },
+          {
+            "parameter": 5.643883945030922,
+            "distance": 0.0005129605400076134,
+            "sample_distance": 0.0005135210233197306
+          },
+          {
+            "parameter": 12.379571188575689,
+            "distance": 0.0004660081358335183,
+            "sample_distance": 0.0004625471169781349
+          },
+          {
+            "parameter": 5.707841831729774,
+            "distance": 0.0004660081358331217,
+            "sample_distance": 0.00046254711697648297
+          },
+          {
+            "parameter": 5.763442502329869,
+            "distance": 0.00039468188740865467,
+            "sample_distance": 0.00039435001016059325
+          },
+          {
+            "parameter": 12.43517183431008,
+            "distance": 0.0003946818874072408,
+            "sample_distance": 0.00039435001015903737
+          }
+        ]
+      },
+      {
+        "directed_from": "midpoint_zero_native",
+        "to": "source",
+        "maximum": 0.000658357553709699,
+        "peaks": [
+          {
+            "parameter": 12.41899694541453,
+            "distance": 0.0006583575537091471,
+            "sample_distance": 0.0006551214559332457
+          },
+          {
+            "parameter": 5.73948469821481,
+            "distance": 0.000658357553709699,
+            "sample_distance": 0.0006551214559319503
+          },
+          {
+            "parameter": 12.327188858622316,
+            "distance": 0.0005129605400041207,
+            "sample_distance": 0.0005118840967735415
+          },
+          {
+            "parameter": 5.647676638452265,
+            "distance": 0.000512960540007519,
+            "sample_distance": 0.0005118840967731797
+          },
+          {
+            "parameter": 12.391586672222786,
+            "distance": 0.0004660081358334534,
+            "sample_distance": 0.00046785166468236024
+          },
+          {
+            "parameter": 5.7120744250251345,
+            "distance": 0.0004660081358330392,
+            "sample_distance": 0.0004678516646809104
+          },
+          {
+            "parameter": 5.7688380497670755,
+            "distance": 0.00039468188740873604,
+            "sample_distance": 0.0003946979838837237
+          },
+          {
+            "parameter": 12.448350296993373,
+            "distance": 0.00039468188740858116,
+            "sample_distance": 0.00039469798388218233
+          }
+        ]
+      }
+    ],
+    "method": "Independent quintic point-distance stationary roots, optimized along the source curve around eight largest local polygon-distance maxima in each direction; no native closest-point implementation. A sampled peak search, not a certified global maximum."
+  },
+  "resolved_a_zero_native": {
+    "symmetric_continuous_peak": 1.2666386476348022e-05,
+    "directions": [
+      {
+        "directed_from": "source",
+        "to": "resolved_a_zero_native",
+        "maximum": 1.2666386476348022e-05,
+        "peaks": [
+          {
+            "parameter": 12.60442871857133,
+            "distance": 1.2666386476348022e-05,
+            "sample_distance": 1.2666255584695945e-05
+          },
+          {
+            "parameter": 5.932699405055652,
+            "distance": 1.2666386474821337e-05,
+            "sample_distance": 1.2666255583264856e-05
+          },
+          {
+            "parameter": 12.658135504000157,
+            "distance": 8.537532105798298e-06,
+            "sample_distance": 8.536935179788097e-06
+          },
+          {
+            "parameter": 5.986406070560805,
+            "distance": 8.537532106812422e-06,
+            "sample_distance": 8.536935179638543e-06
+          },
+          {
+            "parameter": 6.0413757290402135,
+            "distance": 5.038233169081592e-06,
+            "sample_distance": 5.035120946837966e-06
+          },
+          {
+            "parameter": 12.7131051740487,
+            "distance": 5.0382331691470185e-06,
+            "sample_distance": 5.035120946534121e-06
+          },
+          {
+            "parameter": 12.76697719304971,
+            "distance": 2.688298195538221e-06,
+            "sample_distance": 2.6865214215775186e-06
+          },
+          {
+            "parameter": 6.095248019665039,
+            "distance": 2.688298196102983e-06,
+            "sample_distance": 2.686521420163594e-06
+          }
+        ]
+      },
+      {
+        "directed_from": "resolved_a_zero_native",
+        "to": "source",
+        "maximum": 1.266638647608803e-05,
+        "peaks": [
+          {
+            "parameter": 12.625888250467426,
+            "distance": 1.266638647608803e-05,
+            "sample_distance": 1.266622209212966e-05
+          },
+          {
+            "parameter": 5.943488809544928,
+            "distance": 1.2666386474797518e-05,
+            "sample_distance": 1.2666222090695596e-05
+          },
+          {
+            "parameter": 12.67942570117397,
+            "distance": 8.537532106045355e-06,
+            "sample_distance": 8.537184374856643e-06
+          },
+          {
+            "parameter": 5.99702622942441,
+            "distance": 8.537532106968183e-06,
+            "sample_distance": 8.537184374700374e-06
+          },
+          {
+            "parameter": 6.052065891241444,
+            "distance": 5.038233168793744e-06,
+            "sample_distance": 5.035082862469697e-06
+          },
+          {
+            "parameter": 12.734465349084356,
+            "distance": 5.038233169091392e-06,
+            "sample_distance": 5.035082862150892e-06
+          },
+          {
+            "parameter": 12.788309528494567,
+            "distance": 2.6882981957395704e-06,
+            "sample_distance": 2.6866984600165476e-06
+          },
+          {
+            "parameter": 6.105910078042072,
+            "distance": 2.688298196394411e-06,
+            "sample_distance": 2.6866984586045835e-06
+          }
+        ]
+      }
+    ],
+    "method": "Independent quintic point-distance stationary roots, optimized along the source curve around eight largest local polygon-distance maxima in each direction; no native closest-point implementation. A sampled peak search, not a certified global maximum."
+  },
+  "resolved_b_zero_native": {
+    "symmetric_continuous_peak": 1.717436249483354e-05,
+    "directions": [
+      {
+        "directed_from": "source",
+        "to": "resolved_b_zero_native",
+        "maximum": 1.7174362494757957e-05,
+        "peaks": [
+          {
+            "parameter": 5.5692327923794664,
+            "distance": 1.7174362494757957e-05,
+            "sample_distance": 1.71761939296782e-05
+          },
+          {
+            "parameter": 12.240962149518753,
+            "distance": 1.7174362493825764e-05,
+            "sample_distance": 1.717619392840475e-05
+          },
+          {
+            "parameter": 12.6047529981554,
+            "distance": 9.607711182024302e-06,
+            "sample_distance": 9.604976233214421e-06
+          },
+          {
+            "parameter": 5.933023636004774,
+            "distance": 9.607711183704192e-06,
+            "sample_distance": 9.60497623238404e-06
+          },
+          {
+            "parameter": 5.526967289951034,
+            "distance": 6.9444033090370475e-06,
+            "sample_distance": 6.926765550824998e-06
+          },
+          {
+            "parameter": 12.198696729316248,
+            "distance": 6.944403310222979e-06,
+            "sample_distance": 6.926765550694816e-06
+          },
+          {
+            "parameter": 5.811858525757771,
+            "distance": 6.529673311751444e-06,
+            "sample_distance": 6.529784786415224e-06
+          },
+          {
+            "parameter": 12.483587882313117,
+            "distance": 6.529673310461411e-06,
+            "sample_distance": 6.529784782817251e-06
+          }
+        ]
+      },
+      {
+        "directed_from": "resolved_b_zero_native",
+        "to": "source",
+        "maximum": 1.717436249483354e-05,
+        "peaks": [
+          {
+            "parameter": 5.568283050202579,
+            "distance": 1.717436249483354e-05,
+            "sample_distance": 1.7156174055942825e-05
+          },
+          {
+            "parameter": 12.250544981626758,
+            "distance": 1.7174362493284825e-05,
+            "sample_distance": 1.715617405469279e-05
+          },
+          {
+            "parameter": 12.625930792228308,
+            "distance": 9.607711181442287e-06,
+            "sample_distance": 9.604422499990915e-06
+          },
+          {
+            "parameter": 5.943668944514727,
+            "distance": 9.607711183686506e-06,
+            "sample_distance": 9.604422499156332e-06
+          },
+          {
+            "parameter": 5.5272996196553095,
+            "distance": 6.944403308734535e-06,
+            "sample_distance": 6.940468381286211e-06
+          },
+          {
+            "parameter": 12.209561550941626,
+            "distance": 6.94440330981021e-06,
+            "sample_distance": 6.940468381153217e-06
+          },
+          {
+            "parameter": 5.822747438274614,
+            "distance": 6.529673311565809e-06,
+            "sample_distance": 6.5266933786635944e-06
+          },
+          {
+            "parameter": 12.505009286810619,
+            "distance": 6.529673310404778e-06,
+            "sample_distance": 6.5266933750838545e-06
+          }
+        ]
+      }
+    ],
+    "method": "Independent quintic point-distance stationary roots, optimized along the source curve around eight largest local polygon-distance maxima in each direction; no native closest-point implementation. A sampled peak search, not a certified global maximum."
+  },
+  "floor0p004_a_zero_native": {
+    "symmetric_continuous_peak": 0.00014301781536105472,
+    "directions": [
+      {
+        "directed_from": "source",
+        "to": "floor0p004_a_zero_native",
+        "maximum": 0.00014301781536091646,
+        "peaks": [
+          {
+            "parameter": 12.185350381709345,
+            "distance": 0.00014301781536091646,
+            "sample_distance": 0.0001428768169626472
+          },
+          {
+            "parameter": 5.513621024752374,
+            "distance": 0.00014301781535943283,
+            "sample_distance": 0.0001428768169618404
+          },
+          {
+            "parameter": 5.870370467429199,
+            "distance": 0.0001240208377546221,
+            "sample_distance": 0.0001239217018106989
+          },
+          {
+            "parameter": 12.542099824208671,
+            "distance": 0.00012402083775304968,
+            "sample_distance": 0.00012392170180782446
+          },
+          {
+            "parameter": 5.796447703983098,
+            "distance": 8.273264680551055e-05,
+            "sample_distance": 8.261556052431057e-05
+          },
+          {
+            "parameter": 12.468177060840015,
+            "distance": 8.273264680505818e-05,
+            "sample_distance": 8.261556052374386e-05
+          },
+          {
+            "parameter": 5.767095868961987,
+            "distance": 8.272100290064463e-05,
+            "sample_distance": 8.260953609697592e-05
+          },
+          {
+            "parameter": 12.438825225867982,
+            "distance": 8.272100289887853e-05,
+            "sample_distance": 8.260953609560196e-05
+          }
+        ]
+      },
+      {
+        "directed_from": "floor0p004_a_zero_native",
+        "to": "source",
+        "maximum": 0.00014301781536105472,
+        "peaks": [
+          {
+            "parameter": 12.195806243814442,
+            "distance": 0.00014301781536105472,
+            "sample_distance": 0.00014288512244718107
+          },
+          {
+            "parameter": 5.513944375645365,
+            "distance": 0.00014301781535958484,
+            "sample_distance": 0.00014288512244636155
+          },
+          {
+            "parameter": 5.88041409634363,
+            "distance": 0.0001240208377548405,
+            "sample_distance": 0.00012395299322080612
+          },
+          {
+            "parameter": 12.562275964730892,
+            "distance": 0.00012402083775334805,
+            "sample_distance": 0.00012395299321796987
+          },
+          {
+            "parameter": 5.775533918356392,
+            "distance": 8.272100290028141e-05,
+            "sample_distance": 8.260094640463244e-05
+          },
+          {
+            "parameter": 12.457395786636624,
+            "distance": 8.272100289964161e-05,
+            "sample_distance": 8.260094640325298e-05
+          },
+          {
+            "parameter": 5.806982097898403,
+            "distance": 8.273264680543958e-05,
+            "sample_distance": 8.245276974331783e-05
+          },
+          {
+            "parameter": 12.488843966514757,
+            "distance": 8.273264680463037e-05,
+            "sample_distance": 8.245276974262739e-05
+          }
+        ]
+      }
+    ],
+    "method": "Independent quintic point-distance stationary roots, optimized along the source curve around eight largest local polygon-distance maxima in each direction; no native closest-point implementation. A sampled peak search, not a certified global maximum."
+  },
+  "floor0p004_b_zero_native": {
+    "symmetric_continuous_peak": 7.325186223322158e-05,
+    "directions": [
+      {
+        "directed_from": "source",
+        "to": "floor0p004_b_zero_native",
+        "maximum": 7.325186223322158e-05,
+        "peaks": [
+          {
+            "parameter": 12.184102894804045,
+            "distance": 7.325186223322158e-05,
+            "sample_distance": 7.323342196066791e-05
+          },
+          {
+            "parameter": 5.512373537985536,
+            "distance": 7.325186222933023e-05,
+            "sample_distance": 7.323342195735879e-05
+          },
+          {
+            "parameter": 12.136620405107717,
+            "distance": 2.8132446877997247e-05,
+            "sample_distance": 2.8110021779385502e-05
+          },
+          {
+            "parameter": 5.464891048499446,
+            "distance": 2.813244687857931e-05,
+            "sample_distance": 2.8110021778948027e-05
+          },
+          {
+            "parameter": 5.727014705223119,
+            "distance": 2.594986935917278e-05,
+            "sample_distance": 2.5992773002642576e-05
+          },
+          {
+            "parameter": 12.398744062982068,
+            "distance": 2.5949869359126837e-05,
+            "sample_distance": 2.5992773002429134e-05
+          },
+          {
+            "parameter": 5.712377330567425,
+            "distance": 2.2353228674762466e-05,
+            "sample_distance": 2.223604424685022e-05
+          },
+          {
+            "parameter": 12.384106667381362,
+            "distance": 2.2353228672474213e-05,
+            "sample_distance": 2.2236044246757644e-05
+          }
+        ]
+      },
+      {
+        "directed_from": "floor0p004_b_zero_native",
+        "to": "source",
+        "maximum": 7.325186223311049e-05,
+        "peaks": [
+          {
+            "parameter": 12.194716353953218,
+            "distance": 7.325186223311049e-05,
+            "sample_distance": 7.323723302179437e-05
+          },
+          {
+            "parameter": 5.512674406568939,
+            "distance": 7.325186222950514e-05,
+            "sample_distance": 7.323723301848759e-05
+          },
+          {
+            "parameter": 12.146814900493862,
+            "distance": 2.8132446878056865e-05,
+            "sample_distance": 2.8113693867598168e-05
+          },
+          {
+            "parameter": 5.4647728719703075,
+            "distance": 2.813244687812095e-05,
+            "sample_distance": 2.8113693867147963e-05
+          },
+          {
+            "parameter": 5.734441179198451,
+            "distance": 2.594986935931955e-05,
+            "sample_distance": 2.5888846601102648e-05
+          },
+          {
+            "parameter": 12.416483128381826,
+            "distance": 2.594986935945552e-05,
+            "sample_distance": 2.5888846600773308e-05
+          },
+          {
+            "parameter": 5.719557601775588,
+            "distance": 2.235322867480968e-05,
+            "sample_distance": 2.2365101564632996e-05
+          },
+          {
+            "parameter": 12.401599548995115,
+            "distance": 2.235322867279235e-05,
+            "sample_distance": 2.236510156444401e-05
+          }
+        ]
+      }
+    ],
+    "method": "Independent quintic point-distance stationary roots, optimized along the source curve around eight largest local polygon-distance maxima in each direction; no native closest-point implementation. A sampled peak search, not a certified global maximum."
+  }
+}

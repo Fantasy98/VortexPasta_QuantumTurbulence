@@ -1,0 +1,295 @@
+VISUALIZING THE COMPLETED LOCAL TURBULENCE RUN
+
+SPECTRA AND STATISTICAL QUANTITIES: ALL THREE RUNS, t=0 TO t=0.2
+
+Open the five-page report:
+  runs/run_20261203T205247Z_pSR0W3/visualization/statistics/spectra_and_statistics.pdf
+
+The statistics directory also contains five individual figures:
+  statistics_overview.png          Energy, line density, helicity, length scales,
+                                   node and filament counts.
+  energy_spectra.png                Selected times, late-time averages, a spectral
+                                   heatmap, and saved spectral energy.
+  helicity_spectra.png              Signed spectra and a red-blue heatmap.
+  energy_balance.png                Injection, energy growth, budget residual,
+                                   and the saved curvature-transfer estimate.
+  reconnections_and_resolution.png  Reconnection events, length losses, actual
+                                   timestep, spacing ratio and reconnection passes.
+
+The matching animation is spectra_and_statistics_3x.mp4: 51 checkpoint times,
+17 seconds, 1920 x 1080, encoded at 30 fps. It matches the timing of the existing
+three-snapshots-per-second filament videos. Axis limits remain fixed.
+
+These plots use all 11,662 scalar records and all 401 saved spectra across the
+three runs. Averages are weighted by physical simulation time. Spectral data
+stop at the stored shell label k=32, so their energy sum is partial. H and H(k)
+are divided by the domain volume for the helicity-density plots; signs remain
+intact. Reference power-law slopes are guides only. No spectral flux was saved.
+
+Energy grew 6.37% and line density 12.35% between t=0.18 and t=0.20; the current
+data do not establish statistical convergence. See NOTES.txt, summary.json and
+the four CSV files for definitions and numerical values. The ZIP contains the
+figures, PDF, video, CSVs, notes, validation and reusable Python scripts.
+
+Regenerate figures, data and animation frames from this setup directory:
+
+  python3 plot_statistics.py runs/run_20261203T145832Z_Dmpkgh runs/run_20261203T193116Z_6Vi3Us runs/run_20261203T205247Z_pSR0W3
+
+Add --skip-animation to regenerate just the report, PNGs and CSVs. This report
+uses comparison windows ending at t=0.2. Encode a new copy of the animation:
+
+  python3 make_snapshot_video.py runs/run_20261203T205247Z_pSR0W3/visualization/statistics/animation_frames/figures.json --seconds-per-snapshot 0.3333333333333333 --output runs/run_20261203T205247Z_pSR0W3/visualization/statistics/spectra_and_statistics_copy.mp4
+
+ENHANCED COLOUR CONTRAST: SIGNED VELOCITY COMPONENTS
+
+Open the stronger-colour version:
+  runs/run_20261203T205247Z_pSR0W3/visualization/signed_velocity_components_enhanced/vortex_tangle_signed_vs_enhanced_3x.mp4
+
+This version narrows the common red-blue colour range from +/-102.2948 to +/-50
+to make weaker velocity structures easier to see. The scale remains linear and
+centred at zero: negative is blue, zero is white, and positive is red. Values
+beyond +/-50 use the strongest end colours; this affects about 10.5% of the
+saved point-component samples pooled over all snapshots. The signed data are
+unchanged. The panels show vs_x, vs_y and vs_z from left to right.
+
+All 51 snapshots (t=0 to t=0.2) use the same camera and colour range. Playback
+remains three snapshots per second, giving a 17-second, 1920 x 1080 MP4 at 30 fps.
+The folder also contains the 51 enhanced PNGs and their figures.json manifest.
+
+Reproduce this version:
+
+  python3 render_velocity_components.py runs/run_20261203T205247Z_pSR0W3/visualization/vortex_tangle_combined.pvd --output runs/run_20261203T205247Z_pSR0W3/visualization/signed_velocity_components_enhanced --vmax 50
+  python3 make_snapshot_video.py runs/run_20261203T205247Z_pSR0W3/visualization/signed_velocity_components_enhanced/figures.json --seconds-per-snapshot 0.3333333333333333 --output runs/run_20261203T205247Z_pSR0W3/visualization/signed_velocity_components_enhanced/vortex_tangle_signed_vs_enhanced_copy.mp4
+
+SIGNED VELOCITY COMPONENTS: RED-BLUE VIDEO
+
+Open:
+  runs/run_20261203T205247Z_pSR0W3/visualization/signed_velocity_components/vortex_tangle_signed_vs_3x.mp4
+
+The three panels show the signed saved vs components (x, y, z from left to
+right), without taking the vector magnitude or subtracting a mean. These are
+the superfluid velocities on the filaments. The RdBu_r diverging colour map
+uses blue for negative values, white for zero, and red for positive values.
+
+All panels and all 51 snapshots share fixed symmetric limits of approximately
+-102.2948 to +102.2948. This bound is the 99th percentile of the absolute
+component values pooled over every saved point, time and component. It only
+sets the colour range; the plotted quantities keep their original signs and
+units. About 1% of component samples saturate at the end colours. Individual
+line segments are coloured using the mean of their endpoint component values.
+
+The video covers t=0 to t=0.2 at 3 snapshots per second (17 seconds), encoded
+as 1920 x 1080 H.264 at 30 fps. The camera matches the earlier videos. The same
+folder contains 51 three-panel PNGs, figures.json, and encoding metadata.
+
+Reproduce the signed-component figures and video from this setup directory:
+
+  python3 render_velocity_components.py runs/run_20261203T205247Z_pSR0W3/visualization/vortex_tangle_combined.pvd
+  python3 make_snapshot_video.py runs/run_20261203T205247Z_pSR0W3/visualization/signed_velocity_components/figures.json --seconds-per-snapshot 0.3333333333333333 --output runs/run_20261203T205247Z_pSR0W3/visualization/signed_velocity_components/vortex_tangle_signed_vs_copy.mp4
+
+Use --vmax with render_velocity_components.py to set another symmetric colour
+range. The default is shared across the whole series, rather than rescaled
+frame by frame. The original magnitude videos are described below.
+
+LATEST VIDEO: ALL THREE RUNS, t=0 TO t=0.2
+
+Run 3 is runs/run_20261203T205247Z_pSR0W3. It adds 38 checkpoints from near
+t=0.052 to t=0.2, giving 51 snapshots across the three consecutive runs.
+
+Open the faster video:
+  runs/run_20261203T205247Z_pSR0W3/visualization/combined_snapshot_figures/vortex_tangle_all_snapshots_3x.mp4
+
+It plays all 51 snapshots in chronological order at three snapshots per second
+(17 seconds total), with the same fixed camera and 0-82.49402213467894 speed colour range
+as the previous video. Values above that bound saturate. The simulation time
+and step number are displayed in each frame. Encoding is H.264 MP4, 1404 x 1080
+pixels, 30 fps; each saved snapshot is held without temporal interpolation.
+Each snapshot lasts 10 encoded frames. The original 51-second version remains
+available beside it as vortex_tangle_all_snapshots.mp4.
+
+The combined_snapshot_figures directory also contains 51 individual PNGs,
+figures.json, and the video's .ffconcat playlist and .json metadata. For this
+longer series, rendering used --frames-only to skip a very tall overview and
+the still-image ZIP. Earlier overview figures and videos remain in their runs.
+
+For ParaView, the same run's visualization/vortex_tangle_combined.pvd includes
+all 51 times; vortex_tangle.pvd includes just the 38 run-3 times. Keep all three
+run directories in place because the combined PVD references earlier VTP files.
+
+To render the full series again:
+
+  python3 render_snapshots.py runs/run_20261203T205247Z_pSR0W3/visualization/vortex_tangle_combined.pvd --output runs/run_20261203T205247Z_pSR0W3/visualization/combined_snapshot_figures --vmax 82.49402213467894 --frames-only
+
+To encode another copy using the reusable video script:
+
+  python3 make_snapshot_video.py runs/run_20261203T205247Z_pSR0W3/visualization/combined_snapshot_figures/figures.json --seconds-per-snapshot 0.3333333333333333 --output runs/run_20261203T205247Z_pSR0W3/visualization/vortex_tangle_copy.mp4
+
+The optional --seconds-per-snapshot controls playback speed (default 1).
+The encoder refuses to overwrite an existing video and checks its frame count,
+duration, dimensions and codec after encoding.
+
+EARLIER CONTINUATION (RUN 2)
+
+The continuation is runs/run_20261203T193116Z_6Vi3Us. It resumes at t=0.032
+and ends at t=0.048, with four new checkpoints near t=0.036, 0.040, 0.044, 0.048.
+Its visualization/ directory contains:
+
+  snapshot_figures/           Four individual PNGs, a 2 x 2 all_snapshots.png,
+                             figures.json, and snapshot_figures.zip.
+  combined_snapshot_figures/  All 13 snapshots from both runs, an overview,
+                             figures.json, snapshot_figures.zip, and an MP4.
+  vortex_tangle.pvd           Four new times for ParaView.
+  vortex_tangle_combined.pvd  All 13 times from t=0 to t=0.048 for ParaView.
+
+The combined PVD references the original run's VTP copies as well as the new
+ones, so keep both run directories in place. Both new figure sets use the same
+camera and 0-82.49402213467894 speed colour range as the original figures.
+This upper bound comes from the ORIGINAL run's global 99th percentile;
+larger speeds in the continuation saturate at the top colour. Line thickness
+is for visibility and does not represent the physical vortex-core diameter.
+
+To regenerate the four continuation figures:
+
+  python3 render_snapshots.py runs/run_20261203T193116Z_6Vi3Us/visualization/vortex_tangle.pvd --vmax 82.49402213467894
+
+To regenerate all 13 figures and the combined overview:
+
+  python3 render_snapshots.py runs/run_20261203T193116Z_6Vi3Us/visualization/vortex_tangle_combined.pvd --output runs/run_20261203T193116Z_6Vi3Us/visualization/combined_snapshot_figures --vmax 82.49402213467894
+
+The original run's figures and ParaView state remain available as described
+below. For the continuation, open either new PVD in ParaView and click Apply.
+
+EARLIER VIDEO OF RUNS 1 AND 2
+
+Open:
+  runs/run_20261203T193116Z_6Vi3Us/visualization/combined_snapshot_figures/vortex_tangle_all_snapshots.mp4
+
+The video includes all 13 snapshots in chronological order from t=0 to t=0.048.
+Each saved snapshot is held for one second (13 seconds total). Simulation times
+are printed in the frames. Camera and speed colour scale match the figures.
+The MP4 uses H.264, 1404 x 1080 pixels, and 30 fps; frames are repeated during
+each hold, with no interpolation of the simulated motion. No audio is added.
+The image order is saved in all_snapshots.ffconcat; video.json records the
+simulation times, playback times, and encoding command. These files are beside
+the video. The existing snapshot_figures.zip contains still figures only.
+
+To encode another copy from that combined_snapshot_figures directory:
+
+  ffmpeg -n -f concat -safe 1 -i all_snapshots.ffconcat -vf 'scale=1404:1080:flags=lanczos,setsar=1,fps=30' -t 13 -an -c:v libx264 -threads 4 -preset medium -tune stillimage -crf 17 -pix_fmt yuv420p -movflags +faststart vortex_tangle_all_snapshots_copy.mp4
+
+ORIGINAL RUN
+
+The completed run is runs/run_20261203T145832Z_Dmpkgh, ending at t=0.032.
+There are nine saved geometry checkpoints (roughly every 0.004 simulation units).
+The scalar statistics and spectra have finer temporal sampling.
+
+OPEN THE PREPARED VIEW
+
+From this setup directory:
+
+  paraview --state=runs/run_20261203T145832Z_Dmpkgh/visualization/vortex_tangle.pvsm
+
+Alternatively, in ParaView use File > Load State and select that .pvsm file.
+It opens the final snapshot, a periodic-domain outline, and the simulation time.
+Select 'Vortex tangle (9 saved times)' in the Pipeline Browser to change colouring.
+Use the animation toolbar to step through the nine snapshots. Keep the camera
+and colour range fixed when comparing times.
+
+The state uses magnitude of vs, Viridis, and a fixed colour range 0 to 82.494.
+The upper bound is the 99th percentile over all nine saved snapshots, so larger
+speeds saturate at the top colour. Change the colour range to inspect extremes.
+Rendering uses thick lines with 'Render Lines As Tubes', avoiding a large tube
+mesh. The displayed thickness is purely for visibility, not the physical core.
+
+The state references absolute file paths on this machine. If moving the folder,
+use the data-file relocation dialog when loading it, or open vortex_tangle.pvd
+directly and set up a new view.
+
+OPEN THE DATA WITHOUT THE PRESET
+
+File > Open:
+  runs/run_20261203T145832Z_Dmpkgh/visualization/vortex_tangle.pvd
+
+Click Apply. Choose vs and Magnitude in the colouring controls. Increase Line
+Width to 2 and enable Render Lines As Tubes in the display properties. The Tube
+filter is an alternative if an explicit tube surface is needed; start with a
+small radius (0.005 to 0.01 in simulation units) and 6-8 sides.
+
+USEFUL FIELDS
+
+  vs              Superfluid/Biot-Savart velocity sampled on the filaments.
+                  Colour by Magnitude to inspect speed.
+
+  vL              Velocity used to advect the filaments, including forcing.
+
+  v_forcing       Forcing contribution to filament velocity; this is a velocity,
+                  not a force vector.
+
+  vorticity_ell   Coarse-grained vorticity sampled on the filaments. Magnitude
+                  helps show regions with organized/coherent vortex content.
+                  The smoothing length is ell=sqrt(volume/total_vortex_length),
+                  so it changes during this run. It is not a fixed-filter series.
+
+  FilamentIds     Cell labels for distinguishing connected filaments. Pieces
+                  split at periodic boundaries retain their filament label.
+                  These labels should not be treated as persistent identities
+                  through reconnections.
+
+For direction, apply Glyph to the original line data, select vs or vL as the
+orientation array, and limit it to approximately 300-1000 arrows. Too many arrows
+hide the tangle. Clip the domain in half to reveal the interior. Vortex filaments
+are not velocity streamlines, so the arrows need not follow the filament tangent.
+
+WHAT THE FILES DO AND DO NOT CONTAIN
+
+These are line geometries plus fields on those lines, not a three-dimensional
+Cartesian velocity/vorticity volume. For slices, volume rendering, or velocity
+streamlines throughout the box, reconstruct a smoothed periodic Eulerian field
+from each checkpoint's filament geometry and circulation in a separate
+postprocessing step. A 64^3 grid is a reasonable initial visualization grid.
+Simple interpolation of the saved line velocities does not reconstruct the
+Biot-Savart velocity in the empty space between filaments.
+
+SMOOTHING THE APPEARANCE
+
+The existing checkpoints have refinement=1, so ParaView connects saved nodes with
+straight segments. For smoother curves, reconstruct the saved quintic splines
+and export at refinement=3 or 4. This adds display points, not physical resolution.
+The prepared VTP files preserve the existing geometry without this extra step.
+
+COMPATIBILITY AND REPRODUCTION
+
+The installed ParaView is 5.10; its older VTKHDF reader does not support the saved
+PolyData format. The prepared VTP/PVD copies work with its XML readers. All nine
+copies were read and their vector-array lengths and finite values checked; the
+PVD reader was also checked through ParaView. The state was saved without GUI
+rendering in the headless preparation session. final_tangle_speed.png is a
+separately rendered Matplotlib preview of the final saved geometry and speed.
+
+To export another run without rerunning the simulation:
+
+  python3 export_paraview.py /path/to/checkpoints/simulation_run1.vtkhdf.series
+
+The default output is that run's visualization/ folder. Use --output NEW_FOLDER
+to select another destination. Existing VTP outputs are not overwritten. The
+exporter creates VTP files and vortex_tangle.pvd; the current .pvsm is a view
+preset prepared separately for this completed run.
+
+Original checkpoints, statistics, and simulation source were not modified.
+
+FIGURES FOR EVERY SNAPSHOT
+
+The visualization/snapshot_figures/ directory contains nine individual PNGs at
+2080 x 1600 pixels, all_snapshots.png (a 3 x 3 overview), and snapshot_figures.zip
+with all figures and their manifest. The fixed camera and global 0-82.494 speed
+colour range match across snapshots; values above the 99th percentile saturate.
+Exact times, steps, source files, and rendering settings are in figures.json.
+
+To regenerate the figures from the saved visualization data:
+
+  python3 render_snapshots.py runs/run_20261203T145832Z_Dmpkgh/visualization/vortex_tangle.pvd
+
+The optional --output argument selects another output directory; --dpi changes
+image resolution (default 200). Use --vmax to reuse an earlier colour maximum;
+without it, the renderer computes the 99th percentile from the supplied series.
+The renderer does not run the simulation.
