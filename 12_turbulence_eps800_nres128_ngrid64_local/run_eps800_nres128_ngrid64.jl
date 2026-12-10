@@ -21,20 +21,23 @@ using FFTW: FFTW
 const BACKEND = CPU()
 
 # Edit this block to change the local case. Nres sets the filament spacing.
+# This is a tuple of parameters, which is like a constant value CLASS object in Python. 
+# When using it, you can just do CASE.Nres, CASE.Ngrid, etc. to access the values.
 const CASE = (;
-    Nres = 128,
-    Ngrid = 64,
-    nrings = 256,
-    ε_target = 800.0,
+    Nres=128,
+    Ngrid=64,
+    nrings=256,
+    ε_target=800.0,
     # Continue run 2 from t = 0.048 to total t = 0.2. tsim is ADDITIONAL time.
-    tsim = 0.2 - 0.048,
-    nrun = 3,
+    tsim=0.2 - 0.048,
+    nrun=3,
     # Absolute path remains valid when run.sh copies this script to a new directory.
-    restart = "/home/yuninw/codes/simulations/vortexPasta/12_turbulence_eps800_nres128_ngrid64_local/runs/run_20261203T193116Z_6Vi3Us/checkpoints/checkpoint_3569.vtkhdf",
-    dt_checkpoint = 0.004,
-    dt_spectra = 0.0005,
+    restart="/home/yuninw/codes/simulations/vortexPasta/12_turbulence_eps800_nres128_ngrid64_local/runs/run_20261203T193116Z_6Vi3Us/checkpoints/checkpoint_3569.vtkhdf",
+    dt_checkpoint=0.004,
+    dt_spectra=0.0005,
 )
 
+# [YW] A function for Pinning the threads to cores (or affinity mask) for better performance on HPC clusters.
 function configure_threads()
     InteractiveUtils.versioninfo()
     if haskey(ENV, "SLURM_JOB_ID") || haskey(ENV, "OAR_JOB_ID")
@@ -43,21 +46,32 @@ function configure_threads()
         ThreadPinning.pinthreads(:cores)
     end
     ThreadPinning.threadinfo()
-    flush(stdout)
-    flush(stderr)
+    flush(stdout) # Print thread info to stdout and stderr for debugging purposes
+    flush(stderr) # Print thread info to stdout and stderr for debugging purposes
 end
 
+# [YW]  abstract type for defining IC 
+# VFMInitialCondition is generic type
+# `abstract type` starts the definition, and `end` ends it. 
 abstract type VFMInitialCondition end
 
+# Introduces a type of parameter named T (abbreviation for "type parameter") 
+# that can be used to specify the type of the radius R in the SingleRing struct.
 @kwdef struct SingleRing{T} <: VFMInitialCondition
-    R::T
+    ```
+    Defining the SingleRing Struct is a type of VFMInitialCondition.
+    Validate by 
+        ring isa VFMInitialCondition
+    ```
+    R::T # Means that the field R is of type T, which can be any type (e.g., Float64, Int, etc.) specified when creating an instance of SingleRing.
 end
 
+# `ring` is of SingleRing type, and the function generates a vector of filaments based on the ring's properties.
 function generate_filaments(ring::SingleRing; Ls, l_res, method)
-    (; R,) = ring
-    T = eltype(Ls)
+    (; R,) = ring # Destructuring assignment to extract the radius R from the ring object
+    T = eltype(Ls) # Get the element type of Ls (e.g., Float64, Int, etc.) and assign it to T
     N = ceil(Int, 2π * R / l_res)
-    S = define_curve(Ring(); translate = Ls ./ 2, scale = R)
+    S = define_curve(Ring(); translate=Ls ./ 2, scale=R)
     f = Filaments.init(S, ClosedFilament{T}, N, method)
     [f]
 end
@@ -75,7 +89,7 @@ function generate_filaments(rings::RandomRings; Ls, l_res, method)
         T = eltype(Ls)
         translate = Ls .* rand(rng, Vec3{T})
         rotate = rand(rng, Rotations.QuatRotation)
-        S = define_curve(Ring(); scale = R, translate, rotate)
+        S = define_curve(Ring(); scale=R, translate, rotate)
         Filaments.init(S, ClosedFilament{T}, N, method)
     end
 end
@@ -84,14 +98,14 @@ struct LinesZ <: VFMInitialCondition end
 
 function generate_filaments(::LinesZ; Ls, l_res, method)
     T = eltype(Ls)
-    S = define_curve(PeriodicLine(r = t -> T(0.01) * cispi(2t)); translate = Ls ./ (4, 4, 2), scale = Ls)
+    S = define_curve(PeriodicLine(r=t -> T(0.01) * cispi(2t)); translate=Ls ./ (4, 4, 2), scale=Ls)
     N = ceil(Int, Ls[3] / l_res)
     f1 = Filaments.init(S, ClosedFilament{T}, N, method)
     f2 = copy(f1)
     nodes(f2) .+= Ref(Vec3{T}(0.5, 0.5, 0) .* Ls)
-    f3 = Filaments.similar_filament(f1; offset = -Filaments.end_to_end_offset(f1))
+    f3 = Filaments.similar_filament(f1; offset=(-Filaments.end_to_end_offset(f1)))
     nodes(f3) .= reverse(nodes(f1)) .+ Ref(Vec3{T}(0.5, 0, 0) .* Ls)
-    f4 = Filaments.similar_filament(f1; offset = -Filaments.end_to_end_offset(f1))
+    f4 = Filaments.similar_filament(f1; offset=(-Filaments.end_to_end_offset(f1)))
     nodes(f4) .= reverse(nodes(f1)) .+ Ref(Vec3{T}(0, 0.5, 0) .* Ls)
     fs = [f1, f2, f3, f4]
     map(update_coefficients!, fs)
@@ -107,12 +121,12 @@ function generate_filaments(::LinesXYZ; Ls, l_res, method)
     scale = Ls  # all curves are scaled equally
     eight = 1/8
     curves = (;
-        Sz_pos = define_curve(PeriodicLine(); scale, translate = Ls .* (5eight, 5eight, 0.5), orientation = +1),
-        Sz_neg = define_curve(PeriodicLine(); scale, translate = Ls .* (1eight, 1eight, 0.5), orientation = -1),
-        Sx_pos = define_curve(PeriodicLine(); scale, rotate = Rotations.RotY(+π / 2), translate = Ls .* (0.5, 3eight, 1eight)),
-        Sx_neg = define_curve(PeriodicLine(); scale, rotate = Rotations.RotY(-π / 2), translate = Ls .* (0.5, 7eight, 5eight)),
-        Sy_pos = define_curve(PeriodicLine(); scale, rotate = Rotations.RotX(+π / 2), translate = Ls .* (3eight, 0.5, 3eight)),
-        Sy_neg = define_curve(PeriodicLine(); scale, rotate = Rotations.RotX(-π / 2), translate = Ls .* (7eight, 0.5, 7eight)),
+        Sz_pos=define_curve(PeriodicLine(); scale, translate=Ls .* (5eight, 5eight, 0.5), orientation=+1),
+        Sz_neg=define_curve(PeriodicLine(); scale, translate=Ls .* (1eight, 1eight, 0.5), orientation=-1),
+        Sx_pos=define_curve(PeriodicLine(); scale, rotate=Rotations.RotY(+π / 2), translate=Ls .* (0.5, 3eight, 1eight)),
+        Sx_neg=define_curve(PeriodicLine(); scale, rotate=Rotations.RotY(-π / 2), translate=Ls .* (0.5, 7eight, 5eight)),
+        Sy_pos=define_curve(PeriodicLine(); scale, rotate=Rotations.RotX(+π / 2), translate=Ls .* (3eight, 0.5, 3eight)),
+        Sy_neg=define_curve(PeriodicLine(); scale, rotate=Rotations.RotX(-π / 2), translate=Ls .* (7eight, 0.5, 7eight)),
     )
     collect(map(S -> Filaments.init(S, ClosedFilament{T}, N, method), values(curves)))
 end
@@ -125,7 +139,7 @@ function generate_filaments(trefoil::TrefoilKnot; Ls, l_res, method, kws...)
     (; R,) = trefoil
     N = ceil(Int, 4π * R / l_res)  # TODO: what's the total trefoil length?
     T = eltype(Ls)
-    S = define_curve(TrefoilKnot(); translate = Ls ./ 2, scale = R)
+    S = define_curve(TrefoilKnot(); translate=Ls ./ 2, scale=R)
     [Filaments.init(S, ClosedFilament{T}, N, method; kws...)]
 end
 
@@ -138,7 +152,7 @@ function taylor_green_velocity(x, y, z)
     sy, cy = sincos(y)
     sz = sin(z)
     Vec3(
-         cx * sy * sz,
+        cx * sy * sz,
         -sx * cy * sz,
         0,
     )
@@ -146,7 +160,7 @@ end
 
 taylor_green_velocity(x⃗::Vec3) = taylor_green_velocity(Tuple(x⃗)...)
 
-function generate_taylor_green_vortices(N, dτ; z = π/2, R = π/4, method)
+function generate_taylor_green_vortices(N, dτ; z=π/2, R=π/4, method)
     map(1:N) do n
         t = 2 * (n + 1/2) / N
         s, c = sincospi(t)
@@ -155,9 +169,9 @@ function generate_taylor_green_vortices(N, dτ; z = π/2, R = π/4, method)
         ωf = Filaments.curl(taylor_green_velocity)
         f = Filaments.from_vector_field(
             ClosedFilament, ωf, x⃗, dτ, method;
-            max_steps = 1000,
-            nsubsteps = 16,
-            redistribute = true,
+            max_steps=1000,
+            nsubsteps=16,
+            redistribute=true,
         )
         # dist = Filaments.distance_to_field(ωf, f)
         # @show dist
@@ -168,7 +182,7 @@ end
 
 function generate_filaments(::TaylorGreen; Ls, l_res, method,)
     # Generate temporary vortices just to initialise the vector of filaments `fs`
-    fs = generate_taylor_green_vortices(8, l_res; z = 1π/2, R = 1π/8, method)
+    fs = generate_taylor_green_vortices(8, l_res; z=1π/2, R=1π/8, method)
     empty!(fs)  # now it's empty!
 
     ℓ = 2 * l_res  # typical distance between vortices
@@ -216,21 +230,21 @@ function coarse_grained_velocity_on_vortices!(vs_filtered, iter::VortexFilamentS
 end
 
 function run_simulation(
-        params::ParamsBiotSavart{T};
-        tsim = one(T), forcing,
-        dissipation = NoDissipation(),
-        dt_checkpoint = tsim / 100,
-        dt_spectra = dt_checkpoint,
-        statsdir::AbstractString = "stats",
-        method = QuinticSplineMethod(),
-        mode = VortexPasta.Timestepping.DefaultMode(),
-        dt_factor = 0.5,
-        scheme = RK4(),
-        initial_condition::VFMInitialCondition,
-        restart = nothing,
-        nrun = 1,
-        l_res,  # line resolution
-    ) where {T}
+    params::ParamsBiotSavart{T};
+    tsim=one(T), forcing,
+    dissipation=NoDissipation(),
+    dt_checkpoint=tsim / 100,
+    dt_spectra=dt_checkpoint,
+    statsdir::AbstractString="stats",
+    method=QuinticSplineMethod(),
+    mode=VortexPasta.Timestepping.DefaultMode(),
+    dt_factor=0.5,
+    scheme=RK4(),
+    initial_condition::VFMInitialCondition,
+    restart=nothing,
+    nrun=1,
+    l_res,  # line resolution
+) where {T}
     (; Ls,) = params
 
     # Define problem
@@ -243,7 +257,7 @@ function run_simulation(
         end
     else  # restarting from checkpoint
         @info "Restarting from checkpoint" restart
-        checkpoint = load_checkpoint(restart, T, method; read_time = nrun > 1)  # restart from t = 0 if nrun == 1
+        checkpoint = load_checkpoint(restart, T, method; read_time=nrun > 1)  # restart from t = 0 if nrun == 1
         prob = VortexFilamentProblem(checkpoint, tsim, params)
         @assert prob.tspan[1] == 0 || nrun > 1
     end
@@ -387,7 +401,7 @@ function run_simulation(
                     '\t', stats.reconnection_count,
                     '\t', stats.reconnection_length_loss,
                     '\t', stats.reconnection_passes,
-               )
+                )
             end
         end
 
@@ -444,7 +458,7 @@ function run_simulation(
                 BiotSavart.copy_long_range_output!(ωs_ℓ, cache.longrange)  # copy results from cache to output array
             end
             @timeit to "Save checkpoint" cd(checkpointdir) do
-                save_checkpoint(bname, iter; refinement = 1) do io
+                save_checkpoint(bname, iter; refinement=1) do io
                     # io["UnitTangent"] = UnitTangent()
                     # io["CurvatureVector"] = CurvatureVector()
                     # io["Torsion"] = TorsionScalar()  # this requires QuinticSplineMethod
@@ -460,7 +474,7 @@ function run_simulation(
                     io["vorticity_ell"] = ωs_ℓ
                 end
                 let linkname = "checkpoint_last_run$(nrun).vtkhdf"
-                    rm(linkname; force = true)
+                    rm(linkname; force=true)
                     symlink(bname, linkname)
                 end
                 tsf[t] = bname
@@ -484,11 +498,11 @@ function run_simulation(
     refinement = RefineBasedOnSegmentLength(l_min)
 
     # Reconnection criterion: reconnect below a distance l_min
-    reconnect = ReconnectFast(l_min; max_passes = 10)
+    reconnect = ReconnectFast(l_min; max_passes=10)
 
     iter = init(
         prob, scheme;
-        dtmin = 1e-9,
+        dtmin=1e-9,
         dt, refinement,
         forcing, dissipation, adaptivity, reconnect,
         # fold_periodic = true,
@@ -523,23 +537,23 @@ function main()
 
     T = eltype(Ls)
     # splitting = GaussianSplitting(; Ls, β = 3.5, Ns)   # ~1e-6 accuracy
-    splitting = KaiserBesselSplitting(; Ls, β = 14, Ns)  # ~1e-6 accuracy (allows smaller rcut than GaussianSplitting)
+    splitting = KaiserBesselSplitting(; Ls, β=14, Ns)  # ~1e-6 accuracy (allows smaller rcut than GaussianSplitting)
     params = ParamsBiotSavart(
         T;
-        Γ = 1.0,   # vortex circulation
-        a = 1e-7,  # vortex core radius
-        Δ = 1/2,   # vortex core parameter
+        Γ=1.0,   # vortex circulation
+        a=1e-7,  # vortex core radius
+        Δ=1/2,   # vortex core parameter
         splitting,
-        backend_short = CellListsBackend(BACKEND, 2),
-        backend_long = NonuniformFFTsBackend(BACKEND; σ = T(1.5), m = HalfSupport(4), fftw_flags = FFTW.ESTIMATE),
-        quadrature = GaussLegendre(3),
-        quadrature_near_singularity = GaussLegendre(3),
-        lia_segment_fraction = 0.2,
+        backend_short=CellListsBackend(BACKEND, 2),
+        backend_long=NonuniformFFTsBackend(BACKEND; σ=T(1.5), m=HalfSupport(4), fftw_flags=FFTW.ESTIMATE),
+        quadrature=GaussLegendre(3),
+        quadrature_near_singularity=GaussLegendre(3),
+        lia_segment_fraction=0.2,
     )
     println(params)
 
     # Initial condition if restart = nothing
-    initial_condition = RandomRings(nrings = CASE.nrings, R = 2π/6)
+    initial_condition = RandomRings(nrings=CASE.nrings, R=2π/6)
     # initial_condition = TaylorGreen()
 
     # ================================================================================ #
@@ -563,7 +577,7 @@ function main()
 
     # Forcing based on Biot-Savart energetics at large scale
     ε_target = CASE.ε_target
-    forcing = FourierBandForcingBS(; kmin = 0.5, kmax = 2.5, ε_target, modify_length = false)
+    forcing = FourierBandForcingBS(; kmin=0.5, kmax=2.5, ε_target, modify_length=false)
 
     # Line resolution (= number of points for a straight filament) -- correlated with energy injection rate!
     Nres = CASE.Nres

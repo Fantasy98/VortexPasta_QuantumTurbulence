@@ -170,7 +170,7 @@ function generate_filaments(::TaylorGreen; Ls, l_res, method,)
     ℓ = 2 * l_res  # typical distance between vortices
     R₁ = ℓ         # radius associated to first layer of vortices
     N₁ = 8         # number of vortices in first layer (→ distance = 2πℓ/N ∼ ℓ)
-
+    
     for i ∈ 1:1000
         R = i * R₁
         N = i * N₁
@@ -601,6 +601,7 @@ function main()
 
     # Line resolution (= number of points for a straight filament) -- correlated with energy injection rate!
     Nres = 600
+     
 
     # ================================================================================ #
     # Energy dissipation term
